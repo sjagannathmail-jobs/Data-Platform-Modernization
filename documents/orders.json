@@ -1,0 +1,1600 @@
+[
+  {
+    "id": "order::O00001",
+    "type": "order",
+    "orderId": "O00001",
+    "customerId": "C0012",
+    "orderDate": "2026-02-22T10:58:34Z",
+    "status": "CANCELLED",
+    "channel": "MARKETPLACE",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0007",
+        "sku": "URBA-0007-3",
+        "name": "Smart Headphones",
+        "qty": 1,
+        "unitPrice": 322.86,
+        "lineTotal": 322.86,
+        "categoryPath": [
+          "Sports",
+          "Fitness",
+          "Accessories"
+        ],
+        "brand": "UrbanNest"
+      },
+      {
+        "productId": "P0012",
+        "sku": "ACOU-0012-1",
+        "name": "Portable Headphones",
+        "qty": 2,
+        "unitPrice": 361.22,
+        "lineTotal": 722.44,
+        "categoryPath": [
+          "Electronics",
+          "Audio",
+          "Headphones"
+        ],
+        "brand": "AcoustiMax"
+      },
+      {
+        "productId": "P0014",
+        "sku": "NOVA-0014-1",
+        "name": "Wireless Headphones",
+        "qty": 3,
+        "unitPrice": 135.95,
+        "lineTotal": 407.85,
+        "categoryPath": [
+          "Electronics",
+          "Audio",
+          "Headphones"
+        ],
+        "brand": "NovaTech"
+      }
+    ],
+    "pricing": {
+      "subtotal": 1453.15,
+      "shipping": 9.99,
+      "tax": 188.91,
+      "total": 1652.05
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "112 Main St",
+      "city": "Toronto",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "112 Main St",
+      "city": "Vancouver",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-22T07:35:34Z",
+    "updatedAt": "2026-04-22T10:23:34Z"
+  },
+  {
+    "id": "order::O00002",
+    "type": "order",
+    "orderId": "O00002",
+    "customerId": "C0011",
+    "orderDate": "2026-02-22T06:27:34Z",
+    "status": "DELIVERED",
+    "channel": "MOBILE",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0006",
+        "sku": "ACOU-0006-1",
+        "name": "Wireless Tracker",
+        "qty": 2,
+        "unitPrice": 215.55,
+        "lineTotal": 431.1,
+        "categoryPath": [
+          "Sports",
+          "Fitness",
+          "Accessories"
+        ],
+        "brand": "AcoustiMax"
+      },
+      {
+        "productId": "P0019",
+        "sku": "NOVA-0019-2",
+        "name": "Wireless Blender",
+        "qty": 2,
+        "unitPrice": 89.94,
+        "lineTotal": 179.88,
+        "categoryPath": [
+          "Sports",
+          "Fitness",
+          "Accessories"
+        ],
+        "brand": "NovaTech"
+      },
+      {
+        "productId": "P0010",
+        "sku": "ACOU-0010-1",
+        "name": "Smart Sneakers",
+        "qty": 1,
+        "unitPrice": 442.05,
+        "lineTotal": 442.05,
+        "categoryPath": [
+          "Home",
+          "Kitchen",
+          "Appliances"
+        ],
+        "brand": "AcoustiMax"
+      }
+    ],
+    "pricing": {
+      "subtotal": 1053.03,
+      "shipping": 9.99,
+      "tax": 136.89,
+      "total": 1199.91
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "111 Main St",
+      "city": "Mississauga",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "111 Main St",
+      "city": "Vancouver",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-21T22:28:34Z",
+    "updatedAt": "2026-04-22T14:14:34Z"
+  },
+  {
+    "id": "order::O00003",
+    "type": "order",
+    "orderId": "O00003",
+    "customerId": "C0011",
+    "orderDate": "2026-02-22T19:02:34Z",
+    "status": "CANCELLED",
+    "channel": "MOBILE",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0008",
+        "sku": "PEAK-0008-1",
+        "name": "Portable Blender",
+        "qty": 1,
+        "unitPrice": 261.84,
+        "lineTotal": 261.84,
+        "categoryPath": [
+          "Fashion",
+          "Women",
+          "Shoes"
+        ],
+        "brand": "PeakForm"
+      },
+      {
+        "productId": "P0007",
+        "sku": "URBA-0007-1",
+        "name": "Smart Headphones",
+        "qty": 1,
+        "unitPrice": 322.86,
+        "lineTotal": 322.86,
+        "categoryPath": [
+          "Sports",
+          "Fitness",
+          "Accessories"
+        ],
+        "brand": "UrbanNest"
+      }
+    ],
+    "pricing": {
+      "subtotal": 584.7,
+      "shipping": 14.99,
+      "tax": 76.01,
+      "total": 675.7
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "111 Main St",
+      "city": "Mississauga",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "111 Main St",
+      "city": "Vancouver",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-22T07:23:34Z",
+    "updatedAt": "2026-04-22T00:02:34Z"
+  },
+  {
+    "id": "order::O00004",
+    "type": "order",
+    "orderId": "O00004",
+    "customerId": "C0012",
+    "orderDate": "2026-02-22T05:40:35Z",
+    "status": "CANCELLED",
+    "channel": "WEB",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0004",
+        "sku": "ACOU-0004-1",
+        "name": "Smart Tracker",
+        "qty": 2,
+        "unitPrice": 305.19,
+        "lineTotal": 610.38,
+        "categoryPath": [
+          "Electronics",
+          "Audio",
+          "Headphones"
+        ],
+        "brand": "AcoustiMax"
+      }
+    ],
+    "pricing": {
+      "subtotal": 610.38,
+      "shipping": 7.99,
+      "tax": 79.35,
+      "total": 697.72
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "112 Main St",
+      "city": "Toronto",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "112 Main St",
+      "city": "Vancouver",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-22T02:30:35Z",
+    "updatedAt": "2026-04-22T13:01:35Z"
+  },
+  {
+    "id": "order::O00005",
+    "type": "order",
+    "orderId": "O00005",
+    "customerId": "C0010",
+    "orderDate": "2026-02-22T12:41:35Z",
+    "status": "DELIVERED",
+    "channel": "WEB",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0015",
+        "sku": "LUMA-0015-2",
+        "name": "Premium Blender",
+        "qty": 2,
+        "unitPrice": 242.9,
+        "lineTotal": 485.8,
+        "categoryPath": [
+          "Fashion",
+          "Women",
+          "Shoes"
+        ],
+        "brand": "LumaHome"
+      },
+      {
+        "productId": "P0017",
+        "sku": "PEAK-0017-3",
+        "name": "Portable Blender",
+        "qty": 1,
+        "unitPrice": 448.65,
+        "lineTotal": 448.65,
+        "categoryPath": [
+          "Electronics",
+          "Audio",
+          "Headphones"
+        ],
+        "brand": "PeakForm"
+      }
+    ],
+    "pricing": {
+      "subtotal": 934.45,
+      "shipping": 14.99,
+      "tax": 121.48,
+      "total": 1070.92
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "110 Main St",
+      "city": "Mississauga",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "110 Main St",
+      "city": "Mississauga",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-21T23:46:35Z",
+    "updatedAt": "2026-04-22T12:04:35Z"
+  },
+  {
+    "id": "order::O00006",
+    "type": "order",
+    "orderId": "O00006",
+    "customerId": "C0007",
+    "orderDate": "2026-02-22T07:11:35Z",
+    "status": "CONFIRMED",
+    "channel": "MOBILE",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0005",
+        "sku": "LUMA-0005-2",
+        "name": "Premium Blender",
+        "qty": 2,
+        "unitPrice": 358.36,
+        "lineTotal": 716.72,
+        "categoryPath": [
+          "Sports",
+          "Fitness",
+          "Accessories"
+        ],
+        "brand": "LumaHome"
+      },
+      {
+        "productId": "P0007",
+        "sku": "URBA-0007-3",
+        "name": "Smart Headphones",
+        "qty": 2,
+        "unitPrice": 322.86,
+        "lineTotal": 645.72,
+        "categoryPath": [
+          "Sports",
+          "Fitness",
+          "Accessories"
+        ],
+        "brand": "UrbanNest"
+      },
+      {
+        "productId": "P0003",
+        "sku": "ACOU-0003-2",
+        "name": "Premium Sneakers",
+        "qty": 2,
+        "unitPrice": 184.92,
+        "lineTotal": 369.84,
+        "categoryPath": [
+          "Electronics",
+          "Audio",
+          "Headphones"
+        ],
+        "brand": "AcoustiMax"
+      }
+    ],
+    "pricing": {
+      "subtotal": 1732.28,
+      "shipping": 0,
+      "tax": 225.2,
+      "total": 1957.48
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "107 Main St",
+      "city": "Vancouver",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "107 Main St",
+      "city": "Toronto",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-22T01:35:35Z",
+    "updatedAt": "2026-04-21T21:47:35Z"
+  },
+  {
+    "id": "order::O00007",
+    "type": "order",
+    "orderId": "O00007",
+    "customerId": "C0012",
+    "orderDate": "2026-02-22T15:53:35Z",
+    "status": "DELIVERED",
+    "channel": "MOBILE",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0020",
+        "sku": "NOVA-0020-2",
+        "name": "Portable Headphones",
+        "qty": 1,
+        "unitPrice": 316.4,
+        "lineTotal": 316.4,
+        "categoryPath": [
+          "Home",
+          "Kitchen",
+          "Appliances"
+        ],
+        "brand": "NovaTech"
+      },
+      {
+        "productId": "P0008",
+        "sku": "PEAK-0008-2",
+        "name": "Portable Blender",
+        "qty": 2,
+        "unitPrice": 261.84,
+        "lineTotal": 523.68,
+        "categoryPath": [
+          "Fashion",
+          "Women",
+          "Shoes"
+        ],
+        "brand": "PeakForm"
+      },
+      {
+        "productId": "P0016",
+        "sku": "NOVA-0016-2",
+        "name": "Wireless Headphones",
+        "qty": 1,
+        "unitPrice": 485.14,
+        "lineTotal": 485.14,
+        "categoryPath": [
+          "Home",
+          "Kitchen",
+          "Appliances"
+        ],
+        "brand": "NovaTech"
+      }
+    ],
+    "pricing": {
+      "subtotal": 1325.22,
+      "shipping": 9.99,
+      "tax": 172.28,
+      "total": 1507.49
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "112 Main St",
+      "city": "Toronto",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "112 Main St",
+      "city": "Vancouver",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-22T17:10:35Z",
+    "updatedAt": "2026-04-22T00:17:35Z"
+  },
+  {
+    "id": "order::O00008",
+    "type": "order",
+    "orderId": "O00008",
+    "customerId": "C0013",
+    "orderDate": "2026-02-22T13:52:35Z",
+    "status": "SHIPPED",
+    "channel": "MARKETPLACE",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0009",
+        "sku": "LUMA-0009-1",
+        "name": "Smart Sneakers",
+        "qty": 2,
+        "unitPrice": 412.65,
+        "lineTotal": 825.3,
+        "categoryPath": [
+          "Electronics",
+          "Computers",
+          "Accessories"
+        ],
+        "brand": "LumaHome"
+      },
+      {
+        "productId": "P0014",
+        "sku": "NOVA-0014-1",
+        "name": "Wireless Headphones",
+        "qty": 2,
+        "unitPrice": 135.95,
+        "lineTotal": 271.9,
+        "categoryPath": [
+          "Electronics",
+          "Audio",
+          "Headphones"
+        ],
+        "brand": "NovaTech"
+      }
+    ],
+    "pricing": {
+      "subtotal": 1097.2,
+      "shipping": 0,
+      "tax": 142.64,
+      "total": 1239.84
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "113 Main St",
+      "city": "Mississauga",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "113 Main St",
+      "city": "Vancouver",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-22T19:11:35Z",
+    "updatedAt": "2026-04-21T23:17:35Z"
+  },
+  {
+    "id": "order::O00009",
+    "type": "order",
+    "orderId": "O00009",
+    "customerId": "C0003",
+    "orderDate": "2026-02-22T18:56:35Z",
+    "status": "CONFIRMED",
+    "channel": "MARKETPLACE",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0020",
+        "sku": "NOVA-0020-1",
+        "name": "Portable Headphones",
+        "qty": 2,
+        "unitPrice": 316.4,
+        "lineTotal": 632.8,
+        "categoryPath": [
+          "Home",
+          "Kitchen",
+          "Appliances"
+        ],
+        "brand": "NovaTech"
+      },
+      {
+        "productId": "P0004",
+        "sku": "ACOU-0004-1",
+        "name": "Smart Tracker",
+        "qty": 3,
+        "unitPrice": 305.19,
+        "lineTotal": 915.57,
+        "categoryPath": [
+          "Electronics",
+          "Audio",
+          "Headphones"
+        ],
+        "brand": "AcoustiMax"
+      },
+      {
+        "productId": "P0006",
+        "sku": "ACOU-0006-1",
+        "name": "Wireless Tracker",
+        "qty": 2,
+        "unitPrice": 215.55,
+        "lineTotal": 431.1,
+        "categoryPath": [
+          "Sports",
+          "Fitness",
+          "Accessories"
+        ],
+        "brand": "AcoustiMax"
+      }
+    ],
+    "pricing": {
+      "subtotal": 1979.47,
+      "shipping": 14.99,
+      "tax": 257.33,
+      "total": 2251.79
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "103 Main St",
+      "city": "Toronto",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "103 Main St",
+      "city": "Mississauga",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-21T21:57:35Z",
+    "updatedAt": "2026-04-22T00:07:35Z"
+  },
+  {
+    "id": "order::O00010",
+    "type": "order",
+    "orderId": "O00010",
+    "customerId": "C0002",
+    "orderDate": "2026-02-22T15:31:35Z",
+    "status": "DELIVERED",
+    "channel": "MARKETPLACE",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0011",
+        "sku": "URBA-0011-1",
+        "name": "Premium Headphones",
+        "qty": 2,
+        "unitPrice": 458.92,
+        "lineTotal": 917.84,
+        "categoryPath": [
+          "Fashion",
+          "Women",
+          "Shoes"
+        ],
+        "brand": "UrbanNest"
+      },
+      {
+        "productId": "P0001",
+        "sku": "ACOU-0001-1",
+        "name": "Smart Sneakers",
+        "qty": 2,
+        "unitPrice": 358.38,
+        "lineTotal": 716.76,
+        "categoryPath": [
+          "Electronics",
+          "Audio",
+          "Headphones"
+        ],
+        "brand": "AcoustiMax"
+      },
+      {
+        "productId": "P0014",
+        "sku": "NOVA-0014-2",
+        "name": "Wireless Headphones",
+        "qty": 3,
+        "unitPrice": 135.95,
+        "lineTotal": 407.85,
+        "categoryPath": [
+          "Electronics",
+          "Audio",
+          "Headphones"
+        ],
+        "brand": "NovaTech"
+      }
+    ],
+    "pricing": {
+      "subtotal": 2042.45,
+      "shipping": 7.99,
+      "tax": 265.52,
+      "total": 2315.96
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "102 Main St",
+      "city": "Toronto",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "102 Main St",
+      "city": "Mississauga",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-22T03:43:35Z",
+    "updatedAt": "2026-04-21T23:19:35Z"
+  },
+  {
+    "id": "order::O00011",
+    "type": "order",
+    "orderId": "O00011",
+    "customerId": "C0015",
+    "orderDate": "2026-02-22T04:39:35Z",
+    "status": "PLACED",
+    "channel": "MOBILE",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0008",
+        "sku": "PEAK-0008-3",
+        "name": "Portable Blender",
+        "qty": 3,
+        "unitPrice": 261.84,
+        "lineTotal": 785.52,
+        "categoryPath": [
+          "Fashion",
+          "Women",
+          "Shoes"
+        ],
+        "brand": "PeakForm"
+      },
+      {
+        "productId": "P0015",
+        "sku": "LUMA-0015-2",
+        "name": "Premium Blender",
+        "qty": 3,
+        "unitPrice": 242.9,
+        "lineTotal": 728.7,
+        "categoryPath": [
+          "Fashion",
+          "Women",
+          "Shoes"
+        ],
+        "brand": "LumaHome"
+      }
+    ],
+    "pricing": {
+      "subtotal": 1514.22,
+      "shipping": 9.99,
+      "tax": 196.85,
+      "total": 1721.06
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "115 Main St",
+      "city": "Toronto",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "115 Main St",
+      "city": "Vancouver",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-22T15:19:35Z",
+    "updatedAt": "2026-04-22T04:53:35Z"
+  },
+  {
+    "id": "order::O00012",
+    "type": "order",
+    "orderId": "O00012",
+    "customerId": "C0002",
+    "orderDate": "2026-02-21T23:29:35Z",
+    "status": "DELIVERED",
+    "channel": "MARKETPLACE",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0014",
+        "sku": "NOVA-0014-3",
+        "name": "Wireless Headphones",
+        "qty": 2,
+        "unitPrice": 135.95,
+        "lineTotal": 271.9,
+        "categoryPath": [
+          "Electronics",
+          "Audio",
+          "Headphones"
+        ],
+        "brand": "NovaTech"
+      }
+    ],
+    "pricing": {
+      "subtotal": 271.9,
+      "shipping": 7.99,
+      "tax": 35.35,
+      "total": 315.24
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "102 Main St",
+      "city": "Toronto",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "102 Main St",
+      "city": "Mississauga",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-22T04:46:35Z",
+    "updatedAt": "2026-04-22T06:14:35Z"
+  },
+  {
+    "id": "order::O00013",
+    "type": "order",
+    "orderId": "O00013",
+    "customerId": "C0008",
+    "orderDate": "2026-02-22T12:57:35Z",
+    "status": "SHIPPED",
+    "channel": "WEB",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0017",
+        "sku": "PEAK-0017-3",
+        "name": "Portable Blender",
+        "qty": 3,
+        "unitPrice": 448.65,
+        "lineTotal": 1345.95,
+        "categoryPath": [
+          "Electronics",
+          "Audio",
+          "Headphones"
+        ],
+        "brand": "PeakForm"
+      },
+      {
+        "productId": "P0012",
+        "sku": "ACOU-0012-1",
+        "name": "Portable Headphones",
+        "qty": 2,
+        "unitPrice": 361.22,
+        "lineTotal": 722.44,
+        "categoryPath": [
+          "Electronics",
+          "Audio",
+          "Headphones"
+        ],
+        "brand": "AcoustiMax"
+      },
+      {
+        "productId": "P0014",
+        "sku": "NOVA-0014-2",
+        "name": "Wireless Headphones",
+        "qty": 3,
+        "unitPrice": 135.95,
+        "lineTotal": 407.85,
+        "categoryPath": [
+          "Electronics",
+          "Audio",
+          "Headphones"
+        ],
+        "brand": "NovaTech"
+      }
+    ],
+    "pricing": {
+      "subtotal": 2476.24,
+      "shipping": 9.99,
+      "tax": 321.91,
+      "total": 2808.14
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "108 Main St",
+      "city": "Mississauga",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "108 Main St",
+      "city": "Toronto",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-22T17:24:35Z",
+    "updatedAt": "2026-04-22T14:57:35Z"
+  },
+  {
+    "id": "order::O00014",
+    "type": "order",
+    "orderId": "O00014",
+    "customerId": "C0002",
+    "orderDate": "2026-02-22T21:03:35Z",
+    "status": "SHIPPED",
+    "channel": "MARKETPLACE",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0010",
+        "sku": "ACOU-0010-1",
+        "name": "Smart Sneakers",
+        "qty": 1,
+        "unitPrice": 442.05,
+        "lineTotal": 442.05,
+        "categoryPath": [
+          "Home",
+          "Kitchen",
+          "Appliances"
+        ],
+        "brand": "AcoustiMax"
+      }
+    ],
+    "pricing": {
+      "subtotal": 442.05,
+      "shipping": 7.99,
+      "tax": 57.47,
+      "total": 507.51
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "102 Main St",
+      "city": "Toronto",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "102 Main St",
+      "city": "Mississauga",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-22T03:18:35Z",
+    "updatedAt": "2026-04-22T17:12:35Z"
+  },
+  {
+    "id": "order::O00015",
+    "type": "order",
+    "orderId": "O00015",
+    "customerId": "C0002",
+    "orderDate": "2026-02-22T09:54:35Z",
+    "status": "DELIVERED",
+    "channel": "WEB",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0019",
+        "sku": "NOVA-0019-2",
+        "name": "Wireless Blender",
+        "qty": 2,
+        "unitPrice": 89.94,
+        "lineTotal": 179.88,
+        "categoryPath": [
+          "Sports",
+          "Fitness",
+          "Accessories"
+        ],
+        "brand": "NovaTech"
+      }
+    ],
+    "pricing": {
+      "subtotal": 179.88,
+      "shipping": 14.99,
+      "tax": 23.38,
+      "total": 218.25
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "102 Main St",
+      "city": "Toronto",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "102 Main St",
+      "city": "Mississauga",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-22T19:46:35Z",
+    "updatedAt": "2026-04-22T12:54:35Z"
+  },
+  {
+    "id": "order::O00016",
+    "type": "order",
+    "orderId": "O00016",
+    "customerId": "C0003",
+    "orderDate": "2026-02-22T11:23:35Z",
+    "status": "DELIVERED",
+    "channel": "MARKETPLACE",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0010",
+        "sku": "ACOU-0010-1",
+        "name": "Smart Sneakers",
+        "qty": 1,
+        "unitPrice": 442.05,
+        "lineTotal": 442.05,
+        "categoryPath": [
+          "Home",
+          "Kitchen",
+          "Appliances"
+        ],
+        "brand": "AcoustiMax"
+      },
+      {
+        "productId": "P0003",
+        "sku": "ACOU-0003-1",
+        "name": "Premium Sneakers",
+        "qty": 3,
+        "unitPrice": 184.92,
+        "lineTotal": 554.76,
+        "categoryPath": [
+          "Electronics",
+          "Audio",
+          "Headphones"
+        ],
+        "brand": "AcoustiMax"
+      },
+      {
+        "productId": "P0008",
+        "sku": "PEAK-0008-2",
+        "name": "Portable Blender",
+        "qty": 3,
+        "unitPrice": 261.84,
+        "lineTotal": 785.52,
+        "categoryPath": [
+          "Fashion",
+          "Women",
+          "Shoes"
+        ],
+        "brand": "PeakForm"
+      }
+    ],
+    "pricing": {
+      "subtotal": 1782.33,
+      "shipping": 14.99,
+      "tax": 231.7,
+      "total": 2029.02
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "103 Main St",
+      "city": "Toronto",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "103 Main St",
+      "city": "Mississauga",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-22T06:53:35Z",
+    "updatedAt": "2026-04-22T11:06:35Z"
+  },
+  {
+    "id": "order::O00017",
+    "type": "order",
+    "orderId": "O00017",
+    "customerId": "C0012",
+    "orderDate": "2026-02-22T12:30:35Z",
+    "status": "CONFIRMED",
+    "channel": "MARKETPLACE",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0016",
+        "sku": "NOVA-0016-2",
+        "name": "Wireless Headphones",
+        "qty": 1,
+        "unitPrice": 485.14,
+        "lineTotal": 485.14,
+        "categoryPath": [
+          "Home",
+          "Kitchen",
+          "Appliances"
+        ],
+        "brand": "NovaTech"
+      },
+      {
+        "productId": "P0010",
+        "sku": "ACOU-0010-1",
+        "name": "Smart Sneakers",
+        "qty": 3,
+        "unitPrice": 442.05,
+        "lineTotal": 1326.15,
+        "categoryPath": [
+          "Home",
+          "Kitchen",
+          "Appliances"
+        ],
+        "brand": "AcoustiMax"
+      },
+      {
+        "productId": "P0002",
+        "sku": "ACOU-0002-1",
+        "name": "Portable Headphones",
+        "qty": 3,
+        "unitPrice": 101.53,
+        "lineTotal": 304.59,
+        "categoryPath": [
+          "Electronics",
+          "Computers",
+          "Accessories"
+        ],
+        "brand": "AcoustiMax"
+      }
+    ],
+    "pricing": {
+      "subtotal": 2115.88,
+      "shipping": 0,
+      "tax": 275.06,
+      "total": 2390.94
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "112 Main St",
+      "city": "Toronto",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "112 Main St",
+      "city": "Vancouver",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-22T01:24:35Z",
+    "updatedAt": "2026-04-21T22:57:35Z"
+  },
+  {
+    "id": "order::O00018",
+    "type": "order",
+    "orderId": "O00018",
+    "customerId": "C0013",
+    "orderDate": "2026-02-22T12:14:35Z",
+    "status": "DELIVERED",
+    "channel": "MARKETPLACE",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0020",
+        "sku": "NOVA-0020-2",
+        "name": "Portable Headphones",
+        "qty": 2,
+        "unitPrice": 316.4,
+        "lineTotal": 632.8,
+        "categoryPath": [
+          "Home",
+          "Kitchen",
+          "Appliances"
+        ],
+        "brand": "NovaTech"
+      },
+      {
+        "productId": "P0019",
+        "sku": "NOVA-0019-2",
+        "name": "Wireless Blender",
+        "qty": 1,
+        "unitPrice": 89.94,
+        "lineTotal": 89.94,
+        "categoryPath": [
+          "Sports",
+          "Fitness",
+          "Accessories"
+        ],
+        "brand": "NovaTech"
+      }
+    ],
+    "pricing": {
+      "subtotal": 722.74,
+      "shipping": 9.99,
+      "tax": 93.96,
+      "total": 826.69
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "113 Main St",
+      "city": "Mississauga",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "113 Main St",
+      "city": "Vancouver",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-22T03:06:35Z",
+    "updatedAt": "2026-04-22T04:40:35Z"
+  },
+  {
+    "id": "order::O00019",
+    "type": "order",
+    "orderId": "O00019",
+    "customerId": "C0008",
+    "orderDate": "2026-02-22T10:09:35Z",
+    "status": "DELIVERED",
+    "channel": "MOBILE",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0015",
+        "sku": "LUMA-0015-2",
+        "name": "Premium Blender",
+        "qty": 3,
+        "unitPrice": 242.9,
+        "lineTotal": 728.7,
+        "categoryPath": [
+          "Fashion",
+          "Women",
+          "Shoes"
+        ],
+        "brand": "LumaHome"
+      },
+      {
+        "productId": "P0009",
+        "sku": "LUMA-0009-2",
+        "name": "Smart Sneakers",
+        "qty": 3,
+        "unitPrice": 412.65,
+        "lineTotal": 1237.95,
+        "categoryPath": [
+          "Electronics",
+          "Computers",
+          "Accessories"
+        ],
+        "brand": "LumaHome"
+      },
+      {
+        "productId": "P0006",
+        "sku": "ACOU-0006-1",
+        "name": "Wireless Tracker",
+        "qty": 1,
+        "unitPrice": 215.55,
+        "lineTotal": 215.55,
+        "categoryPath": [
+          "Sports",
+          "Fitness",
+          "Accessories"
+        ],
+        "brand": "AcoustiMax"
+      }
+    ],
+    "pricing": {
+      "subtotal": 2182.2,
+      "shipping": 9.99,
+      "tax": 283.69,
+      "total": 2475.88
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "108 Main St",
+      "city": "Mississauga",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "108 Main St",
+      "city": "Toronto",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-21T22:39:35Z",
+    "updatedAt": "2026-04-22T17:57:35Z"
+  },
+  {
+    "id": "order::O00020",
+    "type": "order",
+    "orderId": "O00020",
+    "customerId": "C0002",
+    "orderDate": "2026-02-22T19:40:35Z",
+    "status": "DELIVERED",
+    "channel": "WEB",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0009",
+        "sku": "LUMA-0009-2",
+        "name": "Smart Sneakers",
+        "qty": 1,
+        "unitPrice": 412.65,
+        "lineTotal": 412.65,
+        "categoryPath": [
+          "Electronics",
+          "Computers",
+          "Accessories"
+        ],
+        "brand": "LumaHome"
+      },
+      {
+        "productId": "P0011",
+        "sku": "URBA-0011-1",
+        "name": "Premium Headphones",
+        "qty": 3,
+        "unitPrice": 458.92,
+        "lineTotal": 1376.76,
+        "categoryPath": [
+          "Fashion",
+          "Women",
+          "Shoes"
+        ],
+        "brand": "UrbanNest"
+      }
+    ],
+    "pricing": {
+      "subtotal": 1789.41,
+      "shipping": 14.99,
+      "tax": 232.62,
+      "total": 2037.02
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "102 Main St",
+      "city": "Toronto",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "102 Main St",
+      "city": "Mississauga",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-22T03:50:35Z",
+    "updatedAt": "2026-04-22T09:11:35Z"
+  },
+  {
+    "id": "order::O00021",
+    "type": "order",
+    "orderId": "O00021",
+    "customerId": "C0008",
+    "orderDate": "2026-02-22T02:43:35Z",
+    "status": "SHIPPED",
+    "channel": "WEB",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0001",
+        "sku": "ACOU-0001-1",
+        "name": "Smart Sneakers",
+        "qty": 3,
+        "unitPrice": 358.38,
+        "lineTotal": 1075.14,
+        "categoryPath": [
+          "Electronics",
+          "Audio",
+          "Headphones"
+        ],
+        "brand": "AcoustiMax"
+      }
+    ],
+    "pricing": {
+      "subtotal": 1075.14,
+      "shipping": 7.99,
+      "tax": 139.77,
+      "total": 1222.9
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "108 Main St",
+      "city": "Mississauga",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "108 Main St",
+      "city": "Toronto",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-22T02:40:35Z",
+    "updatedAt": "2026-04-22T07:36:35Z"
+  },
+  {
+    "id": "order::O00022",
+    "type": "order",
+    "orderId": "O00022",
+    "customerId": "C0009",
+    "orderDate": "2026-02-22T04:11:35Z",
+    "status": "CANCELLED",
+    "channel": "MARKETPLACE",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0009",
+        "sku": "LUMA-0009-1",
+        "name": "Smart Sneakers",
+        "qty": 2,
+        "unitPrice": 412.65,
+        "lineTotal": 825.3,
+        "categoryPath": [
+          "Electronics",
+          "Computers",
+          "Accessories"
+        ],
+        "brand": "LumaHome"
+      },
+      {
+        "productId": "P0014",
+        "sku": "NOVA-0014-3",
+        "name": "Wireless Headphones",
+        "qty": 2,
+        "unitPrice": 135.95,
+        "lineTotal": 271.9,
+        "categoryPath": [
+          "Electronics",
+          "Audio",
+          "Headphones"
+        ],
+        "brand": "NovaTech"
+      },
+      {
+        "productId": "P0016",
+        "sku": "NOVA-0016-2",
+        "name": "Wireless Headphones",
+        "qty": 1,
+        "unitPrice": 485.14,
+        "lineTotal": 485.14,
+        "categoryPath": [
+          "Home",
+          "Kitchen",
+          "Appliances"
+        ],
+        "brand": "NovaTech"
+      }
+    ],
+    "pricing": {
+      "subtotal": 1582.34,
+      "shipping": 7.99,
+      "tax": 205.7,
+      "total": 1796.03
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "109 Main St",
+      "city": "Mississauga",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "109 Main St",
+      "city": "Toronto",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-22T16:52:35Z",
+    "updatedAt": "2026-04-22T19:09:35Z"
+  },
+  {
+    "id": "order::O00023",
+    "type": "order",
+    "orderId": "O00023",
+    "customerId": "C0005",
+    "orderDate": "2026-02-22T10:32:35Z",
+    "status": "DELIVERED",
+    "channel": "WEB",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0019",
+        "sku": "NOVA-0019-3",
+        "name": "Wireless Blender",
+        "qty": 2,
+        "unitPrice": 89.94,
+        "lineTotal": 179.88,
+        "categoryPath": [
+          "Sports",
+          "Fitness",
+          "Accessories"
+        ],
+        "brand": "NovaTech"
+      },
+      {
+        "productId": "P0016",
+        "sku": "NOVA-0016-2",
+        "name": "Wireless Headphones",
+        "qty": 2,
+        "unitPrice": 485.14,
+        "lineTotal": 970.28,
+        "categoryPath": [
+          "Home",
+          "Kitchen",
+          "Appliances"
+        ],
+        "brand": "NovaTech"
+      },
+      {
+        "productId": "P0005",
+        "sku": "LUMA-0005-3",
+        "name": "Premium Blender",
+        "qty": 2,
+        "unitPrice": 358.36,
+        "lineTotal": 716.72,
+        "categoryPath": [
+          "Sports",
+          "Fitness",
+          "Accessories"
+        ],
+        "brand": "LumaHome"
+      }
+    ],
+    "pricing": {
+      "subtotal": 1866.88,
+      "shipping": 14.99,
+      "tax": 242.69,
+      "total": 2124.56
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "105 Main St",
+      "city": "Vancouver",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "105 Main St",
+      "city": "Vancouver",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-21T21:43:35Z",
+    "updatedAt": "2026-04-22T13:22:35Z"
+  },
+  {
+    "id": "order::O00024",
+    "type": "order",
+    "orderId": "O00024",
+    "customerId": "C0008",
+    "orderDate": "2026-02-22T06:30:35Z",
+    "status": "PLACED",
+    "channel": "WEB",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0005",
+        "sku": "LUMA-0005-3",
+        "name": "Premium Blender",
+        "qty": 3,
+        "unitPrice": 358.36,
+        "lineTotal": 1075.08,
+        "categoryPath": [
+          "Sports",
+          "Fitness",
+          "Accessories"
+        ],
+        "brand": "LumaHome"
+      }
+    ],
+    "pricing": {
+      "subtotal": 1075.08,
+      "shipping": 9.99,
+      "tax": 139.76,
+      "total": 1224.83
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "108 Main St",
+      "city": "Mississauga",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "108 Main St",
+      "city": "Toronto",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-22T03:34:35Z",
+    "updatedAt": "2026-04-22T05:56:35Z"
+  },
+  {
+    "id": "order::O00025",
+    "type": "order",
+    "orderId": "O00025",
+    "customerId": "C0006",
+    "orderDate": "2026-02-21T23:59:35Z",
+    "status": "CONFIRMED",
+    "channel": "MARKETPLACE",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0013",
+        "sku": "URBA-0013-2",
+        "name": "Portable Tracker",
+        "qty": 3,
+        "unitPrice": 212.09,
+        "lineTotal": 636.27,
+        "categoryPath": [
+          "Electronics",
+          "Computers",
+          "Accessories"
+        ],
+        "brand": "UrbanNest"
+      },
+      {
+        "productId": "P0003",
+        "sku": "ACOU-0003-2",
+        "name": "Premium Sneakers",
+        "qty": 2,
+        "unitPrice": 184.92,
+        "lineTotal": 369.84,
+        "categoryPath": [
+          "Electronics",
+          "Audio",
+          "Headphones"
+        ],
+        "brand": "AcoustiMax"
+      },
+      {
+        "productId": "P0011",
+        "sku": "URBA-0011-1",
+        "name": "Premium Headphones",
+        "qty": 3,
+        "unitPrice": 458.92,
+        "lineTotal": 1376.76,
+        "categoryPath": [
+          "Fashion",
+          "Women",
+          "Shoes"
+        ],
+        "brand": "UrbanNest"
+      }
+    ],
+    "pricing": {
+      "subtotal": 2382.87,
+      "shipping": 0,
+      "tax": 309.77,
+      "total": 2692.64
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "106 Main St",
+      "city": "Mississauga",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "106 Main St",
+      "city": "Toronto",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-22T11:43:35Z",
+    "updatedAt": "2026-04-22T13:46:35Z"
+  }
+]

@@ -1,0 +1,4156 @@
+[
+  {
+    "id": "product::P0001",
+    "type": "product",
+    "productId": "P0001",
+    "name": "Smart Sneakers",
+    "brand": "AcoustiMax",
+    "categories": [
+      "Electronics",
+      "Audio",
+      "Headphones"
+    ],
+    "price": {
+      "amount": 377.24,
+      "currency": "USD",
+      "discountPct": 5,
+      "effectiveAmount": 358.38
+    },
+    "inventory": {
+      "available": 27,
+      "reserved": 6,
+      "warehouse": "WH-01",
+      "lastUpdated": "2026-04-18T20:30:34Z"
+    },
+    "variants": [
+      {
+        "sku": "ACOU-0001-1",
+        "color": "Black",
+        "stock": 27
+      }
+    ],
+    "attributes": {
+      "rating": 3.6,
+      "featured": true
+    },
+    "createdAt": "2025-12-24T04:17:34Z",
+    "updatedAt": "2026-04-18T00:59:34Z"
+  },
+  {
+    "id": "product::P0002",
+    "type": "product",
+    "productId": "P0002",
+    "name": "Portable Headphones",
+    "brand": "AcoustiMax",
+    "categories": [
+      "Electronics",
+      "Computers",
+      "Accessories"
+    ],
+    "price": {
+      "amount": 119.45,
+      "currency": "USD",
+      "discountPct": 15,
+      "effectiveAmount": 101.53
+    },
+    "inventory": {
+      "available": 67,
+      "reserved": 2,
+      "warehouse": "WH-03",
+      "lastUpdated": "2026-04-18T07:06:34Z"
+    },
+    "variants": [
+      {
+        "sku": "ACOU-0002-1",
+        "color": "Silver",
+        "stock": 67
+      }
+    ],
+    "attributes": {
+      "rating": 4.0,
+      "featured": true
+    },
+    "createdAt": "2025-12-24T14:11:34Z",
+    "updatedAt": "2026-04-18T10:02:34Z"
+  },
+  {
+    "id": "product::P0003",
+    "type": "product",
+    "productId": "P0003",
+    "name": "Premium Sneakers",
+    "brand": "AcoustiMax",
+    "categories": [
+      "Electronics",
+      "Audio",
+      "Headphones"
+    ],
+    "price": {
+      "amount": 205.47,
+      "currency": "USD",
+      "discountPct": 10,
+      "effectiveAmount": 184.92
+    },
+    "inventory": {
+      "available": 200,
+      "reserved": 1,
+      "warehouse": "WH-02",
+      "lastUpdated": "2026-04-18T18:50:34Z"
+    },
+    "variants": [
+      {
+        "sku": "ACOU-0003-1",
+        "color": "Blue",
+        "stock": 87
+      },
+      {
+        "sku": "ACOU-0003-2",
+        "color": "Black",
+        "stock": 113
+      }
+    ],
+    "attributes": {
+      "rating": 4.3,
+      "featured": false
+    },
+    "createdAt": "2025-12-24T01:49:34Z",
+    "updatedAt": "2026-04-18T14:58:34Z"
+  },
+  {
+    "id": "product::P0004",
+    "type": "product",
+    "productId": "P0004",
+    "name": "Smart Tracker",
+    "brand": "AcoustiMax",
+    "categories": [
+      "Electronics",
+      "Audio",
+      "Headphones"
+    ],
+    "price": {
+      "amount": 339.1,
+      "currency": "USD",
+      "discountPct": 10,
+      "effectiveAmount": 305.19
+    },
+    "inventory": {
+      "available": 119,
+      "reserved": 4,
+      "warehouse": "WH-02",
+      "lastUpdated": "2026-04-17T23:50:34Z"
+    },
+    "variants": [
+      {
+        "sku": "ACOU-0004-1",
+        "color": "White",
+        "stock": 119
+      }
+    ],
+    "attributes": {
+      "rating": 4.7,
+      "featured": true
+    },
+    "createdAt": "2025-12-24T08:53:34Z",
+    "updatedAt": "2026-04-18T09:24:34Z"
+  },
+  {
+    "id": "product::P0005",
+    "type": "product",
+    "productId": "P0005",
+    "name": "Premium Blender",
+    "brand": "LumaHome",
+    "categories": [
+      "Sports",
+      "Fitness",
+      "Accessories"
+    ],
+    "price": {
+      "amount": 358.36,
+      "currency": "USD",
+      "discountPct": 0,
+      "effectiveAmount": 358.36
+    },
+    "inventory": {
+      "available": 199,
+      "reserved": 10,
+      "warehouse": "WH-03",
+      "lastUpdated": "2026-04-18T02:31:34Z"
+    },
+    "variants": [
+      {
+        "sku": "LUMA-0005-1",
+        "color": "White",
+        "stock": 91
+      },
+      {
+        "sku": "LUMA-0005-2",
+        "color": "White",
+        "stock": 78
+      },
+      {
+        "sku": "LUMA-0005-3",
+        "color": "Red",
+        "stock": 30
+      }
+    ],
+    "attributes": {
+      "rating": 3.8,
+      "featured": false
+    },
+    "createdAt": "2025-12-24T19:37:34Z",
+    "updatedAt": "2026-04-18T13:42:34Z"
+  },
+  {
+    "id": "product::P0006",
+    "type": "product",
+    "productId": "P0006",
+    "name": "Wireless Tracker",
+    "brand": "AcoustiMax",
+    "categories": [
+      "Sports",
+      "Fitness",
+      "Accessories"
+    ],
+    "price": {
+      "amount": 215.55,
+      "currency": "USD",
+      "discountPct": 0,
+      "effectiveAmount": 215.55
+    },
+    "inventory": {
+      "available": 82,
+      "reserved": 6,
+      "warehouse": "WH-03",
+      "lastUpdated": "2026-04-18T05:52:34Z"
+    },
+    "variants": [
+      {
+        "sku": "ACOU-0006-1",
+        "color": "Blue",
+        "stock": 82
+      }
+    ],
+    "attributes": {
+      "rating": 3.7,
+      "featured": true
+    },
+    "createdAt": "2025-12-24T13:06:34Z",
+    "updatedAt": "2026-04-18T02:22:34Z"
+  },
+  {
+    "id": "product::P0007",
+    "type": "product",
+    "productId": "P0007",
+    "name": "Smart Headphones",
+    "brand": "UrbanNest",
+    "categories": [
+      "Sports",
+      "Fitness",
+      "Accessories"
+    ],
+    "price": {
+      "amount": 379.83,
+      "currency": "USD",
+      "discountPct": 15,
+      "effectiveAmount": 322.86
+    },
+    "inventory": {
+      "available": 174,
+      "reserved": 1,
+      "warehouse": "WH-01",
+      "lastUpdated": "2026-04-18T00:06:34Z"
+    },
+    "variants": [
+      {
+        "sku": "URBA-0007-1",
+        "color": "Blue",
+        "stock": 61
+      },
+      {
+        "sku": "URBA-0007-2",
+        "color": "White",
+        "stock": 38
+      },
+      {
+        "sku": "URBA-0007-3",
+        "color": "Red",
+        "stock": 75
+      }
+    ],
+    "attributes": {
+      "rating": 3.7,
+      "featured": false
+    },
+    "createdAt": "2025-12-24T01:10:34Z",
+    "updatedAt": "2026-04-18T19:21:34Z"
+  },
+  {
+    "id": "product::P0008",
+    "type": "product",
+    "productId": "P0008",
+    "name": "Portable Blender",
+    "brand": "PeakForm",
+    "categories": [
+      "Fashion",
+      "Women",
+      "Shoes"
+    ],
+    "price": {
+      "amount": 308.05,
+      "currency": "USD",
+      "discountPct": 15,
+      "effectiveAmount": 261.84
+    },
+    "inventory": {
+      "available": 259,
+      "reserved": 1,
+      "warehouse": "WH-02",
+      "lastUpdated": "2026-04-18T06:41:34Z"
+    },
+    "variants": [
+      {
+        "sku": "PEAK-0008-1",
+        "color": "Silver",
+        "stock": 42
+      },
+      {
+        "sku": "PEAK-0008-2",
+        "color": "Black",
+        "stock": 120
+      },
+      {
+        "sku": "PEAK-0008-3",
+        "color": "Black",
+        "stock": 97
+      }
+    ],
+    "attributes": {
+      "rating": 3.7,
+      "featured": true
+    },
+    "createdAt": "2025-12-24T12:32:34Z",
+    "updatedAt": "2026-04-18T04:26:34Z"
+  },
+  {
+    "id": "product::P0009",
+    "type": "product",
+    "productId": "P0009",
+    "name": "Smart Sneakers",
+    "brand": "LumaHome",
+    "categories": [
+      "Electronics",
+      "Computers",
+      "Accessories"
+    ],
+    "price": {
+      "amount": 458.5,
+      "currency": "USD",
+      "discountPct": 10,
+      "effectiveAmount": 412.65
+    },
+    "inventory": {
+      "available": 166,
+      "reserved": 5,
+      "warehouse": "WH-02",
+      "lastUpdated": "2026-04-18T20:52:34Z"
+    },
+    "variants": [
+      {
+        "sku": "LUMA-0009-1",
+        "color": "Silver",
+        "stock": 74
+      },
+      {
+        "sku": "LUMA-0009-2",
+        "color": "White",
+        "stock": 35
+      },
+      {
+        "sku": "LUMA-0009-3",
+        "color": "White",
+        "stock": 57
+      }
+    ],
+    "attributes": {
+      "rating": 3.7,
+      "featured": false
+    },
+    "createdAt": "2025-12-24T11:02:34Z",
+    "updatedAt": "2026-04-18T13:21:34Z"
+  },
+  {
+    "id": "product::P0010",
+    "type": "product",
+    "productId": "P0010",
+    "name": "Smart Sneakers",
+    "brand": "AcoustiMax",
+    "categories": [
+      "Home",
+      "Kitchen",
+      "Appliances"
+    ],
+    "price": {
+      "amount": 442.05,
+      "currency": "USD",
+      "discountPct": 0,
+      "effectiveAmount": 442.05
+    },
+    "inventory": {
+      "available": 103,
+      "reserved": 2,
+      "warehouse": "WH-01",
+      "lastUpdated": "2026-04-17T23:00:34Z"
+    },
+    "variants": [
+      {
+        "sku": "ACOU-0010-1",
+        "color": "Red",
+        "stock": 103
+      }
+    ],
+    "attributes": {
+      "rating": 4.2,
+      "featured": true
+    },
+    "createdAt": "2025-12-24T12:29:34Z",
+    "updatedAt": "2026-04-18T03:31:34Z"
+  },
+  {
+    "id": "product::P0011",
+    "type": "product",
+    "productId": "P0011",
+    "name": "Premium Headphones",
+    "brand": "UrbanNest",
+    "categories": [
+      "Fashion",
+      "Women",
+      "Shoes"
+    ],
+    "price": {
+      "amount": 483.07,
+      "currency": "USD",
+      "discountPct": 5,
+      "effectiveAmount": 458.92
+    },
+    "inventory": {
+      "available": 210,
+      "reserved": 3,
+      "warehouse": "WH-01",
+      "lastUpdated": "2026-04-18T19:20:34Z"
+    },
+    "variants": [
+      {
+        "sku": "URBA-0011-1",
+        "color": "Red",
+        "stock": 49
+      },
+      {
+        "sku": "URBA-0011-2",
+        "color": "Blue",
+        "stock": 95
+      },
+      {
+        "sku": "URBA-0011-3",
+        "color": "Silver",
+        "stock": 66
+      }
+    ],
+    "attributes": {
+      "rating": 4.0,
+      "featured": true
+    },
+    "createdAt": "2025-12-24T01:26:34Z",
+    "updatedAt": "2026-04-18T14:00:34Z"
+  },
+  {
+    "id": "product::P0012",
+    "type": "product",
+    "productId": "P0012",
+    "name": "Portable Headphones",
+    "brand": "AcoustiMax",
+    "categories": [
+      "Electronics",
+      "Audio",
+      "Headphones"
+    ],
+    "price": {
+      "amount": 361.22,
+      "currency": "USD",
+      "discountPct": 0,
+      "effectiveAmount": 361.22
+    },
+    "inventory": {
+      "available": 18,
+      "reserved": 8,
+      "warehouse": "WH-01",
+      "lastUpdated": "2026-04-18T12:01:34Z"
+    },
+    "variants": [
+      {
+        "sku": "ACOU-0012-1",
+        "color": "Black",
+        "stock": 18
+      }
+    ],
+    "attributes": {
+      "rating": 4.4,
+      "featured": true
+    },
+    "createdAt": "2025-12-24T03:07:34Z",
+    "updatedAt": "2026-04-18T17:01:34Z"
+  },
+  {
+    "id": "product::P0013",
+    "type": "product",
+    "productId": "P0013",
+    "name": "Portable Tracker",
+    "brand": "UrbanNest",
+    "categories": [
+      "Electronics",
+      "Computers",
+      "Accessories"
+    ],
+    "price": {
+      "amount": 249.52,
+      "currency": "USD",
+      "discountPct": 15,
+      "effectiveAmount": 212.09
+    },
+    "inventory": {
+      "available": 56,
+      "reserved": 6,
+      "warehouse": "WH-02",
+      "lastUpdated": "2026-04-18T19:41:34Z"
+    },
+    "variants": [
+      {
+        "sku": "URBA-0013-1",
+        "color": "Black",
+        "stock": 34
+      },
+      {
+        "sku": "URBA-0013-2",
+        "color": "Red",
+        "stock": 22
+      }
+    ],
+    "attributes": {
+      "rating": 4.4,
+      "featured": true
+    },
+    "createdAt": "2025-12-24T19:27:34Z",
+    "updatedAt": "2026-04-18T07:47:34Z"
+  },
+  {
+    "id": "product::P0014",
+    "type": "product",
+    "productId": "P0014",
+    "name": "Wireless Headphones",
+    "brand": "NovaTech",
+    "categories": [
+      "Electronics",
+      "Audio",
+      "Headphones"
+    ],
+    "price": {
+      "amount": 143.11,
+      "currency": "USD",
+      "discountPct": 5,
+      "effectiveAmount": 135.95
+    },
+    "inventory": {
+      "available": 176,
+      "reserved": 7,
+      "warehouse": "WH-03",
+      "lastUpdated": "2026-04-18T18:11:34Z"
+    },
+    "variants": [
+      {
+        "sku": "NOVA-0014-1",
+        "color": "White",
+        "stock": 67
+      },
+      {
+        "sku": "NOVA-0014-2",
+        "color": "White",
+        "stock": 64
+      },
+      {
+        "sku": "NOVA-0014-3",
+        "color": "Red",
+        "stock": 45
+      }
+    ],
+    "attributes": {
+      "rating": 3.6,
+      "featured": true
+    },
+    "createdAt": "2025-12-24T18:20:34Z",
+    "updatedAt": "2026-04-18T13:27:34Z"
+  },
+  {
+    "id": "product::P0015",
+    "type": "product",
+    "productId": "P0015",
+    "name": "Premium Blender",
+    "brand": "LumaHome",
+    "categories": [
+      "Fashion",
+      "Women",
+      "Shoes"
+    ],
+    "price": {
+      "amount": 255.68,
+      "currency": "USD",
+      "discountPct": 5,
+      "effectiveAmount": 242.9
+    },
+    "inventory": {
+      "available": 75,
+      "reserved": 7,
+      "warehouse": "WH-02",
+      "lastUpdated": "2026-04-18T07:05:34Z"
+    },
+    "variants": [
+      {
+        "sku": "LUMA-0015-1",
+        "color": "White",
+        "stock": 17
+      },
+      {
+        "sku": "LUMA-0015-2",
+        "color": "Black",
+        "stock": 58
+      }
+    ],
+    "attributes": {
+      "rating": 4.5,
+      "featured": false
+    },
+    "createdAt": "2025-12-24T16:14:34Z",
+    "updatedAt": "2026-04-18T15:03:34Z"
+  },
+  {
+    "id": "product::P0016",
+    "type": "product",
+    "productId": "P0016",
+    "name": "Wireless Headphones",
+    "brand": "NovaTech",
+    "categories": [
+      "Home",
+      "Kitchen",
+      "Appliances"
+    ],
+    "price": {
+      "amount": 485.14,
+      "currency": "USD",
+      "discountPct": 0,
+      "effectiveAmount": 485.14
+    },
+    "inventory": {
+      "available": 137,
+      "reserved": 8,
+      "warehouse": "WH-01",
+      "lastUpdated": "2026-04-18T15:11:34Z"
+    },
+    "variants": [
+      {
+        "sku": "NOVA-0016-1",
+        "color": "Black",
+        "stock": 50
+      },
+      {
+        "sku": "NOVA-0016-2",
+        "color": "Silver",
+        "stock": 16
+      },
+      {
+        "sku": "NOVA-0016-3",
+        "color": "Silver",
+        "stock": 71
+      }
+    ],
+    "attributes": {
+      "rating": 3.6,
+      "featured": true
+    },
+    "createdAt": "2025-12-23T22:29:34Z",
+    "updatedAt": "2026-04-18T13:30:34Z"
+  },
+  {
+    "id": "product::P0017",
+    "type": "product",
+    "productId": "P0017",
+    "name": "Portable Blender",
+    "brand": "PeakForm",
+    "categories": [
+      "Electronics",
+      "Audio",
+      "Headphones"
+    ],
+    "price": {
+      "amount": 472.26,
+      "currency": "USD",
+      "discountPct": 5,
+      "effectiveAmount": 448.65
+    },
+    "inventory": {
+      "available": 238,
+      "reserved": 3,
+      "warehouse": "WH-03",
+      "lastUpdated": "2026-04-18T10:48:34Z"
+    },
+    "variants": [
+      {
+        "sku": "PEAK-0017-1",
+        "color": "Black",
+        "stock": 86
+      },
+      {
+        "sku": "PEAK-0017-2",
+        "color": "Black",
+        "stock": 89
+      },
+      {
+        "sku": "PEAK-0017-3",
+        "color": "Silver",
+        "stock": 63
+      }
+    ],
+    "attributes": {
+      "rating": 3.8,
+      "featured": false
+    },
+    "createdAt": "2025-12-24T17:03:34Z",
+    "updatedAt": "2026-04-17T22:36:34Z"
+  },
+  {
+    "id": "product::P0018",
+    "type": "product",
+    "productId": "P0018",
+    "name": "Smart Headphones",
+    "brand": "NovaTech",
+    "categories": [
+      "Fashion",
+      "Women",
+      "Shoes"
+    ],
+    "price": {
+      "amount": 175.18,
+      "currency": "USD",
+      "discountPct": 0,
+      "effectiveAmount": 175.18
+    },
+    "inventory": {
+      "available": 68,
+      "reserved": 8,
+      "warehouse": "WH-01",
+      "lastUpdated": "2026-04-18T04:15:34Z"
+    },
+    "variants": [
+      {
+        "sku": "NOVA-0018-1",
+        "color": "Silver",
+        "stock": 68
+      }
+    ],
+    "attributes": {
+      "rating": 3.9,
+      "featured": false
+    },
+    "createdAt": "2025-12-24T19:11:34Z",
+    "updatedAt": "2026-04-18T13:11:34Z"
+  },
+  {
+    "id": "product::P0019",
+    "type": "product",
+    "productId": "P0019",
+    "name": "Wireless Blender",
+    "brand": "NovaTech",
+    "categories": [
+      "Sports",
+      "Fitness",
+      "Accessories"
+    ],
+    "price": {
+      "amount": 99.93,
+      "currency": "USD",
+      "discountPct": 10,
+      "effectiveAmount": 89.94
+    },
+    "inventory": {
+      "available": 172,
+      "reserved": 1,
+      "warehouse": "WH-01",
+      "lastUpdated": "2026-04-18T02:38:34Z"
+    },
+    "variants": [
+      {
+        "sku": "NOVA-0019-1",
+        "color": "Silver",
+        "stock": 113
+      },
+      {
+        "sku": "NOVA-0019-2",
+        "color": "Silver",
+        "stock": 11
+      },
+      {
+        "sku": "NOVA-0019-3",
+        "color": "Black",
+        "stock": 48
+      }
+    ],
+    "attributes": {
+      "rating": 3.7,
+      "featured": false
+    },
+    "createdAt": "2025-12-24T00:53:34Z",
+    "updatedAt": "2026-04-18T14:20:34Z"
+  },
+  {
+    "id": "product::P0020",
+    "type": "product",
+    "productId": "P0020",
+    "name": "Portable Headphones",
+    "brand": "NovaTech",
+    "categories": [
+      "Home",
+      "Kitchen",
+      "Appliances"
+    ],
+    "price": {
+      "amount": 351.56,
+      "currency": "USD",
+      "discountPct": 10,
+      "effectiveAmount": 316.4
+    },
+    "inventory": {
+      "available": 211,
+      "reserved": 0,
+      "warehouse": "WH-02",
+      "lastUpdated": "2026-04-18T17:04:34Z"
+    },
+    "variants": [
+      {
+        "sku": "NOVA-0020-1",
+        "color": "Blue",
+        "stock": 72
+      },
+      {
+        "sku": "NOVA-0020-2",
+        "color": "Black",
+        "stock": 118
+      },
+      {
+        "sku": "NOVA-0020-3",
+        "color": "Red",
+        "stock": 21
+      }
+    ],
+    "attributes": {
+      "rating": 4.4,
+      "featured": false
+    },
+    "createdAt": "2025-12-24T16:01:34Z",
+    "updatedAt": "2026-04-18T06:27:34Z"
+  },
+  {
+    "id": "customer::C0001",
+    "type": "customer",
+    "customerId": "C0001",
+    "firstName": "Emma",
+    "lastName": "Khan",
+    "email": "emma.khan.1@example.com",
+    "tier": "SILVER",
+    "addresses": [
+      {
+        "type": "shipping",
+        "line1": "101 Main St",
+        "city": "Vancouver",
+        "country": "Canada"
+      },
+      {
+        "type": "billing",
+        "line1": "101 Main St",
+        "city": "Toronto",
+        "country": "Canada"
+      }
+    ],
+    "createdAt": "2025-06-27T17:42:34Z",
+    "updatedAt": "2026-04-13T18:57:34Z"
+  },
+  {
+    "id": "customer::C0002",
+    "type": "customer",
+    "customerId": "C0002",
+    "firstName": "Olivia",
+    "lastName": "Patel",
+    "email": "olivia.patel.2@example.com",
+    "tier": "GOLD",
+    "addresses": [
+      {
+        "type": "shipping",
+        "line1": "102 Main St",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      {
+        "type": "billing",
+        "line1": "102 Main St",
+        "city": "Mississauga",
+        "country": "Canada"
+      }
+    ],
+    "createdAt": "2025-06-27T01:39:34Z",
+    "updatedAt": "2026-04-13T02:40:34Z"
+  },
+  {
+    "id": "customer::C0003",
+    "type": "customer",
+    "customerId": "C0003",
+    "firstName": "Jane",
+    "lastName": "Lee",
+    "email": "jane.lee.3@example.com",
+    "tier": "STANDARD",
+    "addresses": [
+      {
+        "type": "shipping",
+        "line1": "103 Main St",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      {
+        "type": "billing",
+        "line1": "103 Main St",
+        "city": "Mississauga",
+        "country": "Canada"
+      }
+    ],
+    "createdAt": "2025-06-27T09:05:34Z",
+    "updatedAt": "2026-04-13T20:10:34Z"
+  },
+  {
+    "id": "customer::C0004",
+    "type": "customer",
+    "customerId": "C0004",
+    "firstName": "Asha",
+    "lastName": "Patel",
+    "email": "asha.patel.4@example.com",
+    "tier": "GOLD",
+    "addresses": [
+      {
+        "type": "shipping",
+        "line1": "104 Main St",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      {
+        "type": "billing",
+        "line1": "104 Main St",
+        "city": "Vancouver",
+        "country": "Canada"
+      }
+    ],
+    "createdAt": "2025-06-27T18:01:34Z",
+    "updatedAt": "2026-04-13T09:27:34Z"
+  },
+  {
+    "id": "customer::C0005",
+    "type": "customer",
+    "customerId": "C0005",
+    "firstName": "Noah",
+    "lastName": "Wilson",
+    "email": "noah.wilson.5@example.com",
+    "tier": "SILVER",
+    "addresses": [
+      {
+        "type": "shipping",
+        "line1": "105 Main St",
+        "city": "Vancouver",
+        "country": "Canada"
+      },
+      {
+        "type": "billing",
+        "line1": "105 Main St",
+        "city": "Vancouver",
+        "country": "Canada"
+      }
+    ],
+    "createdAt": "2025-06-27T16:15:34Z",
+    "updatedAt": "2026-04-13T13:27:34Z"
+  },
+  {
+    "id": "customer::C0006",
+    "type": "customer",
+    "customerId": "C0006",
+    "firstName": "Noah",
+    "lastName": "Patel",
+    "email": "noah.patel.6@example.com",
+    "tier": "STANDARD",
+    "addresses": [
+      {
+        "type": "shipping",
+        "line1": "106 Main St",
+        "city": "Mississauga",
+        "country": "Canada"
+      },
+      {
+        "type": "billing",
+        "line1": "106 Main St",
+        "city": "Toronto",
+        "country": "Canada"
+      }
+    ],
+    "createdAt": "2025-06-27T15:24:34Z",
+    "updatedAt": "2026-04-13T10:11:34Z"
+  },
+  {
+    "id": "customer::C0007",
+    "type": "customer",
+    "customerId": "C0007",
+    "firstName": "Noah",
+    "lastName": "Lee",
+    "email": "noah.lee.7@example.com",
+    "tier": "GOLD",
+    "addresses": [
+      {
+        "type": "shipping",
+        "line1": "107 Main St",
+        "city": "Vancouver",
+        "country": "Canada"
+      },
+      {
+        "type": "billing",
+        "line1": "107 Main St",
+        "city": "Toronto",
+        "country": "Canada"
+      }
+    ],
+    "createdAt": "2025-06-27T12:25:34Z",
+    "updatedAt": "2026-04-13T16:05:34Z"
+  },
+  {
+    "id": "customer::C0008",
+    "type": "customer",
+    "customerId": "C0008",
+    "firstName": "Noah",
+    "lastName": "Khan",
+    "email": "noah.khan.8@example.com",
+    "tier": "STANDARD",
+    "addresses": [
+      {
+        "type": "shipping",
+        "line1": "108 Main St",
+        "city": "Mississauga",
+        "country": "Canada"
+      },
+      {
+        "type": "billing",
+        "line1": "108 Main St",
+        "city": "Toronto",
+        "country": "Canada"
+      }
+    ],
+    "createdAt": "2025-06-27T05:28:34Z",
+    "updatedAt": "2026-04-13T13:56:34Z"
+  },
+  {
+    "id": "customer::C0009",
+    "type": "customer",
+    "customerId": "C0009",
+    "firstName": "Jane",
+    "lastName": "Lee",
+    "email": "jane.lee.9@example.com",
+    "tier": "SILVER",
+    "addresses": [
+      {
+        "type": "shipping",
+        "line1": "109 Main St",
+        "city": "Mississauga",
+        "country": "Canada"
+      },
+      {
+        "type": "billing",
+        "line1": "109 Main St",
+        "city": "Toronto",
+        "country": "Canada"
+      }
+    ],
+    "createdAt": "2025-06-27T13:55:34Z",
+    "updatedAt": "2026-04-13T20:43:34Z"
+  },
+  {
+    "id": "customer::C0010",
+    "type": "customer",
+    "customerId": "C0010",
+    "firstName": "Olivia",
+    "lastName": "Patel",
+    "email": "olivia.patel.10@example.com",
+    "tier": "SILVER",
+    "addresses": [
+      {
+        "type": "shipping",
+        "line1": "110 Main St",
+        "city": "Mississauga",
+        "country": "Canada"
+      },
+      {
+        "type": "billing",
+        "line1": "110 Main St",
+        "city": "Mississauga",
+        "country": "Canada"
+      }
+    ],
+    "createdAt": "2025-06-27T19:09:34Z",
+    "updatedAt": "2026-04-13T12:00:34Z"
+  },
+  {
+    "id": "customer::C0011",
+    "type": "customer",
+    "customerId": "C0011",
+    "firstName": "Asha",
+    "lastName": "Khan",
+    "email": "asha.khan.11@example.com",
+    "tier": "GOLD",
+    "addresses": [
+      {
+        "type": "shipping",
+        "line1": "111 Main St",
+        "city": "Mississauga",
+        "country": "Canada"
+      },
+      {
+        "type": "billing",
+        "line1": "111 Main St",
+        "city": "Vancouver",
+        "country": "Canada"
+      }
+    ],
+    "createdAt": "2025-06-27T03:13:34Z",
+    "updatedAt": "2026-04-13T10:13:34Z"
+  },
+  {
+    "id": "customer::C0012",
+    "type": "customer",
+    "customerId": "C0012",
+    "firstName": "John",
+    "lastName": "Smith",
+    "email": "john.smith.12@example.com",
+    "tier": "SILVER",
+    "addresses": [
+      {
+        "type": "shipping",
+        "line1": "112 Main St",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      {
+        "type": "billing",
+        "line1": "112 Main St",
+        "city": "Vancouver",
+        "country": "Canada"
+      }
+    ],
+    "createdAt": "2025-06-27T12:28:34Z",
+    "updatedAt": "2026-04-13T20:13:34Z"
+  },
+  {
+    "id": "customer::C0013",
+    "type": "customer",
+    "customerId": "C0013",
+    "firstName": "John",
+    "lastName": "Wilson",
+    "email": "john.wilson.13@example.com",
+    "tier": "SILVER",
+    "addresses": [
+      {
+        "type": "shipping",
+        "line1": "113 Main St",
+        "city": "Mississauga",
+        "country": "Canada"
+      },
+      {
+        "type": "billing",
+        "line1": "113 Main St",
+        "city": "Vancouver",
+        "country": "Canada"
+      }
+    ],
+    "createdAt": "2025-06-27T10:49:34Z",
+    "updatedAt": "2026-04-13T06:38:34Z"
+  },
+  {
+    "id": "customer::C0014",
+    "type": "customer",
+    "customerId": "C0014",
+    "firstName": "Emma",
+    "lastName": "Wilson",
+    "email": "emma.wilson.14@example.com",
+    "tier": "STANDARD",
+    "addresses": [
+      {
+        "type": "shipping",
+        "line1": "114 Main St",
+        "city": "Mississauga",
+        "country": "Canada"
+      },
+      {
+        "type": "billing",
+        "line1": "114 Main St",
+        "city": "Vancouver",
+        "country": "Canada"
+      }
+    ],
+    "createdAt": "2025-06-27T15:02:34Z",
+    "updatedAt": "2026-04-13T12:50:34Z"
+  },
+  {
+    "id": "customer::C0015",
+    "type": "customer",
+    "customerId": "C0015",
+    "firstName": "John",
+    "lastName": "Khan",
+    "email": "john.khan.15@example.com",
+    "tier": "SILVER",
+    "addresses": [
+      {
+        "type": "shipping",
+        "line1": "115 Main St",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      {
+        "type": "billing",
+        "line1": "115 Main St",
+        "city": "Vancouver",
+        "country": "Canada"
+      }
+    ],
+    "createdAt": "2025-06-27T03:09:34Z",
+    "updatedAt": "2026-04-12T22:05:34Z"
+  },
+  {
+    "id": "order::O00001",
+    "type": "order",
+    "orderId": "O00001",
+    "customerId": "C0012",
+    "orderDate": "2026-02-22T10:58:34Z",
+    "status": "CANCELLED",
+    "channel": "MARKETPLACE",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0007",
+        "sku": "URBA-0007-3",
+        "name": "Smart Headphones",
+        "qty": 1,
+        "unitPrice": 322.86,
+        "lineTotal": 322.86,
+        "categoryPath": [
+          "Sports",
+          "Fitness",
+          "Accessories"
+        ],
+        "brand": "UrbanNest"
+      },
+      {
+        "productId": "P0012",
+        "sku": "ACOU-0012-1",
+        "name": "Portable Headphones",
+        "qty": 2,
+        "unitPrice": 361.22,
+        "lineTotal": 722.44,
+        "categoryPath": [
+          "Electronics",
+          "Audio",
+          "Headphones"
+        ],
+        "brand": "AcoustiMax"
+      },
+      {
+        "productId": "P0014",
+        "sku": "NOVA-0014-1",
+        "name": "Wireless Headphones",
+        "qty": 3,
+        "unitPrice": 135.95,
+        "lineTotal": 407.85,
+        "categoryPath": [
+          "Electronics",
+          "Audio",
+          "Headphones"
+        ],
+        "brand": "NovaTech"
+      }
+    ],
+    "pricing": {
+      "subtotal": 1453.15,
+      "shipping": 9.99,
+      "tax": 188.91,
+      "total": 1652.05
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "112 Main St",
+      "city": "Toronto",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "112 Main St",
+      "city": "Vancouver",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-22T07:35:34Z",
+    "updatedAt": "2026-04-22T10:23:34Z"
+  },
+  {
+    "id": "order::O00002",
+    "type": "order",
+    "orderId": "O00002",
+    "customerId": "C0011",
+    "orderDate": "2026-02-22T06:27:34Z",
+    "status": "DELIVERED",
+    "channel": "MOBILE",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0006",
+        "sku": "ACOU-0006-1",
+        "name": "Wireless Tracker",
+        "qty": 2,
+        "unitPrice": 215.55,
+        "lineTotal": 431.1,
+        "categoryPath": [
+          "Sports",
+          "Fitness",
+          "Accessories"
+        ],
+        "brand": "AcoustiMax"
+      },
+      {
+        "productId": "P0019",
+        "sku": "NOVA-0019-2",
+        "name": "Wireless Blender",
+        "qty": 2,
+        "unitPrice": 89.94,
+        "lineTotal": 179.88,
+        "categoryPath": [
+          "Sports",
+          "Fitness",
+          "Accessories"
+        ],
+        "brand": "NovaTech"
+      },
+      {
+        "productId": "P0010",
+        "sku": "ACOU-0010-1",
+        "name": "Smart Sneakers",
+        "qty": 1,
+        "unitPrice": 442.05,
+        "lineTotal": 442.05,
+        "categoryPath": [
+          "Home",
+          "Kitchen",
+          "Appliances"
+        ],
+        "brand": "AcoustiMax"
+      }
+    ],
+    "pricing": {
+      "subtotal": 1053.03,
+      "shipping": 9.99,
+      "tax": 136.89,
+      "total": 1199.91
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "111 Main St",
+      "city": "Mississauga",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "111 Main St",
+      "city": "Vancouver",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-21T22:28:34Z",
+    "updatedAt": "2026-04-22T14:14:34Z"
+  },
+  {
+    "id": "order::O00003",
+    "type": "order",
+    "orderId": "O00003",
+    "customerId": "C0011",
+    "orderDate": "2026-02-22T19:02:34Z",
+    "status": "CANCELLED",
+    "channel": "MOBILE",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0008",
+        "sku": "PEAK-0008-1",
+        "name": "Portable Blender",
+        "qty": 1,
+        "unitPrice": 261.84,
+        "lineTotal": 261.84,
+        "categoryPath": [
+          "Fashion",
+          "Women",
+          "Shoes"
+        ],
+        "brand": "PeakForm"
+      },
+      {
+        "productId": "P0007",
+        "sku": "URBA-0007-1",
+        "name": "Smart Headphones",
+        "qty": 1,
+        "unitPrice": 322.86,
+        "lineTotal": 322.86,
+        "categoryPath": [
+          "Sports",
+          "Fitness",
+          "Accessories"
+        ],
+        "brand": "UrbanNest"
+      }
+    ],
+    "pricing": {
+      "subtotal": 584.7,
+      "shipping": 14.99,
+      "tax": 76.01,
+      "total": 675.7
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "111 Main St",
+      "city": "Mississauga",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "111 Main St",
+      "city": "Vancouver",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-22T07:23:34Z",
+    "updatedAt": "2026-04-22T00:02:34Z"
+  },
+  {
+    "id": "order::O00004",
+    "type": "order",
+    "orderId": "O00004",
+    "customerId": "C0012",
+    "orderDate": "2026-02-22T05:40:35Z",
+    "status": "CANCELLED",
+    "channel": "WEB",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0004",
+        "sku": "ACOU-0004-1",
+        "name": "Smart Tracker",
+        "qty": 2,
+        "unitPrice": 305.19,
+        "lineTotal": 610.38,
+        "categoryPath": [
+          "Electronics",
+          "Audio",
+          "Headphones"
+        ],
+        "brand": "AcoustiMax"
+      }
+    ],
+    "pricing": {
+      "subtotal": 610.38,
+      "shipping": 7.99,
+      "tax": 79.35,
+      "total": 697.72
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "112 Main St",
+      "city": "Toronto",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "112 Main St",
+      "city": "Vancouver",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-22T02:30:35Z",
+    "updatedAt": "2026-04-22T13:01:35Z"
+  },
+  {
+    "id": "order::O00005",
+    "type": "order",
+    "orderId": "O00005",
+    "customerId": "C0010",
+    "orderDate": "2026-02-22T12:41:35Z",
+    "status": "DELIVERED",
+    "channel": "WEB",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0015",
+        "sku": "LUMA-0015-2",
+        "name": "Premium Blender",
+        "qty": 2,
+        "unitPrice": 242.9,
+        "lineTotal": 485.8,
+        "categoryPath": [
+          "Fashion",
+          "Women",
+          "Shoes"
+        ],
+        "brand": "LumaHome"
+      },
+      {
+        "productId": "P0017",
+        "sku": "PEAK-0017-3",
+        "name": "Portable Blender",
+        "qty": 1,
+        "unitPrice": 448.65,
+        "lineTotal": 448.65,
+        "categoryPath": [
+          "Electronics",
+          "Audio",
+          "Headphones"
+        ],
+        "brand": "PeakForm"
+      }
+    ],
+    "pricing": {
+      "subtotal": 934.45,
+      "shipping": 14.99,
+      "tax": 121.48,
+      "total": 1070.92
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "110 Main St",
+      "city": "Mississauga",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "110 Main St",
+      "city": "Mississauga",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-21T23:46:35Z",
+    "updatedAt": "2026-04-22T12:04:35Z"
+  },
+  {
+    "id": "order::O00006",
+    "type": "order",
+    "orderId": "O00006",
+    "customerId": "C0007",
+    "orderDate": "2026-02-22T07:11:35Z",
+    "status": "CONFIRMED",
+    "channel": "MOBILE",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0005",
+        "sku": "LUMA-0005-2",
+        "name": "Premium Blender",
+        "qty": 2,
+        "unitPrice": 358.36,
+        "lineTotal": 716.72,
+        "categoryPath": [
+          "Sports",
+          "Fitness",
+          "Accessories"
+        ],
+        "brand": "LumaHome"
+      },
+      {
+        "productId": "P0007",
+        "sku": "URBA-0007-3",
+        "name": "Smart Headphones",
+        "qty": 2,
+        "unitPrice": 322.86,
+        "lineTotal": 645.72,
+        "categoryPath": [
+          "Sports",
+          "Fitness",
+          "Accessories"
+        ],
+        "brand": "UrbanNest"
+      },
+      {
+        "productId": "P0003",
+        "sku": "ACOU-0003-2",
+        "name": "Premium Sneakers",
+        "qty": 2,
+        "unitPrice": 184.92,
+        "lineTotal": 369.84,
+        "categoryPath": [
+          "Electronics",
+          "Audio",
+          "Headphones"
+        ],
+        "brand": "AcoustiMax"
+      }
+    ],
+    "pricing": {
+      "subtotal": 1732.28,
+      "shipping": 0,
+      "tax": 225.2,
+      "total": 1957.48
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "107 Main St",
+      "city": "Vancouver",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "107 Main St",
+      "city": "Toronto",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-22T01:35:35Z",
+    "updatedAt": "2026-04-21T21:47:35Z"
+  },
+  {
+    "id": "order::O00007",
+    "type": "order",
+    "orderId": "O00007",
+    "customerId": "C0012",
+    "orderDate": "2026-02-22T15:53:35Z",
+    "status": "DELIVERED",
+    "channel": "MOBILE",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0020",
+        "sku": "NOVA-0020-2",
+        "name": "Portable Headphones",
+        "qty": 1,
+        "unitPrice": 316.4,
+        "lineTotal": 316.4,
+        "categoryPath": [
+          "Home",
+          "Kitchen",
+          "Appliances"
+        ],
+        "brand": "NovaTech"
+      },
+      {
+        "productId": "P0008",
+        "sku": "PEAK-0008-2",
+        "name": "Portable Blender",
+        "qty": 2,
+        "unitPrice": 261.84,
+        "lineTotal": 523.68,
+        "categoryPath": [
+          "Fashion",
+          "Women",
+          "Shoes"
+        ],
+        "brand": "PeakForm"
+      },
+      {
+        "productId": "P0016",
+        "sku": "NOVA-0016-2",
+        "name": "Wireless Headphones",
+        "qty": 1,
+        "unitPrice": 485.14,
+        "lineTotal": 485.14,
+        "categoryPath": [
+          "Home",
+          "Kitchen",
+          "Appliances"
+        ],
+        "brand": "NovaTech"
+      }
+    ],
+    "pricing": {
+      "subtotal": 1325.22,
+      "shipping": 9.99,
+      "tax": 172.28,
+      "total": 1507.49
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "112 Main St",
+      "city": "Toronto",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "112 Main St",
+      "city": "Vancouver",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-22T17:10:35Z",
+    "updatedAt": "2026-04-22T00:17:35Z"
+  },
+  {
+    "id": "order::O00008",
+    "type": "order",
+    "orderId": "O00008",
+    "customerId": "C0013",
+    "orderDate": "2026-02-22T13:52:35Z",
+    "status": "SHIPPED",
+    "channel": "MARKETPLACE",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0009",
+        "sku": "LUMA-0009-1",
+        "name": "Smart Sneakers",
+        "qty": 2,
+        "unitPrice": 412.65,
+        "lineTotal": 825.3,
+        "categoryPath": [
+          "Electronics",
+          "Computers",
+          "Accessories"
+        ],
+        "brand": "LumaHome"
+      },
+      {
+        "productId": "P0014",
+        "sku": "NOVA-0014-1",
+        "name": "Wireless Headphones",
+        "qty": 2,
+        "unitPrice": 135.95,
+        "lineTotal": 271.9,
+        "categoryPath": [
+          "Electronics",
+          "Audio",
+          "Headphones"
+        ],
+        "brand": "NovaTech"
+      }
+    ],
+    "pricing": {
+      "subtotal": 1097.2,
+      "shipping": 0,
+      "tax": 142.64,
+      "total": 1239.84
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "113 Main St",
+      "city": "Mississauga",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "113 Main St",
+      "city": "Vancouver",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-22T19:11:35Z",
+    "updatedAt": "2026-04-21T23:17:35Z"
+  },
+  {
+    "id": "order::O00009",
+    "type": "order",
+    "orderId": "O00009",
+    "customerId": "C0003",
+    "orderDate": "2026-02-22T18:56:35Z",
+    "status": "CONFIRMED",
+    "channel": "MARKETPLACE",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0020",
+        "sku": "NOVA-0020-1",
+        "name": "Portable Headphones",
+        "qty": 2,
+        "unitPrice": 316.4,
+        "lineTotal": 632.8,
+        "categoryPath": [
+          "Home",
+          "Kitchen",
+          "Appliances"
+        ],
+        "brand": "NovaTech"
+      },
+      {
+        "productId": "P0004",
+        "sku": "ACOU-0004-1",
+        "name": "Smart Tracker",
+        "qty": 3,
+        "unitPrice": 305.19,
+        "lineTotal": 915.57,
+        "categoryPath": [
+          "Electronics",
+          "Audio",
+          "Headphones"
+        ],
+        "brand": "AcoustiMax"
+      },
+      {
+        "productId": "P0006",
+        "sku": "ACOU-0006-1",
+        "name": "Wireless Tracker",
+        "qty": 2,
+        "unitPrice": 215.55,
+        "lineTotal": 431.1,
+        "categoryPath": [
+          "Sports",
+          "Fitness",
+          "Accessories"
+        ],
+        "brand": "AcoustiMax"
+      }
+    ],
+    "pricing": {
+      "subtotal": 1979.47,
+      "shipping": 14.99,
+      "tax": 257.33,
+      "total": 2251.79
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "103 Main St",
+      "city": "Toronto",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "103 Main St",
+      "city": "Mississauga",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-21T21:57:35Z",
+    "updatedAt": "2026-04-22T00:07:35Z"
+  },
+  {
+    "id": "order::O00010",
+    "type": "order",
+    "orderId": "O00010",
+    "customerId": "C0002",
+    "orderDate": "2026-02-22T15:31:35Z",
+    "status": "DELIVERED",
+    "channel": "MARKETPLACE",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0011",
+        "sku": "URBA-0011-1",
+        "name": "Premium Headphones",
+        "qty": 2,
+        "unitPrice": 458.92,
+        "lineTotal": 917.84,
+        "categoryPath": [
+          "Fashion",
+          "Women",
+          "Shoes"
+        ],
+        "brand": "UrbanNest"
+      },
+      {
+        "productId": "P0001",
+        "sku": "ACOU-0001-1",
+        "name": "Smart Sneakers",
+        "qty": 2,
+        "unitPrice": 358.38,
+        "lineTotal": 716.76,
+        "categoryPath": [
+          "Electronics",
+          "Audio",
+          "Headphones"
+        ],
+        "brand": "AcoustiMax"
+      },
+      {
+        "productId": "P0014",
+        "sku": "NOVA-0014-2",
+        "name": "Wireless Headphones",
+        "qty": 3,
+        "unitPrice": 135.95,
+        "lineTotal": 407.85,
+        "categoryPath": [
+          "Electronics",
+          "Audio",
+          "Headphones"
+        ],
+        "brand": "NovaTech"
+      }
+    ],
+    "pricing": {
+      "subtotal": 2042.45,
+      "shipping": 7.99,
+      "tax": 265.52,
+      "total": 2315.96
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "102 Main St",
+      "city": "Toronto",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "102 Main St",
+      "city": "Mississauga",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-22T03:43:35Z",
+    "updatedAt": "2026-04-21T23:19:35Z"
+  },
+  {
+    "id": "order::O00011",
+    "type": "order",
+    "orderId": "O00011",
+    "customerId": "C0015",
+    "orderDate": "2026-02-22T04:39:35Z",
+    "status": "PLACED",
+    "channel": "MOBILE",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0008",
+        "sku": "PEAK-0008-3",
+        "name": "Portable Blender",
+        "qty": 3,
+        "unitPrice": 261.84,
+        "lineTotal": 785.52,
+        "categoryPath": [
+          "Fashion",
+          "Women",
+          "Shoes"
+        ],
+        "brand": "PeakForm"
+      },
+      {
+        "productId": "P0015",
+        "sku": "LUMA-0015-2",
+        "name": "Premium Blender",
+        "qty": 3,
+        "unitPrice": 242.9,
+        "lineTotal": 728.7,
+        "categoryPath": [
+          "Fashion",
+          "Women",
+          "Shoes"
+        ],
+        "brand": "LumaHome"
+      }
+    ],
+    "pricing": {
+      "subtotal": 1514.22,
+      "shipping": 9.99,
+      "tax": 196.85,
+      "total": 1721.06
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "115 Main St",
+      "city": "Toronto",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "115 Main St",
+      "city": "Vancouver",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-22T15:19:35Z",
+    "updatedAt": "2026-04-22T04:53:35Z"
+  },
+  {
+    "id": "order::O00012",
+    "type": "order",
+    "orderId": "O00012",
+    "customerId": "C0002",
+    "orderDate": "2026-02-21T23:29:35Z",
+    "status": "DELIVERED",
+    "channel": "MARKETPLACE",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0014",
+        "sku": "NOVA-0014-3",
+        "name": "Wireless Headphones",
+        "qty": 2,
+        "unitPrice": 135.95,
+        "lineTotal": 271.9,
+        "categoryPath": [
+          "Electronics",
+          "Audio",
+          "Headphones"
+        ],
+        "brand": "NovaTech"
+      }
+    ],
+    "pricing": {
+      "subtotal": 271.9,
+      "shipping": 7.99,
+      "tax": 35.35,
+      "total": 315.24
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "102 Main St",
+      "city": "Toronto",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "102 Main St",
+      "city": "Mississauga",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-22T04:46:35Z",
+    "updatedAt": "2026-04-22T06:14:35Z"
+  },
+  {
+    "id": "order::O00013",
+    "type": "order",
+    "orderId": "O00013",
+    "customerId": "C0008",
+    "orderDate": "2026-02-22T12:57:35Z",
+    "status": "SHIPPED",
+    "channel": "WEB",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0017",
+        "sku": "PEAK-0017-3",
+        "name": "Portable Blender",
+        "qty": 3,
+        "unitPrice": 448.65,
+        "lineTotal": 1345.95,
+        "categoryPath": [
+          "Electronics",
+          "Audio",
+          "Headphones"
+        ],
+        "brand": "PeakForm"
+      },
+      {
+        "productId": "P0012",
+        "sku": "ACOU-0012-1",
+        "name": "Portable Headphones",
+        "qty": 2,
+        "unitPrice": 361.22,
+        "lineTotal": 722.44,
+        "categoryPath": [
+          "Electronics",
+          "Audio",
+          "Headphones"
+        ],
+        "brand": "AcoustiMax"
+      },
+      {
+        "productId": "P0014",
+        "sku": "NOVA-0014-2",
+        "name": "Wireless Headphones",
+        "qty": 3,
+        "unitPrice": 135.95,
+        "lineTotal": 407.85,
+        "categoryPath": [
+          "Electronics",
+          "Audio",
+          "Headphones"
+        ],
+        "brand": "NovaTech"
+      }
+    ],
+    "pricing": {
+      "subtotal": 2476.24,
+      "shipping": 9.99,
+      "tax": 321.91,
+      "total": 2808.14
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "108 Main St",
+      "city": "Mississauga",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "108 Main St",
+      "city": "Toronto",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-22T17:24:35Z",
+    "updatedAt": "2026-04-22T14:57:35Z"
+  },
+  {
+    "id": "order::O00014",
+    "type": "order",
+    "orderId": "O00014",
+    "customerId": "C0002",
+    "orderDate": "2026-02-22T21:03:35Z",
+    "status": "SHIPPED",
+    "channel": "MARKETPLACE",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0010",
+        "sku": "ACOU-0010-1",
+        "name": "Smart Sneakers",
+        "qty": 1,
+        "unitPrice": 442.05,
+        "lineTotal": 442.05,
+        "categoryPath": [
+          "Home",
+          "Kitchen",
+          "Appliances"
+        ],
+        "brand": "AcoustiMax"
+      }
+    ],
+    "pricing": {
+      "subtotal": 442.05,
+      "shipping": 7.99,
+      "tax": 57.47,
+      "total": 507.51
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "102 Main St",
+      "city": "Toronto",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "102 Main St",
+      "city": "Mississauga",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-22T03:18:35Z",
+    "updatedAt": "2026-04-22T17:12:35Z"
+  },
+  {
+    "id": "order::O00015",
+    "type": "order",
+    "orderId": "O00015",
+    "customerId": "C0002",
+    "orderDate": "2026-02-22T09:54:35Z",
+    "status": "DELIVERED",
+    "channel": "WEB",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0019",
+        "sku": "NOVA-0019-2",
+        "name": "Wireless Blender",
+        "qty": 2,
+        "unitPrice": 89.94,
+        "lineTotal": 179.88,
+        "categoryPath": [
+          "Sports",
+          "Fitness",
+          "Accessories"
+        ],
+        "brand": "NovaTech"
+      }
+    ],
+    "pricing": {
+      "subtotal": 179.88,
+      "shipping": 14.99,
+      "tax": 23.38,
+      "total": 218.25
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "102 Main St",
+      "city": "Toronto",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "102 Main St",
+      "city": "Mississauga",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-22T19:46:35Z",
+    "updatedAt": "2026-04-22T12:54:35Z"
+  },
+  {
+    "id": "order::O00016",
+    "type": "order",
+    "orderId": "O00016",
+    "customerId": "C0003",
+    "orderDate": "2026-02-22T11:23:35Z",
+    "status": "DELIVERED",
+    "channel": "MARKETPLACE",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0010",
+        "sku": "ACOU-0010-1",
+        "name": "Smart Sneakers",
+        "qty": 1,
+        "unitPrice": 442.05,
+        "lineTotal": 442.05,
+        "categoryPath": [
+          "Home",
+          "Kitchen",
+          "Appliances"
+        ],
+        "brand": "AcoustiMax"
+      },
+      {
+        "productId": "P0003",
+        "sku": "ACOU-0003-1",
+        "name": "Premium Sneakers",
+        "qty": 3,
+        "unitPrice": 184.92,
+        "lineTotal": 554.76,
+        "categoryPath": [
+          "Electronics",
+          "Audio",
+          "Headphones"
+        ],
+        "brand": "AcoustiMax"
+      },
+      {
+        "productId": "P0008",
+        "sku": "PEAK-0008-2",
+        "name": "Portable Blender",
+        "qty": 3,
+        "unitPrice": 261.84,
+        "lineTotal": 785.52,
+        "categoryPath": [
+          "Fashion",
+          "Women",
+          "Shoes"
+        ],
+        "brand": "PeakForm"
+      }
+    ],
+    "pricing": {
+      "subtotal": 1782.33,
+      "shipping": 14.99,
+      "tax": 231.7,
+      "total": 2029.02
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "103 Main St",
+      "city": "Toronto",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "103 Main St",
+      "city": "Mississauga",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-22T06:53:35Z",
+    "updatedAt": "2026-04-22T11:06:35Z"
+  },
+  {
+    "id": "order::O00017",
+    "type": "order",
+    "orderId": "O00017",
+    "customerId": "C0012",
+    "orderDate": "2026-02-22T12:30:35Z",
+    "status": "CONFIRMED",
+    "channel": "MARKETPLACE",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0016",
+        "sku": "NOVA-0016-2",
+        "name": "Wireless Headphones",
+        "qty": 1,
+        "unitPrice": 485.14,
+        "lineTotal": 485.14,
+        "categoryPath": [
+          "Home",
+          "Kitchen",
+          "Appliances"
+        ],
+        "brand": "NovaTech"
+      },
+      {
+        "productId": "P0010",
+        "sku": "ACOU-0010-1",
+        "name": "Smart Sneakers",
+        "qty": 3,
+        "unitPrice": 442.05,
+        "lineTotal": 1326.15,
+        "categoryPath": [
+          "Home",
+          "Kitchen",
+          "Appliances"
+        ],
+        "brand": "AcoustiMax"
+      },
+      {
+        "productId": "P0002",
+        "sku": "ACOU-0002-1",
+        "name": "Portable Headphones",
+        "qty": 3,
+        "unitPrice": 101.53,
+        "lineTotal": 304.59,
+        "categoryPath": [
+          "Electronics",
+          "Computers",
+          "Accessories"
+        ],
+        "brand": "AcoustiMax"
+      }
+    ],
+    "pricing": {
+      "subtotal": 2115.88,
+      "shipping": 0,
+      "tax": 275.06,
+      "total": 2390.94
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "112 Main St",
+      "city": "Toronto",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "112 Main St",
+      "city": "Vancouver",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-22T01:24:35Z",
+    "updatedAt": "2026-04-21T22:57:35Z"
+  },
+  {
+    "id": "order::O00018",
+    "type": "order",
+    "orderId": "O00018",
+    "customerId": "C0013",
+    "orderDate": "2026-02-22T12:14:35Z",
+    "status": "DELIVERED",
+    "channel": "MARKETPLACE",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0020",
+        "sku": "NOVA-0020-2",
+        "name": "Portable Headphones",
+        "qty": 2,
+        "unitPrice": 316.4,
+        "lineTotal": 632.8,
+        "categoryPath": [
+          "Home",
+          "Kitchen",
+          "Appliances"
+        ],
+        "brand": "NovaTech"
+      },
+      {
+        "productId": "P0019",
+        "sku": "NOVA-0019-2",
+        "name": "Wireless Blender",
+        "qty": 1,
+        "unitPrice": 89.94,
+        "lineTotal": 89.94,
+        "categoryPath": [
+          "Sports",
+          "Fitness",
+          "Accessories"
+        ],
+        "brand": "NovaTech"
+      }
+    ],
+    "pricing": {
+      "subtotal": 722.74,
+      "shipping": 9.99,
+      "tax": 93.96,
+      "total": 826.69
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "113 Main St",
+      "city": "Mississauga",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "113 Main St",
+      "city": "Vancouver",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-22T03:06:35Z",
+    "updatedAt": "2026-04-22T04:40:35Z"
+  },
+  {
+    "id": "order::O00019",
+    "type": "order",
+    "orderId": "O00019",
+    "customerId": "C0008",
+    "orderDate": "2026-02-22T10:09:35Z",
+    "status": "DELIVERED",
+    "channel": "MOBILE",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0015",
+        "sku": "LUMA-0015-2",
+        "name": "Premium Blender",
+        "qty": 3,
+        "unitPrice": 242.9,
+        "lineTotal": 728.7,
+        "categoryPath": [
+          "Fashion",
+          "Women",
+          "Shoes"
+        ],
+        "brand": "LumaHome"
+      },
+      {
+        "productId": "P0009",
+        "sku": "LUMA-0009-2",
+        "name": "Smart Sneakers",
+        "qty": 3,
+        "unitPrice": 412.65,
+        "lineTotal": 1237.95,
+        "categoryPath": [
+          "Electronics",
+          "Computers",
+          "Accessories"
+        ],
+        "brand": "LumaHome"
+      },
+      {
+        "productId": "P0006",
+        "sku": "ACOU-0006-1",
+        "name": "Wireless Tracker",
+        "qty": 1,
+        "unitPrice": 215.55,
+        "lineTotal": 215.55,
+        "categoryPath": [
+          "Sports",
+          "Fitness",
+          "Accessories"
+        ],
+        "brand": "AcoustiMax"
+      }
+    ],
+    "pricing": {
+      "subtotal": 2182.2,
+      "shipping": 9.99,
+      "tax": 283.69,
+      "total": 2475.88
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "108 Main St",
+      "city": "Mississauga",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "108 Main St",
+      "city": "Toronto",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-21T22:39:35Z",
+    "updatedAt": "2026-04-22T17:57:35Z"
+  },
+  {
+    "id": "order::O00020",
+    "type": "order",
+    "orderId": "O00020",
+    "customerId": "C0002",
+    "orderDate": "2026-02-22T19:40:35Z",
+    "status": "DELIVERED",
+    "channel": "WEB",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0009",
+        "sku": "LUMA-0009-2",
+        "name": "Smart Sneakers",
+        "qty": 1,
+        "unitPrice": 412.65,
+        "lineTotal": 412.65,
+        "categoryPath": [
+          "Electronics",
+          "Computers",
+          "Accessories"
+        ],
+        "brand": "LumaHome"
+      },
+      {
+        "productId": "P0011",
+        "sku": "URBA-0011-1",
+        "name": "Premium Headphones",
+        "qty": 3,
+        "unitPrice": 458.92,
+        "lineTotal": 1376.76,
+        "categoryPath": [
+          "Fashion",
+          "Women",
+          "Shoes"
+        ],
+        "brand": "UrbanNest"
+      }
+    ],
+    "pricing": {
+      "subtotal": 1789.41,
+      "shipping": 14.99,
+      "tax": 232.62,
+      "total": 2037.02
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "102 Main St",
+      "city": "Toronto",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "102 Main St",
+      "city": "Mississauga",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-22T03:50:35Z",
+    "updatedAt": "2026-04-22T09:11:35Z"
+  },
+  {
+    "id": "order::O00021",
+    "type": "order",
+    "orderId": "O00021",
+    "customerId": "C0008",
+    "orderDate": "2026-02-22T02:43:35Z",
+    "status": "SHIPPED",
+    "channel": "WEB",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0001",
+        "sku": "ACOU-0001-1",
+        "name": "Smart Sneakers",
+        "qty": 3,
+        "unitPrice": 358.38,
+        "lineTotal": 1075.14,
+        "categoryPath": [
+          "Electronics",
+          "Audio",
+          "Headphones"
+        ],
+        "brand": "AcoustiMax"
+      }
+    ],
+    "pricing": {
+      "subtotal": 1075.14,
+      "shipping": 7.99,
+      "tax": 139.77,
+      "total": 1222.9
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "108 Main St",
+      "city": "Mississauga",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "108 Main St",
+      "city": "Toronto",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-22T02:40:35Z",
+    "updatedAt": "2026-04-22T07:36:35Z"
+  },
+  {
+    "id": "order::O00022",
+    "type": "order",
+    "orderId": "O00022",
+    "customerId": "C0009",
+    "orderDate": "2026-02-22T04:11:35Z",
+    "status": "CANCELLED",
+    "channel": "MARKETPLACE",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0009",
+        "sku": "LUMA-0009-1",
+        "name": "Smart Sneakers",
+        "qty": 2,
+        "unitPrice": 412.65,
+        "lineTotal": 825.3,
+        "categoryPath": [
+          "Electronics",
+          "Computers",
+          "Accessories"
+        ],
+        "brand": "LumaHome"
+      },
+      {
+        "productId": "P0014",
+        "sku": "NOVA-0014-3",
+        "name": "Wireless Headphones",
+        "qty": 2,
+        "unitPrice": 135.95,
+        "lineTotal": 271.9,
+        "categoryPath": [
+          "Electronics",
+          "Audio",
+          "Headphones"
+        ],
+        "brand": "NovaTech"
+      },
+      {
+        "productId": "P0016",
+        "sku": "NOVA-0016-2",
+        "name": "Wireless Headphones",
+        "qty": 1,
+        "unitPrice": 485.14,
+        "lineTotal": 485.14,
+        "categoryPath": [
+          "Home",
+          "Kitchen",
+          "Appliances"
+        ],
+        "brand": "NovaTech"
+      }
+    ],
+    "pricing": {
+      "subtotal": 1582.34,
+      "shipping": 7.99,
+      "tax": 205.7,
+      "total": 1796.03
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "109 Main St",
+      "city": "Mississauga",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "109 Main St",
+      "city": "Toronto",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-22T16:52:35Z",
+    "updatedAt": "2026-04-22T19:09:35Z"
+  },
+  {
+    "id": "order::O00023",
+    "type": "order",
+    "orderId": "O00023",
+    "customerId": "C0005",
+    "orderDate": "2026-02-22T10:32:35Z",
+    "status": "DELIVERED",
+    "channel": "WEB",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0019",
+        "sku": "NOVA-0019-3",
+        "name": "Wireless Blender",
+        "qty": 2,
+        "unitPrice": 89.94,
+        "lineTotal": 179.88,
+        "categoryPath": [
+          "Sports",
+          "Fitness",
+          "Accessories"
+        ],
+        "brand": "NovaTech"
+      },
+      {
+        "productId": "P0016",
+        "sku": "NOVA-0016-2",
+        "name": "Wireless Headphones",
+        "qty": 2,
+        "unitPrice": 485.14,
+        "lineTotal": 970.28,
+        "categoryPath": [
+          "Home",
+          "Kitchen",
+          "Appliances"
+        ],
+        "brand": "NovaTech"
+      },
+      {
+        "productId": "P0005",
+        "sku": "LUMA-0005-3",
+        "name": "Premium Blender",
+        "qty": 2,
+        "unitPrice": 358.36,
+        "lineTotal": 716.72,
+        "categoryPath": [
+          "Sports",
+          "Fitness",
+          "Accessories"
+        ],
+        "brand": "LumaHome"
+      }
+    ],
+    "pricing": {
+      "subtotal": 1866.88,
+      "shipping": 14.99,
+      "tax": 242.69,
+      "total": 2124.56
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "105 Main St",
+      "city": "Vancouver",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "105 Main St",
+      "city": "Vancouver",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-21T21:43:35Z",
+    "updatedAt": "2026-04-22T13:22:35Z"
+  },
+  {
+    "id": "order::O00024",
+    "type": "order",
+    "orderId": "O00024",
+    "customerId": "C0008",
+    "orderDate": "2026-02-22T06:30:35Z",
+    "status": "PLACED",
+    "channel": "WEB",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0005",
+        "sku": "LUMA-0005-3",
+        "name": "Premium Blender",
+        "qty": 3,
+        "unitPrice": 358.36,
+        "lineTotal": 1075.08,
+        "categoryPath": [
+          "Sports",
+          "Fitness",
+          "Accessories"
+        ],
+        "brand": "LumaHome"
+      }
+    ],
+    "pricing": {
+      "subtotal": 1075.08,
+      "shipping": 9.99,
+      "tax": 139.76,
+      "total": 1224.83
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "108 Main St",
+      "city": "Mississauga",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "108 Main St",
+      "city": "Toronto",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-22T03:34:35Z",
+    "updatedAt": "2026-04-22T05:56:35Z"
+  },
+  {
+    "id": "order::O00025",
+    "type": "order",
+    "orderId": "O00025",
+    "customerId": "C0006",
+    "orderDate": "2026-02-21T23:59:35Z",
+    "status": "CONFIRMED",
+    "channel": "MARKETPLACE",
+    "currency": "USD",
+    "items": [
+      {
+        "productId": "P0013",
+        "sku": "URBA-0013-2",
+        "name": "Portable Tracker",
+        "qty": 3,
+        "unitPrice": 212.09,
+        "lineTotal": 636.27,
+        "categoryPath": [
+          "Electronics",
+          "Computers",
+          "Accessories"
+        ],
+        "brand": "UrbanNest"
+      },
+      {
+        "productId": "P0003",
+        "sku": "ACOU-0003-2",
+        "name": "Premium Sneakers",
+        "qty": 2,
+        "unitPrice": 184.92,
+        "lineTotal": 369.84,
+        "categoryPath": [
+          "Electronics",
+          "Audio",
+          "Headphones"
+        ],
+        "brand": "AcoustiMax"
+      },
+      {
+        "productId": "P0011",
+        "sku": "URBA-0011-1",
+        "name": "Premium Headphones",
+        "qty": 3,
+        "unitPrice": 458.92,
+        "lineTotal": 1376.76,
+        "categoryPath": [
+          "Fashion",
+          "Women",
+          "Shoes"
+        ],
+        "brand": "UrbanNest"
+      }
+    ],
+    "pricing": {
+      "subtotal": 2382.87,
+      "shipping": 0,
+      "tax": 309.77,
+      "total": 2692.64
+    },
+    "shippingAddress": {
+      "type": "shipping",
+      "line1": "106 Main St",
+      "city": "Mississauga",
+      "country": "Canada"
+    },
+    "billingAddress": {
+      "type": "billing",
+      "line1": "106 Main St",
+      "city": "Toronto",
+      "country": "Canada"
+    },
+    "createdAt": "2026-02-22T11:43:35Z",
+    "updatedAt": "2026-04-22T13:46:35Z"
+  },
+  {
+    "id": "payment::PAY00001",
+    "type": "payment",
+    "paymentId": "PAY00001",
+    "orderId": "O00001",
+    "customerId": "C0012",
+    "method": "APPLE_PAY",
+    "provider": "PayPal",
+    "status": "FAILED",
+    "amount": 1652.05,
+    "currency": "USD",
+    "processedAt": "2026-02-22T02:36:34Z"
+  },
+  {
+    "id": "payment::PAY00002",
+    "type": "payment",
+    "paymentId": "PAY00002",
+    "orderId": "O00002",
+    "customerId": "C0011",
+    "method": "APPLE_PAY",
+    "provider": "PayPal",
+    "status": "CAPTURED",
+    "amount": 1199.91,
+    "currency": "USD",
+    "processedAt": "2026-02-21T23:02:34Z"
+  },
+  {
+    "id": "payment::PAY00003",
+    "type": "payment",
+    "paymentId": "PAY00003",
+    "orderId": "O00003",
+    "customerId": "C0011",
+    "method": "DEBIT_CARD",
+    "provider": "PayPal",
+    "status": "REFUNDED",
+    "amount": 675.7,
+    "currency": "USD",
+    "processedAt": "2026-02-22T04:39:35Z"
+  },
+  {
+    "id": "payment::PAY00004",
+    "type": "payment",
+    "paymentId": "PAY00004",
+    "orderId": "O00004",
+    "customerId": "C0012",
+    "method": "CREDIT_CARD",
+    "provider": "Adyen",
+    "status": "CAPTURED",
+    "amount": 697.72,
+    "currency": "USD",
+    "processedAt": "2026-02-22T05:40:35Z"
+  },
+  {
+    "id": "payment::PAY00005",
+    "type": "payment",
+    "paymentId": "PAY00005",
+    "orderId": "O00005",
+    "customerId": "C0010",
+    "method": "APPLE_PAY",
+    "provider": "PayPal",
+    "status": "CAPTURED",
+    "amount": 1070.92,
+    "currency": "USD",
+    "processedAt": "2026-02-22T12:09:35Z"
+  },
+  {
+    "id": "payment::PAY00006",
+    "type": "payment",
+    "paymentId": "PAY00006",
+    "orderId": "O00006",
+    "customerId": "C0007",
+    "method": "CREDIT_CARD",
+    "provider": "PayPal",
+    "status": "REFUNDED",
+    "amount": 1957.48,
+    "currency": "USD",
+    "processedAt": "2026-02-22T05:15:35Z"
+  },
+  {
+    "id": "payment::PAY00007",
+    "type": "payment",
+    "paymentId": "PAY00007",
+    "orderId": "O00007",
+    "customerId": "C0012",
+    "method": "CREDIT_CARD",
+    "provider": "Adyen",
+    "status": "AUTHORIZED",
+    "amount": 1507.49,
+    "currency": "USD",
+    "processedAt": "2026-02-22T18:40:35Z"
+  },
+  {
+    "id": "payment::PAY00008",
+    "type": "payment",
+    "paymentId": "PAY00008",
+    "orderId": "O00008",
+    "customerId": "C0013",
+    "method": "CREDIT_CARD",
+    "provider": "Stripe",
+    "status": "CAPTURED",
+    "amount": 1239.84,
+    "currency": "USD",
+    "processedAt": "2026-02-22T14:43:35Z"
+  },
+  {
+    "id": "payment::PAY00009",
+    "type": "payment",
+    "paymentId": "PAY00009",
+    "orderId": "O00009",
+    "customerId": "C0003",
+    "method": "DEBIT_CARD",
+    "provider": "Stripe",
+    "status": "FAILED",
+    "amount": 2251.79,
+    "currency": "USD",
+    "processedAt": "2026-02-21T22:10:35Z"
+  },
+  {
+    "id": "payment::PAY00010",
+    "type": "payment",
+    "paymentId": "PAY00010",
+    "orderId": "O00010",
+    "customerId": "C0002",
+    "method": "PAYPAL",
+    "provider": "PayPal",
+    "status": "REFUNDED",
+    "amount": 2315.96,
+    "currency": "USD",
+    "processedAt": "2026-02-22T05:39:35Z"
+  },
+  {
+    "id": "payment::PAY00011",
+    "type": "payment",
+    "paymentId": "PAY00011",
+    "orderId": "O00011",
+    "customerId": "C0015",
+    "method": "DEBIT_CARD",
+    "provider": "Adyen",
+    "status": "FAILED",
+    "amount": 1721.06,
+    "currency": "USD",
+    "processedAt": "2026-02-22T09:54:35Z"
+  },
+  {
+    "id": "payment::PAY00012",
+    "type": "payment",
+    "paymentId": "PAY00012",
+    "orderId": "O00012",
+    "customerId": "C0002",
+    "method": "CREDIT_CARD",
+    "provider": "Stripe",
+    "status": "FAILED",
+    "amount": 315.24,
+    "currency": "USD",
+    "processedAt": "2026-02-22T13:58:35Z"
+  },
+  {
+    "id": "payment::PAY00013",
+    "type": "payment",
+    "paymentId": "PAY00013",
+    "orderId": "O00013",
+    "customerId": "C0008",
+    "method": "PAYPAL",
+    "provider": "Stripe",
+    "status": "CAPTURED",
+    "amount": 2808.14,
+    "currency": "USD",
+    "processedAt": "2026-02-22T14:59:35Z"
+  },
+  {
+    "id": "payment::PAY00014",
+    "type": "payment",
+    "paymentId": "PAY00014",
+    "orderId": "O00014",
+    "customerId": "C0002",
+    "method": "PAYPAL",
+    "provider": "Stripe",
+    "status": "AUTHORIZED",
+    "amount": 507.51,
+    "currency": "USD",
+    "processedAt": "2026-02-22T02:38:35Z"
+  },
+  {
+    "id": "payment::PAY00015",
+    "type": "payment",
+    "paymentId": "PAY00015",
+    "orderId": "O00015",
+    "customerId": "C0002",
+    "method": "APPLE_PAY",
+    "provider": "Stripe",
+    "status": "AUTHORIZED",
+    "amount": 218.25,
+    "currency": "USD",
+    "processedAt": "2026-02-22T07:51:35Z"
+  },
+  {
+    "id": "payment::PAY00016",
+    "type": "payment",
+    "paymentId": "PAY00016",
+    "orderId": "O00016",
+    "customerId": "C0003",
+    "method": "CREDIT_CARD",
+    "provider": "PayPal",
+    "status": "AUTHORIZED",
+    "amount": 2029.02,
+    "currency": "USD",
+    "processedAt": "2026-02-22T14:26:35Z"
+  },
+  {
+    "id": "payment::PAY00017",
+    "type": "payment",
+    "paymentId": "PAY00017",
+    "orderId": "O00017",
+    "customerId": "C0012",
+    "method": "DEBIT_CARD",
+    "provider": "Adyen",
+    "status": "AUTHORIZED",
+    "amount": 2390.94,
+    "currency": "USD",
+    "processedAt": "2026-02-22T02:56:35Z"
+  },
+  {
+    "id": "payment::PAY00018",
+    "type": "payment",
+    "paymentId": "PAY00018",
+    "orderId": "O00018",
+    "customerId": "C0013",
+    "method": "APPLE_PAY",
+    "provider": "Stripe",
+    "status": "AUTHORIZED",
+    "amount": 826.69,
+    "currency": "USD",
+    "processedAt": "2026-02-22T06:47:35Z"
+  },
+  {
+    "id": "payment::PAY00019",
+    "type": "payment",
+    "paymentId": "PAY00019",
+    "orderId": "O00019",
+    "customerId": "C0008",
+    "method": "DEBIT_CARD",
+    "provider": "Adyen",
+    "status": "REFUNDED",
+    "amount": 2475.88,
+    "currency": "USD",
+    "processedAt": "2026-02-21T21:51:35Z"
+  },
+  {
+    "id": "payment::PAY00020",
+    "type": "payment",
+    "paymentId": "PAY00020",
+    "orderId": "O00020",
+    "customerId": "C0002",
+    "method": "APPLE_PAY",
+    "provider": "PayPal",
+    "status": "REFUNDED",
+    "amount": 2037.02,
+    "currency": "USD",
+    "processedAt": "2026-02-22T19:46:35Z"
+  },
+  {
+    "id": "payment::PAY00021",
+    "type": "payment",
+    "paymentId": "PAY00021",
+    "orderId": "O00021",
+    "customerId": "C0008",
+    "method": "CREDIT_CARD",
+    "provider": "Stripe",
+    "status": "AUTHORIZED",
+    "amount": 1222.9,
+    "currency": "USD",
+    "processedAt": "2026-02-22T05:46:35Z"
+  },
+  {
+    "id": "payment::PAY00022",
+    "type": "payment",
+    "paymentId": "PAY00022",
+    "orderId": "O00022",
+    "customerId": "C0009",
+    "method": "PAYPAL",
+    "provider": "Adyen",
+    "status": "FAILED",
+    "amount": 1796.03,
+    "currency": "USD",
+    "processedAt": "2026-02-22T04:12:35Z"
+  },
+  {
+    "id": "payment::PAY00023",
+    "type": "payment",
+    "paymentId": "PAY00023",
+    "orderId": "O00023",
+    "customerId": "C0005",
+    "method": "APPLE_PAY",
+    "provider": "Stripe",
+    "status": "REFUNDED",
+    "amount": 2124.56,
+    "currency": "USD",
+    "processedAt": "2026-02-22T20:02:35Z"
+  },
+  {
+    "id": "payment::PAY00024",
+    "type": "payment",
+    "paymentId": "PAY00024",
+    "orderId": "O00024",
+    "customerId": "C0008",
+    "method": "CREDIT_CARD",
+    "provider": "PayPal",
+    "status": "CAPTURED",
+    "amount": 1224.83,
+    "currency": "USD",
+    "processedAt": "2026-02-22T07:32:35Z"
+  },
+  {
+    "id": "payment::PAY00025",
+    "type": "payment",
+    "paymentId": "PAY00025",
+    "orderId": "O00025",
+    "customerId": "C0006",
+    "method": "CREDIT_CARD",
+    "provider": "Adyen",
+    "status": "AUTHORIZED",
+    "amount": 2692.64,
+    "currency": "USD",
+    "processedAt": "2026-02-21T23:54:35Z"
+  },
+  {
+    "id": "fulfillment::S00002",
+    "type": "fulfillment",
+    "shipmentId": "S00002",
+    "orderId": "O00002",
+    "customerId": "C0011",
+    "warehouseId": "WH-01",
+    "carrier": "FedEx",
+    "trackingNumber": "TRK100000002",
+    "status": "DELIVERED",
+    "shipDate": "2026-03-23T22:52:34Z"
+  },
+  {
+    "id": "fulfillment::S00005",
+    "type": "fulfillment",
+    "shipmentId": "S00005",
+    "orderId": "O00005",
+    "customerId": "C0010",
+    "warehouseId": "WH-02",
+    "carrier": "UPS",
+    "trackingNumber": "TRK100000005",
+    "status": "DELIVERED",
+    "shipDate": "2026-03-24T11:46:35Z"
+  },
+  {
+    "id": "fulfillment::S00006",
+    "type": "fulfillment",
+    "shipmentId": "S00006",
+    "orderId": "O00006",
+    "customerId": "C0007",
+    "warehouseId": "WH-01",
+    "carrier": "FedEx",
+    "trackingNumber": "TRK100000006",
+    "status": "IN_TRANSIT",
+    "shipDate": "2026-03-24T08:13:35Z"
+  },
+  {
+    "id": "fulfillment::S00007",
+    "type": "fulfillment",
+    "shipmentId": "S00007",
+    "orderId": "O00007",
+    "customerId": "C0012",
+    "warehouseId": "WH-03",
+    "carrier": "FedEx",
+    "trackingNumber": "TRK100000007",
+    "status": "PENDING",
+    "shipDate": "2026-03-24T05:46:35Z"
+  },
+  {
+    "id": "fulfillment::S00008",
+    "type": "fulfillment",
+    "shipmentId": "S00008",
+    "orderId": "O00008",
+    "customerId": "C0013",
+    "warehouseId": "WH-01",
+    "carrier": "DHL",
+    "trackingNumber": "TRK100000008",
+    "status": "PENDING",
+    "shipDate": "2026-03-24T13:23:35Z"
+  },
+  {
+    "id": "fulfillment::S00009",
+    "type": "fulfillment",
+    "shipmentId": "S00009",
+    "orderId": "O00009",
+    "customerId": "C0003",
+    "warehouseId": "WH-03",
+    "carrier": "UPS",
+    "trackingNumber": "TRK100000009",
+    "status": "DELIVERED",
+    "shipDate": "2026-03-24T20:07:35Z"
+  },
+  {
+    "id": "fulfillment::S00010",
+    "type": "fulfillment",
+    "shipmentId": "S00010",
+    "orderId": "O00010",
+    "customerId": "C0002",
+    "warehouseId": "WH-02",
+    "carrier": "DHL",
+    "trackingNumber": "TRK100000010",
+    "status": "DELIVERED",
+    "shipDate": "2026-03-24T12:22:35Z"
+  },
+  {
+    "id": "fulfillment::S00011",
+    "type": "fulfillment",
+    "shipmentId": "S00011",
+    "orderId": "O00011",
+    "customerId": "C0015",
+    "warehouseId": "WH-02",
+    "carrier": "DHL",
+    "trackingNumber": "TRK100000011",
+    "status": "DELIVERED",
+    "shipDate": "2026-03-24T12:06:35Z"
+  },
+  {
+    "id": "fulfillment::S00012",
+    "type": "fulfillment",
+    "shipmentId": "S00012",
+    "orderId": "O00012",
+    "customerId": "C0002",
+    "warehouseId": "WH-02",
+    "carrier": "DHL",
+    "trackingNumber": "TRK100000012",
+    "status": "PENDING",
+    "shipDate": "2026-03-24T11:04:35Z"
+  },
+  {
+    "id": "fulfillment::S00013",
+    "type": "fulfillment",
+    "shipmentId": "S00013",
+    "orderId": "O00013",
+    "customerId": "C0008",
+    "warehouseId": "WH-01",
+    "carrier": "DHL",
+    "trackingNumber": "TRK100000013",
+    "status": "IN_TRANSIT",
+    "shipDate": "2026-03-24T12:05:35Z"
+  },
+  {
+    "id": "fulfillment::S00014",
+    "type": "fulfillment",
+    "shipmentId": "S00014",
+    "orderId": "O00014",
+    "customerId": "C0002",
+    "warehouseId": "WH-02",
+    "carrier": "DHL",
+    "trackingNumber": "TRK100000014",
+    "status": "PENDING",
+    "shipDate": "2026-03-23T23:45:35Z"
+  },
+  {
+    "id": "fulfillment::S00015",
+    "type": "fulfillment",
+    "shipmentId": "S00015",
+    "orderId": "O00015",
+    "customerId": "C0002",
+    "warehouseId": "WH-02",
+    "carrier": "UPS",
+    "trackingNumber": "TRK100000015",
+    "status": "DELIVERED",
+    "shipDate": "2026-03-24T00:02:35Z"
+  },
+  {
+    "id": "fulfillment::S00016",
+    "type": "fulfillment",
+    "shipmentId": "S00016",
+    "orderId": "O00016",
+    "customerId": "C0003",
+    "warehouseId": "WH-03",
+    "carrier": "UPS",
+    "trackingNumber": "TRK100000016",
+    "status": "IN_TRANSIT",
+    "shipDate": "2026-03-23T22:59:35Z"
+  },
+  {
+    "id": "fulfillment::S00017",
+    "type": "fulfillment",
+    "shipmentId": "S00017",
+    "orderId": "O00017",
+    "customerId": "C0012",
+    "warehouseId": "WH-01",
+    "carrier": "DHL",
+    "trackingNumber": "TRK100000017",
+    "status": "PENDING",
+    "shipDate": "2026-03-24T12:27:35Z"
+  },
+  {
+    "id": "fulfillment::S00018",
+    "type": "fulfillment",
+    "shipmentId": "S00018",
+    "orderId": "O00018",
+    "customerId": "C0013",
+    "warehouseId": "WH-03",
+    "carrier": "FedEx",
+    "trackingNumber": "TRK100000018",
+    "status": "DELIVERED",
+    "shipDate": "2026-03-24T12:59:35Z"
+  },
+  {
+    "id": "fulfillment::S00019",
+    "type": "fulfillment",
+    "shipmentId": "S00019",
+    "orderId": "O00019",
+    "customerId": "C0008",
+    "warehouseId": "WH-02",
+    "carrier": "FedEx",
+    "trackingNumber": "TRK100000019",
+    "status": "DELIVERED",
+    "shipDate": "2026-03-24T07:51:35Z"
+  },
+  {
+    "id": "fulfillment::S00020",
+    "type": "fulfillment",
+    "shipmentId": "S00020",
+    "orderId": "O00020",
+    "customerId": "C0002",
+    "warehouseId": "WH-01",
+    "carrier": "FedEx",
+    "trackingNumber": "TRK100000020",
+    "status": "DELIVERED",
+    "shipDate": "2026-03-24T17:03:35Z"
+  },
+  {
+    "id": "fulfillment::S00021",
+    "type": "fulfillment",
+    "shipmentId": "S00021",
+    "orderId": "O00021",
+    "customerId": "C0008",
+    "warehouseId": "WH-01",
+    "carrier": "DHL",
+    "trackingNumber": "TRK100000021",
+    "status": "PENDING",
+    "shipDate": "2026-03-24T04:31:35Z"
+  },
+  {
+    "id": "fulfillment::S00023",
+    "type": "fulfillment",
+    "shipmentId": "S00023",
+    "orderId": "O00023",
+    "customerId": "C0005",
+    "warehouseId": "WH-02",
+    "carrier": "DHL",
+    "trackingNumber": "TRK100000023",
+    "status": "IN_TRANSIT",
+    "shipDate": "2026-03-24T08:31:35Z"
+  },
+  {
+    "id": "fulfillment::S00024",
+    "type": "fulfillment",
+    "shipmentId": "S00024",
+    "orderId": "O00024",
+    "customerId": "C0008",
+    "warehouseId": "WH-03",
+    "carrier": "UPS",
+    "trackingNumber": "TRK100000024",
+    "status": "PENDING",
+    "shipDate": "2026-03-24T05:30:35Z"
+  },
+  {
+    "id": "fulfillment::S00025",
+    "type": "fulfillment",
+    "shipmentId": "S00025",
+    "orderId": "O00025",
+    "customerId": "C0006",
+    "warehouseId": "WH-03",
+    "carrier": "UPS",
+    "trackingNumber": "TRK100000025",
+    "status": "IN_TRANSIT",
+    "shipDate": "2026-03-24T15:51:35Z"
+  },
+  {
+    "id": "return::R00005",
+    "type": "return",
+    "returnId": "R00005",
+    "orderId": "O00005",
+    "customerId": "C0010",
+    "productId": "P0017",
+    "sku": "PEAK-0017-3",
+    "reason": "Changed Mind",
+    "status": "REQUESTED",
+    "requestedAt": "2026-04-03T16:48:35Z",
+    "refundAmount": 448.65
+  },
+  {
+    "id": "return::R00007",
+    "type": "return",
+    "returnId": "R00007",
+    "orderId": "O00007",
+    "customerId": "C0012",
+    "productId": "P0008",
+    "sku": "PEAK-0008-2",
+    "reason": "Late Delivery",
+    "status": "REFUNDED",
+    "requestedAt": "2026-04-03T14:18:35Z",
+    "refundAmount": 523.68
+  },
+  {
+    "id": "return::R00008",
+    "type": "return",
+    "returnId": "R00008",
+    "orderId": "O00008",
+    "customerId": "C0013",
+    "productId": "P0009",
+    "sku": "LUMA-0009-1",
+    "reason": "Wrong Size",
+    "status": "REJECTED",
+    "requestedAt": "2026-04-02T21:39:35Z",
+    "refundAmount": 825.3
+  },
+  {
+    "id": "return::R00016",
+    "type": "return",
+    "returnId": "R00016",
+    "orderId": "O00016",
+    "customerId": "C0003",
+    "productId": "P0010",
+    "sku": "ACOU-0010-1",
+    "reason": "Wrong Size",
+    "status": "REQUESTED",
+    "requestedAt": "2026-04-03T16:11:35Z",
+    "refundAmount": 442.05
+  },
+  {
+    "id": "return::R00018",
+    "type": "return",
+    "returnId": "R00018",
+    "orderId": "O00018",
+    "customerId": "C0013",
+    "productId": "P0020",
+    "sku": "NOVA-0020-2",
+    "reason": "Damaged Item",
+    "status": "REFUNDED",
+    "requestedAt": "2026-04-03T01:51:35Z",
+    "refundAmount": 632.8
+  },
+  {
+    "id": "inventory_event::INV00001::URBA-0007-3",
+    "type": "inventory_event",
+    "eventId": "INV00001-URBA-0007-3",
+    "productId": "P0007",
+    "sku": "URBA-0007-3",
+    "warehouseId": "WH-02",
+    "change": -1,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00001",
+    "timestamp": "2026-02-22T07:35:34Z"
+  },
+  {
+    "id": "inventory_event::INV00001::ACOU-0012-1",
+    "type": "inventory_event",
+    "eventId": "INV00001-ACOU-0012-1",
+    "productId": "P0012",
+    "sku": "ACOU-0012-1",
+    "warehouseId": "WH-03",
+    "change": -2,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00001",
+    "timestamp": "2026-02-22T07:35:34Z"
+  },
+  {
+    "id": "inventory_event::INV00001::NOVA-0014-1",
+    "type": "inventory_event",
+    "eventId": "INV00001-NOVA-0014-1",
+    "productId": "P0014",
+    "sku": "NOVA-0014-1",
+    "warehouseId": "WH-02",
+    "change": -3,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00001",
+    "timestamp": "2026-02-22T07:35:34Z"
+  },
+  {
+    "id": "inventory_event::INV00002::ACOU-0006-1",
+    "type": "inventory_event",
+    "eventId": "INV00002-ACOU-0006-1",
+    "productId": "P0006",
+    "sku": "ACOU-0006-1",
+    "warehouseId": "WH-02",
+    "change": -2,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00002",
+    "timestamp": "2026-02-21T22:28:34Z"
+  },
+  {
+    "id": "inventory_event::INV00002::NOVA-0019-2",
+    "type": "inventory_event",
+    "eventId": "INV00002-NOVA-0019-2",
+    "productId": "P0019",
+    "sku": "NOVA-0019-2",
+    "warehouseId": "WH-01",
+    "change": -2,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00002",
+    "timestamp": "2026-02-21T22:28:34Z"
+  },
+  {
+    "id": "inventory_event::INV00002::ACOU-0010-1",
+    "type": "inventory_event",
+    "eventId": "INV00002-ACOU-0010-1",
+    "productId": "P0010",
+    "sku": "ACOU-0010-1",
+    "warehouseId": "WH-01",
+    "change": -1,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00002",
+    "timestamp": "2026-02-21T22:28:34Z"
+  },
+  {
+    "id": "inventory_event::INV00003::PEAK-0008-1",
+    "type": "inventory_event",
+    "eventId": "INV00003-PEAK-0008-1",
+    "productId": "P0008",
+    "sku": "PEAK-0008-1",
+    "warehouseId": "WH-01",
+    "change": -1,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00003",
+    "timestamp": "2026-02-22T07:23:34Z"
+  },
+  {
+    "id": "inventory_event::INV00003::URBA-0007-1",
+    "type": "inventory_event",
+    "eventId": "INV00003-URBA-0007-1",
+    "productId": "P0007",
+    "sku": "URBA-0007-1",
+    "warehouseId": "WH-03",
+    "change": -1,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00003",
+    "timestamp": "2026-02-22T07:23:34Z"
+  },
+  {
+    "id": "inventory_event::INV00004::ACOU-0004-1",
+    "type": "inventory_event",
+    "eventId": "INV00004-ACOU-0004-1",
+    "productId": "P0004",
+    "sku": "ACOU-0004-1",
+    "warehouseId": "WH-03",
+    "change": -2,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00004",
+    "timestamp": "2026-02-22T02:30:35Z"
+  },
+  {
+    "id": "inventory_event::INV00005::LUMA-0015-2",
+    "type": "inventory_event",
+    "eventId": "INV00005-LUMA-0015-2",
+    "productId": "P0015",
+    "sku": "LUMA-0015-2",
+    "warehouseId": "WH-01",
+    "change": -2,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00005",
+    "timestamp": "2026-02-21T23:46:35Z"
+  },
+  {
+    "id": "inventory_event::INV00005::PEAK-0017-3",
+    "type": "inventory_event",
+    "eventId": "INV00005-PEAK-0017-3",
+    "productId": "P0017",
+    "sku": "PEAK-0017-3",
+    "warehouseId": "WH-01",
+    "change": -1,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00005",
+    "timestamp": "2026-02-21T23:46:35Z"
+  },
+  {
+    "id": "inventory_event::INV00006::LUMA-0005-2",
+    "type": "inventory_event",
+    "eventId": "INV00006-LUMA-0005-2",
+    "productId": "P0005",
+    "sku": "LUMA-0005-2",
+    "warehouseId": "WH-02",
+    "change": -2,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00006",
+    "timestamp": "2026-02-22T01:35:35Z"
+  },
+  {
+    "id": "inventory_event::INV00006::URBA-0007-3",
+    "type": "inventory_event",
+    "eventId": "INV00006-URBA-0007-3",
+    "productId": "P0007",
+    "sku": "URBA-0007-3",
+    "warehouseId": "WH-03",
+    "change": -2,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00006",
+    "timestamp": "2026-02-22T01:35:35Z"
+  },
+  {
+    "id": "inventory_event::INV00006::ACOU-0003-2",
+    "type": "inventory_event",
+    "eventId": "INV00006-ACOU-0003-2",
+    "productId": "P0003",
+    "sku": "ACOU-0003-2",
+    "warehouseId": "WH-03",
+    "change": -2,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00006",
+    "timestamp": "2026-02-22T01:35:35Z"
+  },
+  {
+    "id": "inventory_event::INV00007::NOVA-0020-2",
+    "type": "inventory_event",
+    "eventId": "INV00007-NOVA-0020-2",
+    "productId": "P0020",
+    "sku": "NOVA-0020-2",
+    "warehouseId": "WH-02",
+    "change": -1,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00007",
+    "timestamp": "2026-02-22T17:10:35Z"
+  },
+  {
+    "id": "inventory_event::INV00007::PEAK-0008-2",
+    "type": "inventory_event",
+    "eventId": "INV00007-PEAK-0008-2",
+    "productId": "P0008",
+    "sku": "PEAK-0008-2",
+    "warehouseId": "WH-02",
+    "change": -2,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00007",
+    "timestamp": "2026-02-22T17:10:35Z"
+  },
+  {
+    "id": "inventory_event::INV00007::NOVA-0016-2",
+    "type": "inventory_event",
+    "eventId": "INV00007-NOVA-0016-2",
+    "productId": "P0016",
+    "sku": "NOVA-0016-2",
+    "warehouseId": "WH-02",
+    "change": -1,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00007",
+    "timestamp": "2026-02-22T17:10:35Z"
+  },
+  {
+    "id": "inventory_event::INV00008::LUMA-0009-1",
+    "type": "inventory_event",
+    "eventId": "INV00008-LUMA-0009-1",
+    "productId": "P0009",
+    "sku": "LUMA-0009-1",
+    "warehouseId": "WH-02",
+    "change": -2,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00008",
+    "timestamp": "2026-02-22T19:11:35Z"
+  },
+  {
+    "id": "inventory_event::INV00008::NOVA-0014-1",
+    "type": "inventory_event",
+    "eventId": "INV00008-NOVA-0014-1",
+    "productId": "P0014",
+    "sku": "NOVA-0014-1",
+    "warehouseId": "WH-02",
+    "change": -2,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00008",
+    "timestamp": "2026-02-22T19:11:35Z"
+  },
+  {
+    "id": "inventory_event::INV00009::NOVA-0020-1",
+    "type": "inventory_event",
+    "eventId": "INV00009-NOVA-0020-1",
+    "productId": "P0020",
+    "sku": "NOVA-0020-1",
+    "warehouseId": "WH-02",
+    "change": -2,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00009",
+    "timestamp": "2026-02-21T21:57:35Z"
+  },
+  {
+    "id": "inventory_event::INV00009::ACOU-0004-1",
+    "type": "inventory_event",
+    "eventId": "INV00009-ACOU-0004-1",
+    "productId": "P0004",
+    "sku": "ACOU-0004-1",
+    "warehouseId": "WH-03",
+    "change": -3,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00009",
+    "timestamp": "2026-02-21T21:57:35Z"
+  },
+  {
+    "id": "inventory_event::INV00009::ACOU-0006-1",
+    "type": "inventory_event",
+    "eventId": "INV00009-ACOU-0006-1",
+    "productId": "P0006",
+    "sku": "ACOU-0006-1",
+    "warehouseId": "WH-02",
+    "change": -2,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00009",
+    "timestamp": "2026-02-21T21:57:35Z"
+  },
+  {
+    "id": "inventory_event::INV00010::URBA-0011-1",
+    "type": "inventory_event",
+    "eventId": "INV00010-URBA-0011-1",
+    "productId": "P0011",
+    "sku": "URBA-0011-1",
+    "warehouseId": "WH-01",
+    "change": -2,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00010",
+    "timestamp": "2026-02-22T03:43:35Z"
+  },
+  {
+    "id": "inventory_event::INV00010::ACOU-0001-1",
+    "type": "inventory_event",
+    "eventId": "INV00010-ACOU-0001-1",
+    "productId": "P0001",
+    "sku": "ACOU-0001-1",
+    "warehouseId": "WH-01",
+    "change": -2,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00010",
+    "timestamp": "2026-02-22T03:43:35Z"
+  },
+  {
+    "id": "inventory_event::INV00010::NOVA-0014-2",
+    "type": "inventory_event",
+    "eventId": "INV00010-NOVA-0014-2",
+    "productId": "P0014",
+    "sku": "NOVA-0014-2",
+    "warehouseId": "WH-02",
+    "change": -3,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00010",
+    "timestamp": "2026-02-22T03:43:35Z"
+  },
+  {
+    "id": "inventory_event::INV00011::PEAK-0008-3",
+    "type": "inventory_event",
+    "eventId": "INV00011-PEAK-0008-3",
+    "productId": "P0008",
+    "sku": "PEAK-0008-3",
+    "warehouseId": "WH-03",
+    "change": -3,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00011",
+    "timestamp": "2026-02-22T15:19:35Z"
+  },
+  {
+    "id": "inventory_event::INV00011::LUMA-0015-2",
+    "type": "inventory_event",
+    "eventId": "INV00011-LUMA-0015-2",
+    "productId": "P0015",
+    "sku": "LUMA-0015-2",
+    "warehouseId": "WH-01",
+    "change": -3,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00011",
+    "timestamp": "2026-02-22T15:19:35Z"
+  },
+  {
+    "id": "inventory_event::INV00012::NOVA-0014-3",
+    "type": "inventory_event",
+    "eventId": "INV00012-NOVA-0014-3",
+    "productId": "P0014",
+    "sku": "NOVA-0014-3",
+    "warehouseId": "WH-02",
+    "change": -2,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00012",
+    "timestamp": "2026-02-22T04:46:35Z"
+  },
+  {
+    "id": "inventory_event::INV00013::PEAK-0017-3",
+    "type": "inventory_event",
+    "eventId": "INV00013-PEAK-0017-3",
+    "productId": "P0017",
+    "sku": "PEAK-0017-3",
+    "warehouseId": "WH-03",
+    "change": -3,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00013",
+    "timestamp": "2026-02-22T17:24:35Z"
+  },
+  {
+    "id": "inventory_event::INV00013::ACOU-0012-1",
+    "type": "inventory_event",
+    "eventId": "INV00013-ACOU-0012-1",
+    "productId": "P0012",
+    "sku": "ACOU-0012-1",
+    "warehouseId": "WH-03",
+    "change": -2,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00013",
+    "timestamp": "2026-02-22T17:24:35Z"
+  },
+  {
+    "id": "inventory_event::INV00013::NOVA-0014-2",
+    "type": "inventory_event",
+    "eventId": "INV00013-NOVA-0014-2",
+    "productId": "P0014",
+    "sku": "NOVA-0014-2",
+    "warehouseId": "WH-02",
+    "change": -3,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00013",
+    "timestamp": "2026-02-22T17:24:35Z"
+  },
+  {
+    "id": "inventory_event::INV00014::ACOU-0010-1",
+    "type": "inventory_event",
+    "eventId": "INV00014-ACOU-0010-1",
+    "productId": "P0010",
+    "sku": "ACOU-0010-1",
+    "warehouseId": "WH-02",
+    "change": -1,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00014",
+    "timestamp": "2026-02-22T03:18:35Z"
+  },
+  {
+    "id": "inventory_event::INV00015::NOVA-0019-2",
+    "type": "inventory_event",
+    "eventId": "INV00015-NOVA-0019-2",
+    "productId": "P0019",
+    "sku": "NOVA-0019-2",
+    "warehouseId": "WH-01",
+    "change": -2,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00015",
+    "timestamp": "2026-02-22T19:46:35Z"
+  },
+  {
+    "id": "inventory_event::INV00016::ACOU-0010-1",
+    "type": "inventory_event",
+    "eventId": "INV00016-ACOU-0010-1",
+    "productId": "P0010",
+    "sku": "ACOU-0010-1",
+    "warehouseId": "WH-01",
+    "change": -1,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00016",
+    "timestamp": "2026-02-22T06:53:35Z"
+  },
+  {
+    "id": "inventory_event::INV00016::ACOU-0003-1",
+    "type": "inventory_event",
+    "eventId": "INV00016-ACOU-0003-1",
+    "productId": "P0003",
+    "sku": "ACOU-0003-1",
+    "warehouseId": "WH-02",
+    "change": -3,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00016",
+    "timestamp": "2026-02-22T06:53:35Z"
+  },
+  {
+    "id": "inventory_event::INV00016::PEAK-0008-2",
+    "type": "inventory_event",
+    "eventId": "INV00016-PEAK-0008-2",
+    "productId": "P0008",
+    "sku": "PEAK-0008-2",
+    "warehouseId": "WH-02",
+    "change": -3,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00016",
+    "timestamp": "2026-02-22T06:53:35Z"
+  },
+  {
+    "id": "inventory_event::INV00017::NOVA-0016-2",
+    "type": "inventory_event",
+    "eventId": "INV00017-NOVA-0016-2",
+    "productId": "P0016",
+    "sku": "NOVA-0016-2",
+    "warehouseId": "WH-01",
+    "change": -1,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00017",
+    "timestamp": "2026-02-22T01:24:35Z"
+  },
+  {
+    "id": "inventory_event::INV00017::ACOU-0010-1",
+    "type": "inventory_event",
+    "eventId": "INV00017-ACOU-0010-1",
+    "productId": "P0010",
+    "sku": "ACOU-0010-1",
+    "warehouseId": "WH-01",
+    "change": -3,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00017",
+    "timestamp": "2026-02-22T01:24:35Z"
+  },
+  {
+    "id": "inventory_event::INV00017::ACOU-0002-1",
+    "type": "inventory_event",
+    "eventId": "INV00017-ACOU-0002-1",
+    "productId": "P0002",
+    "sku": "ACOU-0002-1",
+    "warehouseId": "WH-01",
+    "change": -3,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00017",
+    "timestamp": "2026-02-22T01:24:35Z"
+  },
+  {
+    "id": "inventory_event::INV00018::NOVA-0020-2",
+    "type": "inventory_event",
+    "eventId": "INV00018-NOVA-0020-2",
+    "productId": "P0020",
+    "sku": "NOVA-0020-2",
+    "warehouseId": "WH-01",
+    "change": -2,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00018",
+    "timestamp": "2026-02-22T03:06:35Z"
+  },
+  {
+    "id": "inventory_event::INV00018::NOVA-0019-2",
+    "type": "inventory_event",
+    "eventId": "INV00018-NOVA-0019-2",
+    "productId": "P0019",
+    "sku": "NOVA-0019-2",
+    "warehouseId": "WH-01",
+    "change": -1,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00018",
+    "timestamp": "2026-02-22T03:06:35Z"
+  },
+  {
+    "id": "inventory_event::INV00019::LUMA-0015-2",
+    "type": "inventory_event",
+    "eventId": "INV00019-LUMA-0015-2",
+    "productId": "P0015",
+    "sku": "LUMA-0015-2",
+    "warehouseId": "WH-03",
+    "change": -3,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00019",
+    "timestamp": "2026-02-21T22:39:35Z"
+  },
+  {
+    "id": "inventory_event::INV00019::LUMA-0009-2",
+    "type": "inventory_event",
+    "eventId": "INV00019-LUMA-0009-2",
+    "productId": "P0009",
+    "sku": "LUMA-0009-2",
+    "warehouseId": "WH-01",
+    "change": -3,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00019",
+    "timestamp": "2026-02-21T22:39:35Z"
+  },
+  {
+    "id": "inventory_event::INV00019::ACOU-0006-1",
+    "type": "inventory_event",
+    "eventId": "INV00019-ACOU-0006-1",
+    "productId": "P0006",
+    "sku": "ACOU-0006-1",
+    "warehouseId": "WH-02",
+    "change": -1,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00019",
+    "timestamp": "2026-02-21T22:39:35Z"
+  },
+  {
+    "id": "inventory_event::INV00020::LUMA-0009-2",
+    "type": "inventory_event",
+    "eventId": "INV00020-LUMA-0009-2",
+    "productId": "P0009",
+    "sku": "LUMA-0009-2",
+    "warehouseId": "WH-02",
+    "change": -1,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00020",
+    "timestamp": "2026-02-22T03:50:35Z"
+  },
+  {
+    "id": "inventory_event::INV00020::URBA-0011-1",
+    "type": "inventory_event",
+    "eventId": "INV00020-URBA-0011-1",
+    "productId": "P0011",
+    "sku": "URBA-0011-1",
+    "warehouseId": "WH-03",
+    "change": -3,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00020",
+    "timestamp": "2026-02-22T03:50:35Z"
+  },
+  {
+    "id": "inventory_event::INV00021::ACOU-0001-1",
+    "type": "inventory_event",
+    "eventId": "INV00021-ACOU-0001-1",
+    "productId": "P0001",
+    "sku": "ACOU-0001-1",
+    "warehouseId": "WH-02",
+    "change": -3,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00021",
+    "timestamp": "2026-02-22T02:40:35Z"
+  },
+  {
+    "id": "inventory_event::INV00022::LUMA-0009-1",
+    "type": "inventory_event",
+    "eventId": "INV00022-LUMA-0009-1",
+    "productId": "P0009",
+    "sku": "LUMA-0009-1",
+    "warehouseId": "WH-01",
+    "change": -2,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00022",
+    "timestamp": "2026-02-22T16:52:35Z"
+  },
+  {
+    "id": "inventory_event::INV00022::NOVA-0014-3",
+    "type": "inventory_event",
+    "eventId": "INV00022-NOVA-0014-3",
+    "productId": "P0014",
+    "sku": "NOVA-0014-3",
+    "warehouseId": "WH-02",
+    "change": -2,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00022",
+    "timestamp": "2026-02-22T16:52:35Z"
+  },
+  {
+    "id": "inventory_event::INV00022::NOVA-0016-2",
+    "type": "inventory_event",
+    "eventId": "INV00022-NOVA-0016-2",
+    "productId": "P0016",
+    "sku": "NOVA-0016-2",
+    "warehouseId": "WH-03",
+    "change": -1,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00022",
+    "timestamp": "2026-02-22T16:52:35Z"
+  },
+  {
+    "id": "inventory_event::INV00023::NOVA-0019-3",
+    "type": "inventory_event",
+    "eventId": "INV00023-NOVA-0019-3",
+    "productId": "P0019",
+    "sku": "NOVA-0019-3",
+    "warehouseId": "WH-03",
+    "change": -2,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00023",
+    "timestamp": "2026-02-21T21:43:35Z"
+  },
+  {
+    "id": "inventory_event::INV00023::NOVA-0016-2",
+    "type": "inventory_event",
+    "eventId": "INV00023-NOVA-0016-2",
+    "productId": "P0016",
+    "sku": "NOVA-0016-2",
+    "warehouseId": "WH-03",
+    "change": -2,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00023",
+    "timestamp": "2026-02-21T21:43:35Z"
+  },
+  {
+    "id": "inventory_event::INV00023::LUMA-0005-3",
+    "type": "inventory_event",
+    "eventId": "INV00023-LUMA-0005-3",
+    "productId": "P0005",
+    "sku": "LUMA-0005-3",
+    "warehouseId": "WH-01",
+    "change": -2,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00023",
+    "timestamp": "2026-02-21T21:43:35Z"
+  },
+  {
+    "id": "inventory_event::INV00024::LUMA-0005-3",
+    "type": "inventory_event",
+    "eventId": "INV00024-LUMA-0005-3",
+    "productId": "P0005",
+    "sku": "LUMA-0005-3",
+    "warehouseId": "WH-02",
+    "change": -3,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00024",
+    "timestamp": "2026-02-22T03:34:35Z"
+  },
+  {
+    "id": "inventory_event::INV00025::URBA-0013-2",
+    "type": "inventory_event",
+    "eventId": "INV00025-URBA-0013-2",
+    "productId": "P0013",
+    "sku": "URBA-0013-2",
+    "warehouseId": "WH-01",
+    "change": -3,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00025",
+    "timestamp": "2026-02-22T11:43:35Z"
+  },
+  {
+    "id": "inventory_event::INV00025::ACOU-0003-2",
+    "type": "inventory_event",
+    "eventId": "INV00025-ACOU-0003-2",
+    "productId": "P0003",
+    "sku": "ACOU-0003-2",
+    "warehouseId": "WH-01",
+    "change": -2,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00025",
+    "timestamp": "2026-02-22T11:43:35Z"
+  },
+  {
+    "id": "inventory_event::INV00025::URBA-0011-1",
+    "type": "inventory_event",
+    "eventId": "INV00025-URBA-0011-1",
+    "productId": "P0011",
+    "sku": "URBA-0011-1",
+    "warehouseId": "WH-02",
+    "change": -3,
+    "reason": "ORDER_PLACED",
+    "relatedOrderId": "O00025",
+    "timestamp": "2026-02-22T11:43:35Z"
+  }
+]

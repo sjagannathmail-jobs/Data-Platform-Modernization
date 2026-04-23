@@ -1,0 +1,67 @@
+[
+  {
+    "id": "return::R00005",
+    "type": "return",
+    "returnId": "R00005",
+    "orderId": "O00005",
+    "customerId": "C0010",
+    "productId": "P0017",
+    "sku": "PEAK-0017-3",
+    "reason": "Changed Mind",
+    "status": "REQUESTED",
+    "requestedAt": "2026-04-03T16:48:35Z",
+    "refundAmount": 448.65
+  },
+  {
+    "id": "return::R00007",
+    "type": "return",
+    "returnId": "R00007",
+    "orderId": "O00007",
+    "customerId": "C0012",
+    "productId": "P0008",
+    "sku": "PEAK-0008-2",
+    "reason": "Late Delivery",
+    "status": "REFUNDED",
+    "requestedAt": "2026-04-03T14:18:35Z",
+    "refundAmount": 523.68
+  },
+  {
+    "id": "return::R00008",
+    "type": "return",
+    "returnId": "R00008",
+    "orderId": "O00008",
+    "customerId": "C0013",
+    "productId": "P0009",
+    "sku": "LUMA-0009-1",
+    "reason": "Wrong Size",
+    "status": "REJECTED",
+    "requestedAt": "2026-04-02T21:39:35Z",
+    "refundAmount": 825.3
+  },
+  {
+    "id": "return::R00016",
+    "type": "return",
+    "returnId": "R00016",
+    "orderId": "O00016",
+    "customerId": "C0003",
+    "productId": "P0010",
+    "sku": "ACOU-0010-1",
+    "reason": "Wrong Size",
+    "status": "REQUESTED",
+    "requestedAt": "2026-04-03T16:11:35Z",
+    "refundAmount": 442.05
+  },
+  {
+    "id": "return::R00018",
+    "type": "return",
+    "returnId": "R00018",
+    "orderId": "O00018",
+    "customerId": "C0013",
+    "productId": "P0020",
+    "sku": "NOVA-0020-2",
+    "reason": "Damaged Item",
+    "status": "REFUNDED",
+    "requestedAt": "2026-04-03T01:51:35Z",
+    "refundAmount": 632.8
+  }
+]

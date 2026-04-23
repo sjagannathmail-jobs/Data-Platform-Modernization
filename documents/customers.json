@@ -1,0 +1,377 @@
+[
+  {
+    "id": "customer::C0001",
+    "type": "customer",
+    "customerId": "C0001",
+    "firstName": "Emma",
+    "lastName": "Khan",
+    "email": "emma.khan.1@example.com",
+    "tier": "SILVER",
+    "addresses": [
+      {
+        "type": "shipping",
+        "line1": "101 Main St",
+        "city": "Vancouver",
+        "country": "Canada"
+      },
+      {
+        "type": "billing",
+        "line1": "101 Main St",
+        "city": "Toronto",
+        "country": "Canada"
+      }
+    ],
+    "createdAt": "2025-06-27T17:42:34Z",
+    "updatedAt": "2026-04-13T18:57:34Z"
+  },
+  {
+    "id": "customer::C0002",
+    "type": "customer",
+    "customerId": "C0002",
+    "firstName": "Olivia",
+    "lastName": "Patel",
+    "email": "olivia.patel.2@example.com",
+    "tier": "GOLD",
+    "addresses": [
+      {
+        "type": "shipping",
+        "line1": "102 Main St",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      {
+        "type": "billing",
+        "line1": "102 Main St",
+        "city": "Mississauga",
+        "country": "Canada"
+      }
+    ],
+    "createdAt": "2025-06-27T01:39:34Z",
+    "updatedAt": "2026-04-13T02:40:34Z"
+  },
+  {
+    "id": "customer::C0003",
+    "type": "customer",
+    "customerId": "C0003",
+    "firstName": "Jane",
+    "lastName": "Lee",
+    "email": "jane.lee.3@example.com",
+    "tier": "STANDARD",
+    "addresses": [
+      {
+        "type": "shipping",
+        "line1": "103 Main St",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      {
+        "type": "billing",
+        "line1": "103 Main St",
+        "city": "Mississauga",
+        "country": "Canada"
+      }
+    ],
+    "createdAt": "2025-06-27T09:05:34Z",
+    "updatedAt": "2026-04-13T20:10:34Z"
+  },
+  {
+    "id": "customer::C0004",
+    "type": "customer",
+    "customerId": "C0004",
+    "firstName": "Asha",
+    "lastName": "Patel",
+    "email": "asha.patel.4@example.com",
+    "tier": "GOLD",
+    "addresses": [
+      {
+        "type": "shipping",
+        "line1": "104 Main St",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      {
+        "type": "billing",
+        "line1": "104 Main St",
+        "city": "Vancouver",
+        "country": "Canada"
+      }
+    ],
+    "createdAt": "2025-06-27T18:01:34Z",
+    "updatedAt": "2026-04-13T09:27:34Z"
+  },
+  {
+    "id": "customer::C0005",
+    "type": "customer",
+    "customerId": "C0005",
+    "firstName": "Noah",
+    "lastName": "Wilson",
+    "email": "noah.wilson.5@example.com",
+    "tier": "SILVER",
+    "addresses": [
+      {
+        "type": "shipping",
+        "line1": "105 Main St",
+        "city": "Vancouver",
+        "country": "Canada"
+      },
+      {
+        "type": "billing",
+        "line1": "105 Main St",
+        "city": "Vancouver",
+        "country": "Canada"
+      }
+    ],
+    "createdAt": "2025-06-27T16:15:34Z",
+    "updatedAt": "2026-04-13T13:27:34Z"
+  },
+  {
+    "id": "customer::C0006",
+    "type": "customer",
+    "customerId": "C0006",
+    "firstName": "Noah",
+    "lastName": "Patel",
+    "email": "noah.patel.6@example.com",
+    "tier": "STANDARD",
+    "addresses": [
+      {
+        "type": "shipping",
+        "line1": "106 Main St",
+        "city": "Mississauga",
+        "country": "Canada"
+      },
+      {
+        "type": "billing",
+        "line1": "106 Main St",
+        "city": "Toronto",
+        "country": "Canada"
+      }
+    ],
+    "createdAt": "2025-06-27T15:24:34Z",
+    "updatedAt": "2026-04-13T10:11:34Z"
+  },
+  {
+    "id": "customer::C0007",
+    "type": "customer",
+    "customerId": "C0007",
+    "firstName": "Noah",
+    "lastName": "Lee",
+    "email": "noah.lee.7@example.com",
+    "tier": "GOLD",
+    "addresses": [
+      {
+        "type": "shipping",
+        "line1": "107 Main St",
+        "city": "Vancouver",
+        "country": "Canada"
+      },
+      {
+        "type": "billing",
+        "line1": "107 Main St",
+        "city": "Toronto",
+        "country": "Canada"
+      }
+    ],
+    "createdAt": "2025-06-27T12:25:34Z",
+    "updatedAt": "2026-04-13T16:05:34Z"
+  },
+  {
+    "id": "customer::C0008",
+    "type": "customer",
+    "customerId": "C0008",
+    "firstName": "Noah",
+    "lastName": "Khan",
+    "email": "noah.khan.8@example.com",
+    "tier": "STANDARD",
+    "addresses": [
+      {
+        "type": "shipping",
+        "line1": "108 Main St",
+        "city": "Mississauga",
+        "country": "Canada"
+      },
+      {
+        "type": "billing",
+        "line1": "108 Main St",
+        "city": "Toronto",
+        "country": "Canada"
+      }
+    ],
+    "createdAt": "2025-06-27T05:28:34Z",
+    "updatedAt": "2026-04-13T13:56:34Z"
+  },
+  {
+    "id": "customer::C0009",
+    "type": "customer",
+    "customerId": "C0009",
+    "firstName": "Jane",
+    "lastName": "Lee",
+    "email": "jane.lee.9@example.com",
+    "tier": "SILVER",
+    "addresses": [
+      {
+        "type": "shipping",
+        "line1": "109 Main St",
+        "city": "Mississauga",
+        "country": "Canada"
+      },
+      {
+        "type": "billing",
+        "line1": "109 Main St",
+        "city": "Toronto",
+        "country": "Canada"
+      }
+    ],
+    "createdAt": "2025-06-27T13:55:34Z",
+    "updatedAt": "2026-04-13T20:43:34Z"
+  },
+  {
+    "id": "customer::C0010",
+    "type": "customer",
+    "customerId": "C0010",
+    "firstName": "Olivia",
+    "lastName": "Patel",
+    "email": "olivia.patel.10@example.com",
+    "tier": "SILVER",
+    "addresses": [
+      {
+        "type": "shipping",
+        "line1": "110 Main St",
+        "city": "Mississauga",
+        "country": "Canada"
+      },
+      {
+        "type": "billing",
+        "line1": "110 Main St",
+        "city": "Mississauga",
+        "country": "Canada"
+      }
+    ],
+    "createdAt": "2025-06-27T19:09:34Z",
+    "updatedAt": "2026-04-13T12:00:34Z"
+  },
+  {
+    "id": "customer::C0011",
+    "type": "customer",
+    "customerId": "C0011",
+    "firstName": "Asha",
+    "lastName": "Khan",
+    "email": "asha.khan.11@example.com",
+    "tier": "GOLD",
+    "addresses": [
+      {
+        "type": "shipping",
+        "line1": "111 Main St",
+        "city": "Mississauga",
+        "country": "Canada"
+      },
+      {
+        "type": "billing",
+        "line1": "111 Main St",
+        "city": "Vancouver",
+        "country": "Canada"
+      }
+    ],
+    "createdAt": "2025-06-27T03:13:34Z",
+    "updatedAt": "2026-04-13T10:13:34Z"
+  },
+  {
+    "id": "customer::C0012",
+    "type": "customer",
+    "customerId": "C0012",
+    "firstName": "John",
+    "lastName": "Smith",
+    "email": "john.smith.12@example.com",
+    "tier": "SILVER",
+    "addresses": [
+      {
+        "type": "shipping",
+        "line1": "112 Main St",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      {
+        "type": "billing",
+        "line1": "112 Main St",
+        "city": "Vancouver",
+        "country": "Canada"
+      }
+    ],
+    "createdAt": "2025-06-27T12:28:34Z",
+    "updatedAt": "2026-04-13T20:13:34Z"
+  },
+  {
+    "id": "customer::C0013",
+    "type": "customer",
+    "customerId": "C0013",
+    "firstName": "John",
+    "lastName": "Wilson",
+    "email": "john.wilson.13@example.com",
+    "tier": "SILVER",
+    "addresses": [
+      {
+        "type": "shipping",
+        "line1": "113 Main St",
+        "city": "Mississauga",
+        "country": "Canada"
+      },
+      {
+        "type": "billing",
+        "line1": "113 Main St",
+        "city": "Vancouver",
+        "country": "Canada"
+      }
+    ],
+    "createdAt": "2025-06-27T10:49:34Z",
+    "updatedAt": "2026-04-13T06:38:34Z"
+  },
+  {
+    "id": "customer::C0014",
+    "type": "customer",
+    "customerId": "C0014",
+    "firstName": "Emma",
+    "lastName": "Wilson",
+    "email": "emma.wilson.14@example.com",
+    "tier": "STANDARD",
+    "addresses": [
+      {
+        "type": "shipping",
+        "line1": "114 Main St",
+        "city": "Mississauga",
+        "country": "Canada"
+      },
+      {
+        "type": "billing",
+        "line1": "114 Main St",
+        "city": "Vancouver",
+        "country": "Canada"
+      }
+    ],
+    "createdAt": "2025-06-27T15:02:34Z",
+    "updatedAt": "2026-04-13T12:50:34Z"
+  },
+  {
+    "id": "customer::C0015",
+    "type": "customer",
+    "customerId": "C0015",
+    "firstName": "John",
+    "lastName": "Khan",
+    "email": "john.khan.15@example.com",
+    "tier": "SILVER",
+    "addresses": [
+      {
+        "type": "shipping",
+        "line1": "115 Main St",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      {
+        "type": "billing",
+        "line1": "115 Main St",
+        "city": "Vancouver",
+        "country": "Canada"
+      }
+    ],
+    "createdAt": "2025-06-27T03:09:34Z",
+    "updatedAt": "2026-04-12T22:05:34Z"
+  }
+]
