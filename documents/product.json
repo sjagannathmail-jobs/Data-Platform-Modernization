@@ -1,9 +1,5810 @@
 [
   {
-    "id": "product::P1001",
+    "id": "product::P0001",
     "type": "product",
-    "productId": "P1001",
-    "name": "Wireless Headphones Pro",
+    "productId": "P0001",
+    "skuRoot": "ACOU-0001",
+    "name": "Smart Lantern",
+    "slug": "smart-lantern-p0001",
+    "brand": "AcoustiMax",
+    "categories": [
+      "Sports",
+      "Fitness",
+      "Accessories"
+    ],
+    "price": {
+      "amount": 254.56,
+      "currency": "USD",
+      "discountPct": 0,
+      "effectiveAmount": 254.56
+    },
+    "inventory": {
+      "available": 335,
+      "reserved": 24,
+      "warehouse": "WH-03",
+      "lastUpdated": "2026-04-13T17:20:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0001-1",
+        "color": "Gray",
+        "size": "XS",
+        "stock": 137,
+        "barcode": "246714632856"
+      },
+      {
+        "sku": "P0001-2",
+        "color": "Gray",
+        "size": null,
+        "stock": 86,
+        "barcode": "100703416220"
+      },
+      {
+        "sku": "P0001-3",
+        "color": "White",
+        "size": null,
+        "stock": 111,
+        "barcode": "174636201264"
+      },
+      {
+        "sku": "P0001-4",
+        "color": "Gray",
+        "size": null,
+        "stock": 1,
+        "barcode": "198972742989"
+      }
+    ],
+    "attributes": {
+      "material": "Aluminum",
+      "bluetooth": "5.3"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0001/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0001/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0001/image-3.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0001/image-4.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "sale",
+      "smart",
+      "gift"
+    ],
+    "dimensions": {
+      "weightKg": 7.16,
+      "lengthCm": 54.5,
+      "widthCm": 30.6,
+      "heightCm": 22.9
+    },
+    "supplier": null,
+    "subscriptionEligible": null,
+    "ecoScore": null,
+    "rating": 4.1,
+    "createdAt": "2025-12-27T15:24:25Z",
+    "updatedAt": "2026-04-15T21:39:25Z"
+  },
+  {
+    "id": "product::P0002",
+    "type": "product",
+    "productId": "P0002",
+    "skuRoot": "VOLT-0002",
+    "name": "Smart Tracker",
+    "slug": "smart-tracker-p0002",
+    "brand": "VoltEdge",
+    "categories": [
+      "Home",
+      "Kitchen",
+      "Appliances"
+    ],
+    "price": {
+      "amount": 599.1,
+      "currency": "USD",
+      "discountPct": 5,
+      "effectiveAmount": 569.14
+    },
+    "inventory": {
+      "available": 188,
+      "reserved": 7,
+      "warehouse": "WH-04",
+      "lastUpdated": "2026-04-18T20:29:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0002-1",
+        "color": "Silver",
+        "size": null,
+        "stock": 86,
+        "barcode": "601321954404"
+      },
+      {
+        "sku": "P0002-2",
+        "color": "Gray",
+        "size": "XL",
+        "stock": 99,
+        "barcode": "502130561758"
+      },
+      {
+        "sku": "P0002-3",
+        "color": "Gray",
+        "size": null,
+        "stock": 3,
+        "barcode": "685858101463"
+      }
+    ],
+    "attributes": {
+      "material": "Wood"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0002/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0002/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0002/image-3.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0002/image-4.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "portable",
+      "premium",
+      "smart",
+      "wireless",
+      "bestseller"
+    ],
+    "dimensions": {
+      "weightKg": 2.2,
+      "lengthCm": 33.3,
+      "widthCm": 22.1,
+      "heightCm": 19.1
+    },
+    "supplier": {
+      "supplierId": "S211",
+      "name": "Global Supply Co",
+      "country": "India"
+    },
+    "subscriptionEligible": null,
+    "ecoScore": 4.9,
+    "rating": 3.2,
+    "createdAt": "2025-11-27T15:21:25Z",
+    "updatedAt": "2026-04-22T19:28:25Z"
+  },
+  {
+    "id": "product::P0003",
+    "type": "product",
+    "productId": "P0003",
+    "skuRoot": "TERR-0003",
+    "name": "Wireless Jacket",
+    "slug": "wireless-jacket-p0003",
+    "brand": "TerraStyle",
+    "categories": [
+      "Fashion",
+      "Men",
+      "Jackets"
+    ],
+    "price": {
+      "amount": 251.03,
+      "currency": "USD",
+      "discountPct": 15,
+      "effectiveAmount": 213.38
+    },
+    "inventory": {
+      "available": 143,
+      "reserved": 7,
+      "warehouse": "WH-01",
+      "lastUpdated": "2026-03-28T14:17:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0003-1",
+        "color": "Gray",
+        "size": "XS",
+        "stock": 143,
+        "barcode": "798529735549"
+      }
+    ],
+    "attributes": {},
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0003/image-1.jpg",
+        "primary": true
+      }
+    ],
+    "tags": [
+      "smart",
+      "new",
+      "eco",
+      "gift",
+      "portable"
+    ],
+    "dimensions": null,
+    "supplier": {
+      "supplierId": "S229",
+      "name": "Vertex Traders",
+      "country": "India"
+    },
+    "subscriptionEligible": true,
+    "ecoScore": null,
+    "rating": 3.9,
+    "createdAt": "2026-03-29T09:08:25Z",
+    "updatedAt": "2026-04-21T19:51:25Z"
+  },
+  {
+    "id": "product::P0004",
+    "type": "product",
+    "productId": "P0004",
+    "skuRoot": "TERR-0004",
+    "name": "Ultra Tracker",
+    "slug": "ultra-tracker-p0004",
+    "brand": "TerraStyle",
+    "categories": [
+      "Electronics",
+      "Audio",
+      "Headphones"
+    ],
+    "price": {
+      "amount": 786.54,
+      "currency": "USD",
+      "discountPct": 15,
+      "effectiveAmount": 668.56
+    },
+    "inventory": {
+      "available": 334,
+      "reserved": 24,
+      "warehouse": "WH-01",
+      "lastUpdated": "2026-04-17T19:30:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0004-1",
+        "color": "Black",
+        "size": "M",
+        "stock": 109,
+        "barcode": "670678294660"
+      },
+      {
+        "sku": "P0004-2",
+        "color": "Blue",
+        "size": "XS",
+        "stock": 131,
+        "barcode": "896911672914"
+      },
+      {
+        "sku": "P0004-3",
+        "color": "Red",
+        "size": null,
+        "stock": 94,
+        "barcode": "200244883945"
+      }
+    ],
+    "attributes": {
+      "material": "Steel",
+      "batteryLife": "28h",
+      "bluetooth": "5.0",
+      "energyRating": "A+"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0004/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0004/image-2.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "sale",
+      "gift"
+    ],
+    "dimensions": {
+      "weightKg": 4.53,
+      "lengthCm": 17.6,
+      "widthCm": 54.3,
+      "heightCm": 37.6
+    },
+    "supplier": {
+      "supplierId": "S595",
+      "name": "North Peak Imports",
+      "country": "India"
+    },
+    "subscriptionEligible": null,
+    "ecoScore": 7.4,
+    "rating": 4.6,
+    "createdAt": "2025-12-10T15:59:25Z",
+    "updatedAt": "2026-04-17T20:50:25Z"
+  },
+  {
+    "id": "product::P0005",
+    "type": "product",
+    "productId": "P0005",
+    "skuRoot": "VOLT-0005",
+    "name": "Portable Sneakers",
+    "slug": "portable-sneakers-p0005",
+    "brand": "VoltEdge",
+    "categories": [
+      "Outdoors",
+      "Camping",
+      "Lighting"
+    ],
+    "price": {
+      "amount": 578.6,
+      "currency": "USD",
+      "discountPct": 20,
+      "effectiveAmount": 462.88
+    },
+    "inventory": {
+      "available": 339,
+      "reserved": 9,
+      "warehouse": "WH-01",
+      "lastUpdated": "2026-04-09T16:54:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0005-1",
+        "color": "White",
+        "size": null,
+        "stock": 87,
+        "barcode": "497115946759"
+      },
+      {
+        "sku": "P0005-2",
+        "color": "Gray",
+        "size": "L",
+        "stock": 107,
+        "barcode": "990531546977"
+      },
+      {
+        "sku": "P0005-3",
+        "color": "Blue",
+        "size": "XS",
+        "stock": 49,
+        "barcode": "558881287150"
+      },
+      {
+        "sku": "P0005-4",
+        "color": "Green",
+        "size": null,
+        "stock": 96,
+        "barcode": "514717877996"
+      }
+    ],
+    "attributes": {
+      "material": "Cotton",
+      "batteryLife": "24h",
+      "energyRating": "C",
+      "noiseCancellation": false
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0005/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0005/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0005/image-3.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "portable",
+      "new",
+      "sale"
+    ],
+    "dimensions": {
+      "weightKg": 2.88,
+      "lengthCm": 76.3,
+      "widthCm": 31.7,
+      "heightCm": 24.3
+    },
+    "supplier": null,
+    "subscriptionEligible": null,
+    "ecoScore": 2.1,
+    "rating": 3.9,
+    "createdAt": "2025-12-07T09:16:25Z",
+    "updatedAt": "2026-04-21T19:45:25Z"
+  },
+  {
+    "id": "product::P0006",
+    "type": "product",
+    "productId": "P0006",
+    "skuRoot": "URBA-0006",
+    "name": "Pro Mixer",
+    "slug": "pro-mixer-p0006",
+    "brand": "UrbanNest",
+    "categories": [
+      "Electronics",
+      "Audio",
+      "Headphones"
+    ],
+    "price": {
+      "amount": 144.56,
+      "currency": "USD",
+      "discountPct": 10,
+      "effectiveAmount": 130.1
+    },
+    "inventory": {
+      "available": 156,
+      "reserved": 5,
+      "warehouse": "WH-02",
+      "lastUpdated": "2026-04-22T19:30:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0006-1",
+        "color": "Pink",
+        "size": "XL",
+        "stock": 8,
+        "barcode": "874334114317"
+      },
+      {
+        "sku": "P0006-2",
+        "color": "Black",
+        "size": "L",
+        "stock": 148,
+        "barcode": "856891680202"
+      }
+    ],
+    "attributes": {
+      "bluetooth": "5.3",
+      "warrantyMonths": 6
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0006/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0006/image-2.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "new",
+      "portable",
+      "smart"
+    ],
+    "dimensions": {
+      "weightKg": 4.32,
+      "lengthCm": 15.4,
+      "widthCm": 39.9,
+      "heightCm": 23.6
+    },
+    "supplier": null,
+    "subscriptionEligible": null,
+    "ecoScore": null,
+    "rating": 4.3,
+    "createdAt": "2026-01-03T14:51:25Z",
+    "updatedAt": "2026-04-16T21:19:25Z"
+  },
+  {
+    "id": "product::P0007",
+    "type": "product",
+    "productId": "P0007",
+    "skuRoot": "ACOU-0007",
+    "name": "Eco Lantern",
+    "slug": "eco-lantern-p0007",
+    "brand": "AcoustiMax",
+    "categories": [
+      "Toys",
+      "STEM",
+      "Robotics"
+    ],
+    "price": {
+      "amount": 475.21,
+      "currency": "USD",
+      "discountPct": 5,
+      "effectiveAmount": 451.45
+    },
+    "inventory": {
+      "available": 59,
+      "reserved": 25,
+      "warehouse": "WH-02",
+      "lastUpdated": "2026-04-09T19:52:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0007-1",
+        "color": "Red",
+        "size": null,
+        "stock": 34,
+        "barcode": "366188947773"
+      },
+      {
+        "sku": "P0007-2",
+        "color": "Red",
+        "size": null,
+        "stock": 9,
+        "barcode": "542697053549"
+      },
+      {
+        "sku": "P0007-3",
+        "color": "Black",
+        "size": "M",
+        "stock": 6,
+        "barcode": "132413807367"
+      },
+      {
+        "sku": "P0007-4",
+        "color": "Red",
+        "size": null,
+        "stock": 10,
+        "barcode": "866375340639"
+      }
+    ],
+    "attributes": {
+      "material": "Aluminum",
+      "batteryLife": "26h",
+      "noiseCancellation": false
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0007/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0007/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0007/image-3.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0007/image-4.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "smart",
+      "fitness",
+      "sale"
+    ],
+    "dimensions": {
+      "weightKg": 3.24,
+      "lengthCm": 78.8,
+      "widthCm": 33.8,
+      "heightCm": 4.6
+    },
+    "supplier": {
+      "supplierId": "S848",
+      "name": "Global Supply Co",
+      "country": "Canada"
+    },
+    "subscriptionEligible": false,
+    "ecoScore": null,
+    "rating": 3.2,
+    "createdAt": "2025-12-01T15:46:25Z",
+    "updatedAt": "2026-04-19T20:15:25Z"
+  },
+  {
+    "id": "product::P0008",
+    "type": "product",
+    "productId": "P0008",
+    "skuRoot": "LUMA-0008",
+    "name": "Wireless Speaker",
+    "slug": "wireless-speaker-p0008",
+    "brand": "LumaHome",
+    "categories": [
+      "Fashion",
+      "Men",
+      "Jackets"
+    ],
+    "price": {
+      "amount": 467.49,
+      "currency": "USD",
+      "discountPct": 0,
+      "effectiveAmount": 467.49
+    },
+    "inventory": {
+      "available": 75,
+      "reserved": 25,
+      "warehouse": "WH-02",
+      "lastUpdated": "2026-03-28T19:45:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0008-1",
+        "color": "Red",
+        "size": null,
+        "stock": 21,
+        "barcode": "560333721429"
+      },
+      {
+        "sku": "P0008-2",
+        "color": "Pink",
+        "size": "XS",
+        "stock": 32,
+        "barcode": "963986642127"
+      },
+      {
+        "sku": "P0008-3",
+        "color": "Gray",
+        "size": "S",
+        "stock": 22,
+        "barcode": "603452084748"
+      }
+    ],
+    "attributes": {
+      "material": "Aluminum",
+      "bluetooth": "5.1",
+      "warrantyMonths": 6,
+      "energyRating": "A"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0008/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0008/image-2.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "gift",
+      "eco",
+      "wireless",
+      "sale",
+      "premium"
+    ],
+    "dimensions": {
+      "weightKg": 5.42,
+      "lengthCm": 32.9,
+      "widthCm": 19.9,
+      "heightCm": 5.3
+    },
+    "supplier": null,
+    "subscriptionEligible": true,
+    "ecoScore": null,
+    "rating": 3.4,
+    "createdAt": "2026-04-13T08:24:25Z",
+    "updatedAt": "2026-04-14T18:31:25Z"
+  },
+  {
+    "id": "product::P0009",
+    "type": "product",
+    "productId": "P0009",
+    "skuRoot": "TERR-0009",
+    "name": "Compact Lantern",
+    "slug": "compact-lantern-p0009",
+    "brand": "TerraStyle",
+    "categories": [
+      "Outdoors",
+      "Camping",
+      "Lighting"
+    ],
+    "price": {
+      "amount": 879.32,
+      "currency": "USD",
+      "discountPct": 20,
+      "effectiveAmount": 703.46
+    },
+    "inventory": {
+      "available": 297,
+      "reserved": 21,
+      "warehouse": "WH-01",
+      "lastUpdated": "2026-04-17T20:02:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0009-1",
+        "color": "Blue",
+        "size": null,
+        "stock": 94,
+        "barcode": "138125611499"
+      },
+      {
+        "sku": "P0009-2",
+        "color": "Gray",
+        "size": "XS",
+        "stock": 74,
+        "barcode": "485690091263"
+      },
+      {
+        "sku": "P0009-3",
+        "color": "Black",
+        "size": null,
+        "stock": 129,
+        "barcode": "512659963559"
+      }
+    ],
+    "attributes": {
+      "material": "Steel",
+      "batteryLife": "14h"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0009/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0009/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0009/image-3.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "portable",
+      "new",
+      "eco",
+      "bestseller",
+      "premium"
+    ],
+    "dimensions": {
+      "weightKg": 0.44,
+      "lengthCm": 73.8,
+      "widthCm": 40.5,
+      "heightCm": 9.0
+    },
+    "supplier": {
+      "supplierId": "S288",
+      "name": "Global Supply Co",
+      "country": "Canada"
+    },
+    "subscriptionEligible": null,
+    "ecoScore": null,
+    "rating": 3.7,
+    "createdAt": "2026-03-26T15:38:25Z",
+    "updatedAt": "2026-04-23T20:42:25Z"
+  },
+  {
+    "id": "product::P0010",
+    "type": "product",
+    "productId": "P0010",
+    "skuRoot": "NOVA-0010",
+    "name": "Compact Lantern",
+    "slug": "compact-lantern-p0010",
+    "brand": "NovaTech",
+    "categories": [
+      "Home",
+      "Kitchen",
+      "Appliances"
+    ],
+    "price": {
+      "amount": 101.62,
+      "currency": "USD",
+      "discountPct": 10,
+      "effectiveAmount": 91.46
+    },
+    "inventory": {
+      "available": 136,
+      "reserved": 24,
+      "warehouse": "WH-04",
+      "lastUpdated": "2026-03-28T18:29:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0010-1",
+        "color": "White",
+        "size": null,
+        "stock": 136,
+        "barcode": "414949047065"
+      }
+    ],
+    "attributes": {
+      "material": "Mesh",
+      "warrantyMonths": 12,
+      "energyRating": "A"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0010/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0010/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0010/image-3.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "eco",
+      "fitness",
+      "premium"
+    ],
+    "dimensions": {
+      "weightKg": 2.07,
+      "lengthCm": 8.3,
+      "widthCm": 29.7,
+      "heightCm": 32.7
+    },
+    "supplier": {
+      "supplierId": "S648",
+      "name": "Vertex Traders",
+      "country": "USA"
+    },
+    "subscriptionEligible": false,
+    "ecoScore": null,
+    "rating": 3.3,
+    "createdAt": "2026-04-07T19:43:25Z",
+    "updatedAt": "2026-04-14T20:07:25Z"
+  },
+  {
+    "id": "product::P0011",
+    "type": "product",
+    "productId": "P0011",
+    "skuRoot": "NOVA-0011",
+    "name": "Wireless Mixer",
+    "slug": "wireless-mixer-p0011",
+    "brand": "NovaTech",
+    "categories": [
+      "Toys",
+      "STEM",
+      "Robotics"
+    ],
+    "price": {
+      "amount": 648.59,
+      "currency": "USD",
+      "discountPct": 10,
+      "effectiveAmount": 583.73
+    },
+    "inventory": {
+      "available": 272,
+      "reserved": 22,
+      "warehouse": "WH-04",
+      "lastUpdated": "2026-04-01T17:14:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0011-1",
+        "color": "Gray",
+        "size": null,
+        "stock": 140,
+        "barcode": "261772444499"
+      },
+      {
+        "sku": "P0011-2",
+        "color": "Green",
+        "size": null,
+        "stock": 78,
+        "barcode": "569010275050"
+      },
+      {
+        "sku": "P0011-3",
+        "color": "Pink",
+        "size": "XS",
+        "stock": 54,
+        "barcode": "979893205842"
+      }
+    ],
+    "attributes": {
+      "batteryLife": "11h",
+      "energyRating": "A+"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0011/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0011/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0011/image-3.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "bestseller",
+      "wireless"
+    ],
+    "dimensions": {
+      "weightKg": 7.52,
+      "lengthCm": 74.7,
+      "widthCm": 44.5,
+      "heightCm": 10.7
+    },
+    "supplier": {
+      "supplierId": "S975",
+      "name": "Global Supply Co",
+      "country": "India"
+    },
+    "subscriptionEligible": false,
+    "ecoScore": null,
+    "rating": 4.7,
+    "createdAt": "2025-11-07T15:14:25Z",
+    "updatedAt": "2026-04-18T18:58:25Z"
+  },
+  {
+    "id": "product::P0012",
+    "type": "product",
+    "productId": "P0012",
+    "skuRoot": "LUMA-0012",
+    "name": "Eco Speaker",
+    "slug": "eco-speaker-p0012",
+    "brand": "LumaHome",
+    "categories": [
+      "Fashion",
+      "Men",
+      "Jackets"
+    ],
+    "price": {
+      "amount": 96.82,
+      "currency": "USD",
+      "discountPct": 5,
+      "effectiveAmount": 91.98
+    },
+    "inventory": {
+      "available": 106,
+      "reserved": 14,
+      "warehouse": "WH-02",
+      "lastUpdated": "2026-04-03T14:59:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0012-1",
+        "color": "Green",
+        "size": "L",
+        "stock": 34,
+        "barcode": "390794159267"
+      },
+      {
+        "sku": "P0012-2",
+        "color": "Silver",
+        "size": null,
+        "stock": 72,
+        "barcode": "682111993896"
+      }
+    ],
+    "attributes": {
+      "bluetooth": "5.0",
+      "noiseCancellation": true
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0012/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0012/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0012/image-3.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0012/image-4.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "gift",
+      "new"
+    ],
+    "dimensions": null,
+    "supplier": {
+      "supplierId": "S763",
+      "name": "Vertex Traders",
+      "country": "India"
+    },
+    "subscriptionEligible": null,
+    "ecoScore": null,
+    "rating": 4.3,
+    "createdAt": "2026-01-17T18:24:25Z",
+    "updatedAt": "2026-04-21T21:37:25Z"
+  },
+  {
+    "id": "product::P0013",
+    "type": "product",
+    "productId": "P0013",
+    "skuRoot": "NOVA-0013",
+    "name": "Advanced Speaker",
+    "slug": "advanced-speaker-p0013",
+    "brand": "NovaTech",
+    "categories": [
+      "Electronics",
+      "Audio",
+      "Headphones"
+    ],
+    "price": {
+      "amount": 451.92,
+      "currency": "USD",
+      "discountPct": 10,
+      "effectiveAmount": 406.73
+    },
+    "inventory": {
+      "available": 263,
+      "reserved": 1,
+      "warehouse": "WH-02",
+      "lastUpdated": "2026-04-12T13:50:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0013-1",
+        "color": "White",
+        "size": null,
+        "stock": 45,
+        "barcode": "179963901278"
+      },
+      {
+        "sku": "P0013-2",
+        "color": "Silver",
+        "size": null,
+        "stock": 59,
+        "barcode": "845204658418"
+      },
+      {
+        "sku": "P0013-3",
+        "color": "Pink",
+        "size": null,
+        "stock": 25,
+        "barcode": "356649867493"
+      },
+      {
+        "sku": "P0013-4",
+        "color": "Pink",
+        "size": "XL",
+        "stock": 134,
+        "barcode": "965076242961"
+      }
+    ],
+    "attributes": {
+      "warrantyMonths": 36,
+      "energyRating": "A"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0013/image-1.jpg",
+        "primary": true
+      }
+    ],
+    "tags": [
+      "eco",
+      "sale",
+      "fitness"
+    ],
+    "dimensions": null,
+    "supplier": {
+      "supplierId": "S671",
+      "name": "Prime Wholesale",
+      "country": "India"
+    },
+    "subscriptionEligible": null,
+    "ecoScore": 9.8,
+    "rating": 4.1,
+    "createdAt": "2026-04-12T13:46:25Z",
+    "updatedAt": "2026-04-21T20:37:25Z"
+  },
+  {
+    "id": "product::P0014",
+    "type": "product",
+    "productId": "P0014",
+    "skuRoot": "NOVA-0014",
+    "name": "Pro Chair",
+    "slug": "pro-chair-p0014",
+    "brand": "NovaTech",
+    "categories": [
+      "Outdoors",
+      "Camping",
+      "Lighting"
+    ],
+    "price": {
+      "amount": 78.85,
+      "currency": "USD",
+      "discountPct": 15,
+      "effectiveAmount": 67.02
+    },
+    "inventory": {
+      "available": 333,
+      "reserved": 11,
+      "warehouse": "WH-02",
+      "lastUpdated": "2026-04-15T13:39:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0014-1",
+        "color": "Black",
+        "size": null,
+        "stock": 81,
+        "barcode": "558980779486"
+      },
+      {
+        "sku": "P0014-2",
+        "color": "Gray",
+        "size": "XS",
+        "stock": 22,
+        "barcode": "139134248610"
+      },
+      {
+        "sku": "P0014-3",
+        "color": "Gray",
+        "size": "S",
+        "stock": 90,
+        "barcode": "872967950726"
+      },
+      {
+        "sku": "P0014-4",
+        "color": "Pink",
+        "size": null,
+        "stock": 140,
+        "barcode": "747776318353"
+      }
+    ],
+    "attributes": {
+      "material": "Mesh",
+      "batteryLife": "19h",
+      "bluetooth": "5.3",
+      "warrantyMonths": 36
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0014/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0014/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0014/image-3.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "wireless",
+      "gift",
+      "bestseller",
+      "fitness"
+    ],
+    "dimensions": {
+      "weightKg": 4.56,
+      "lengthCm": 78.3,
+      "widthCm": 8.5,
+      "heightCm": 21.0
+    },
+    "supplier": {
+      "supplierId": "S821",
+      "name": "North Peak Imports",
+      "country": "Canada"
+    },
+    "subscriptionEligible": null,
+    "ecoScore": 3.1,
+    "rating": 4.4,
+    "createdAt": "2025-12-09T19:48:25Z",
+    "updatedAt": "2026-04-17T21:29:25Z"
+  },
+  {
+    "id": "product::P0015",
+    "type": "product",
+    "productId": "P0015",
+    "skuRoot": "NOVA-0015",
+    "name": "Eco Speaker",
+    "slug": "eco-speaker-p0015",
+    "brand": "NovaTech",
+    "categories": [
+      "Outdoors",
+      "Camping",
+      "Lighting"
+    ],
+    "price": {
+      "amount": 192.43,
+      "currency": "USD",
+      "discountPct": 0,
+      "effectiveAmount": 192.43
+    },
+    "inventory": {
+      "available": 94,
+      "reserved": 16,
+      "warehouse": "WH-04",
+      "lastUpdated": "2026-04-11T14:41:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0015-1",
+        "color": "Blue",
+        "size": "XS",
+        "stock": 94,
+        "barcode": "999461719710"
+      }
+    ],
+    "attributes": {
+      "material": "Leather",
+      "warrantyMonths": 6,
+      "noiseCancellation": false
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0015/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0015/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0015/image-3.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "gift",
+      "wireless",
+      "sale",
+      "new"
+    ],
+    "dimensions": {
+      "weightKg": 0.41,
+      "lengthCm": 36.2,
+      "widthCm": 24.7,
+      "heightCm": 33.5
+    },
+    "supplier": null,
+    "subscriptionEligible": null,
+    "ecoScore": null,
+    "rating": 3.7,
+    "createdAt": "2025-12-14T15:38:25Z",
+    "updatedAt": "2026-04-20T19:31:25Z"
+  },
+  {
+    "id": "product::P0016",
+    "type": "product",
+    "productId": "P0016",
+    "skuRoot": "VOLT-0016",
+    "name": "Advanced Tracker",
+    "slug": "advanced-tracker-p0016",
+    "brand": "VoltEdge",
+    "categories": [
+      "Electronics",
+      "Audio",
+      "Headphones"
+    ],
+    "price": {
+      "amount": 757.76,
+      "currency": "USD",
+      "discountPct": 5,
+      "effectiveAmount": 719.87
+    },
+    "inventory": {
+      "available": 216,
+      "reserved": 10,
+      "warehouse": "WH-04",
+      "lastUpdated": "2026-04-05T16:59:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0016-1",
+        "color": "Pink",
+        "size": "M",
+        "stock": 61,
+        "barcode": "954314562542"
+      },
+      {
+        "sku": "P0016-2",
+        "color": "Red",
+        "size": "M",
+        "stock": 41,
+        "barcode": "789239302169"
+      },
+      {
+        "sku": "P0016-3",
+        "color": "Pink",
+        "size": null,
+        "stock": 114,
+        "barcode": "577899610521"
+      }
+    ],
+    "attributes": {
+      "material": "Cotton",
+      "batteryLife": "33h"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0016/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0016/image-2.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "premium",
+      "eco",
+      "fitness"
+    ],
+    "dimensions": null,
+    "supplier": {
+      "supplierId": "S724",
+      "name": "Vertex Traders",
+      "country": "India"
+    },
+    "subscriptionEligible": false,
+    "ecoScore": 5.7,
+    "rating": 4.7,
+    "createdAt": "2025-12-28T08:00:25Z",
+    "updatedAt": "2026-04-22T19:18:25Z"
+  },
+  {
+    "id": "product::P0017",
+    "type": "product",
+    "productId": "P0017",
+    "skuRoot": "PEAK-0017",
+    "name": "Smart Jacket",
+    "slug": "smart-jacket-p0017",
+    "brand": "PeakForm",
+    "categories": [
+      "Outdoors",
+      "Camping",
+      "Lighting"
+    ],
+    "price": {
+      "amount": 429.89,
+      "currency": "USD",
+      "discountPct": 5,
+      "effectiveAmount": 408.4
+    },
+    "inventory": {
+      "available": 129,
+      "reserved": 24,
+      "warehouse": "WH-03",
+      "lastUpdated": "2026-04-04T16:07:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0017-1",
+        "color": "Blue",
+        "size": "M",
+        "stock": 88,
+        "barcode": "269290229076"
+      },
+      {
+        "sku": "P0017-2",
+        "color": "Pink",
+        "size": "S",
+        "stock": 41,
+        "barcode": "422965155960"
+      }
+    ],
+    "attributes": {
+      "material": "Steel",
+      "batteryLife": "27h",
+      "noiseCancellation": true
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0017/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0017/image-2.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "premium",
+      "wireless",
+      "bestseller",
+      "sale"
+    ],
+    "dimensions": {
+      "weightKg": 0.85,
+      "lengthCm": 73.7,
+      "widthCm": 30.6,
+      "heightCm": 6.5
+    },
+    "supplier": null,
+    "subscriptionEligible": true,
+    "ecoScore": null,
+    "rating": 3.9,
+    "createdAt": "2026-03-05T17:44:25Z",
+    "updatedAt": "2026-04-13T20:29:25Z"
+  },
+  {
+    "id": "product::P0018",
+    "type": "product",
+    "productId": "P0018",
+    "skuRoot": "LUMA-0018",
+    "name": "Portable Sneakers",
+    "slug": "portable-sneakers-p0018",
+    "brand": "LumaHome",
+    "categories": [
+      "Beauty",
+      "Skincare",
+      "Serums"
+    ],
+    "price": {
+      "amount": 344.53,
+      "currency": "USD",
+      "discountPct": 15,
+      "effectiveAmount": 292.85
+    },
+    "inventory": {
+      "available": 124,
+      "reserved": 25,
+      "warehouse": "WH-02",
+      "lastUpdated": "2026-04-18T17:16:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0018-1",
+        "color": "Green",
+        "size": "XL",
+        "stock": 124,
+        "barcode": "257064800598"
+      }
+    ],
+    "attributes": {
+      "material": "Cotton"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0018/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0018/image-2.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "portable",
+      "wireless",
+      "smart"
+    ],
+    "dimensions": {
+      "weightKg": 1.58,
+      "lengthCm": 9.2,
+      "widthCm": 45.4,
+      "heightCm": 26.2
+    },
+    "supplier": null,
+    "subscriptionEligible": true,
+    "ecoScore": null,
+    "rating": 3.9,
+    "createdAt": "2026-03-25T08:18:25Z",
+    "updatedAt": "2026-04-19T20:43:25Z"
+  },
+  {
+    "id": "product::P0019",
+    "type": "product",
+    "productId": "P0019",
+    "skuRoot": "URBA-0019",
+    "name": "Compact Chair",
+    "slug": "compact-chair-p0019",
+    "brand": "UrbanNest",
+    "categories": [
+      "Sports",
+      "Fitness",
+      "Accessories"
+    ],
+    "price": {
+      "amount": 869.51,
+      "currency": "USD",
+      "discountPct": 20,
+      "effectiveAmount": 695.61
+    },
+    "inventory": {
+      "available": 152,
+      "reserved": 9,
+      "warehouse": "WH-01",
+      "lastUpdated": "2026-04-01T17:34:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0019-1",
+        "color": "Black",
+        "size": null,
+        "stock": 48,
+        "barcode": "202632330891"
+      },
+      {
+        "sku": "P0019-2",
+        "color": "Green",
+        "size": null,
+        "stock": 104,
+        "barcode": "302168422221"
+      }
+    ],
+    "attributes": {
+      "material": "Steel",
+      "batteryLife": "27h",
+      "bluetooth": "5.3",
+      "energyRating": "B",
+      "noiseCancellation": false
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0019/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0019/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0019/image-3.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0019/image-4.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "gift",
+      "wireless",
+      "bestseller",
+      "eco"
+    ],
+    "dimensions": null,
+    "supplier": null,
+    "subscriptionEligible": true,
+    "ecoScore": 6.8,
+    "rating": 3.8,
+    "createdAt": "2025-12-19T14:09:25Z",
+    "updatedAt": "2026-04-17T21:09:25Z"
+  },
+  {
+    "id": "product::P0020",
+    "type": "product",
+    "productId": "P0020",
+    "skuRoot": "LUMA-0020",
+    "name": "Portable Jacket",
+    "slug": "portable-jacket-p0020",
+    "brand": "LumaHome",
+    "categories": [
+      "Home",
+      "Furniture",
+      "Office Chairs"
+    ],
+    "price": {
+      "amount": 202.14,
+      "currency": "USD",
+      "discountPct": 15,
+      "effectiveAmount": 171.82
+    },
+    "inventory": {
+      "available": 236,
+      "reserved": 4,
+      "warehouse": "WH-03",
+      "lastUpdated": "2026-04-09T14:55:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0020-1",
+        "color": "Red",
+        "size": null,
+        "stock": 140,
+        "barcode": "509861469680"
+      },
+      {
+        "sku": "P0020-2",
+        "color": "Blue",
+        "size": "XL",
+        "stock": 96,
+        "barcode": "537089742384"
+      }
+    ],
+    "attributes": {
+      "material": "Leather",
+      "bluetooth": "5.1"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0020/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0020/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0020/image-3.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "portable",
+      "gift"
+    ],
+    "dimensions": {
+      "weightKg": 5.41,
+      "lengthCm": 25.1,
+      "widthCm": 21.5,
+      "heightCm": 32.7
+    },
+    "supplier": {
+      "supplierId": "S286",
+      "name": "Prime Wholesale",
+      "country": "Canada"
+    },
+    "subscriptionEligible": null,
+    "ecoScore": 3.5,
+    "rating": 3.9,
+    "createdAt": "2025-12-13T20:50:25Z",
+    "updatedAt": "2026-04-17T19:23:25Z"
+  },
+  {
+    "id": "product::P0021",
+    "type": "product",
+    "productId": "P0021",
+    "skuRoot": "PEAK-0021",
+    "name": "Ultra Laptop Stand",
+    "slug": "ultra-laptop-stand-p0021",
+    "brand": "PeakForm",
+    "categories": [
+      "Sports",
+      "Fitness",
+      "Accessories"
+    ],
+    "price": {
+      "amount": 86.04,
+      "currency": "USD",
+      "discountPct": 15,
+      "effectiveAmount": 73.13
+    },
+    "inventory": {
+      "available": 199,
+      "reserved": 4,
+      "warehouse": "WH-02",
+      "lastUpdated": "2026-04-16T21:37:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0021-1",
+        "color": "Gray",
+        "size": "L",
+        "stock": 23,
+        "barcode": "605799707746"
+      },
+      {
+        "sku": "P0021-2",
+        "color": "Pink",
+        "size": null,
+        "stock": 139,
+        "barcode": "362230847868"
+      },
+      {
+        "sku": "P0021-3",
+        "color": "Pink",
+        "size": null,
+        "stock": 37,
+        "barcode": "212652991396"
+      }
+    ],
+    "attributes": {
+      "material": "Plastic"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0021/image-1.jpg",
+        "primary": true
+      }
+    ],
+    "tags": [
+      "smart",
+      "sale"
+    ],
+    "dimensions": {
+      "weightKg": 4.39,
+      "lengthCm": 43.8,
+      "widthCm": 41.2,
+      "heightCm": 10.1
+    },
+    "supplier": null,
+    "subscriptionEligible": null,
+    "ecoScore": null,
+    "rating": 4.1,
+    "createdAt": "2026-02-18T07:41:25Z",
+    "updatedAt": "2026-04-20T21:39:25Z"
+  },
+  {
+    "id": "product::P0022",
+    "type": "product",
+    "productId": "P0022",
+    "skuRoot": "TERR-0022",
+    "name": "Premium Serum",
+    "slug": "premium-serum-p0022",
+    "brand": "TerraStyle",
+    "categories": [
+      "Outdoors",
+      "Camping",
+      "Lighting"
+    ],
+    "price": {
+      "amount": 266.07,
+      "currency": "USD",
+      "discountPct": 15,
+      "effectiveAmount": 226.16
+    },
+    "inventory": {
+      "available": 242,
+      "reserved": 24,
+      "warehouse": "WH-03",
+      "lastUpdated": "2026-04-03T18:17:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0022-1",
+        "color": "Silver",
+        "size": "S",
+        "stock": 35,
+        "barcode": "182259914628"
+      },
+      {
+        "sku": "P0022-2",
+        "color": "Red",
+        "size": null,
+        "stock": 95,
+        "barcode": "774766662222"
+      },
+      {
+        "sku": "P0022-3",
+        "color": "Black",
+        "size": null,
+        "stock": 112,
+        "barcode": "503815751784"
+      }
+    ],
+    "attributes": {
+      "material": "Wood",
+      "warrantyMonths": 24,
+      "noiseCancellation": true
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0022/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0022/image-2.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "sale",
+      "new",
+      "bestseller",
+      "smart",
+      "eco"
+    ],
+    "dimensions": {
+      "weightKg": 3.95,
+      "lengthCm": 58.5,
+      "widthCm": 43.2,
+      "heightCm": 36.7
+    },
+    "supplier": {
+      "supplierId": "S621",
+      "name": "Vertex Traders",
+      "country": "Canada"
+    },
+    "subscriptionEligible": null,
+    "ecoScore": null,
+    "rating": 4.3,
+    "createdAt": "2026-03-08T10:52:25Z",
+    "updatedAt": "2026-04-17T18:38:25Z"
+  },
+  {
+    "id": "product::P0023",
+    "type": "product",
+    "productId": "P0023",
+    "skuRoot": "ACOU-0023",
+    "name": "Eco Tracker",
+    "slug": "eco-tracker-p0023",
+    "brand": "AcoustiMax",
+    "categories": [
+      "Fashion",
+      "Women",
+      "Shoes"
+    ],
+    "price": {
+      "amount": 586.77,
+      "currency": "USD",
+      "discountPct": 5,
+      "effectiveAmount": 557.43
+    },
+    "inventory": {
+      "available": 169,
+      "reserved": 7,
+      "warehouse": "WH-01",
+      "lastUpdated": "2026-03-27T17:32:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0023-1",
+        "color": "Red",
+        "size": null,
+        "stock": 6,
+        "barcode": "240077370621"
+      },
+      {
+        "sku": "P0023-2",
+        "color": "Red",
+        "size": "XL",
+        "stock": 67,
+        "barcode": "518818421477"
+      },
+      {
+        "sku": "P0023-3",
+        "color": "Red",
+        "size": null,
+        "stock": 96,
+        "barcode": "912023041679"
+      }
+    ],
+    "attributes": {},
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0023/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0023/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0023/image-3.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "bestseller",
+      "fitness",
+      "smart",
+      "new"
+    ],
+    "dimensions": null,
+    "supplier": {
+      "supplierId": "S418",
+      "name": "North Peak Imports",
+      "country": "India"
+    },
+    "subscriptionEligible": false,
+    "ecoScore": 3.0,
+    "rating": 4.1,
+    "createdAt": "2025-11-15T11:50:25Z",
+    "updatedAt": "2026-04-13T21:38:25Z"
+  },
+  {
+    "id": "product::P0024",
+    "type": "product",
+    "productId": "P0024",
+    "skuRoot": "LUMA-0024",
+    "name": "Ultra Tracker",
+    "slug": "ultra-tracker-p0024",
+    "brand": "LumaHome",
+    "categories": [
+      "Fashion",
+      "Men",
+      "Jackets"
+    ],
+    "price": {
+      "amount": 885.11,
+      "currency": "USD",
+      "discountPct": 0,
+      "effectiveAmount": 885.11
+    },
+    "inventory": {
+      "available": 127,
+      "reserved": 14,
+      "warehouse": "WH-01",
+      "lastUpdated": "2026-04-22T21:12:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0024-1",
+        "color": "Black",
+        "size": null,
+        "stock": 127,
+        "barcode": "163114438003"
+      }
+    ],
+    "attributes": {
+      "material": "Aluminum",
+      "bluetooth": "5.2",
+      "noiseCancellation": true
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0024/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0024/image-2.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "gift",
+      "smart",
+      "eco",
+      "sale",
+      "wireless"
+    ],
+    "dimensions": null,
+    "supplier": {
+      "supplierId": "S590",
+      "name": "Prime Wholesale",
+      "country": "Canada"
+    },
+    "subscriptionEligible": null,
+    "ecoScore": null,
+    "rating": 4.3,
+    "createdAt": "2026-01-14T07:20:25Z",
+    "updatedAt": "2026-04-13T21:29:25Z"
+  },
+  {
+    "id": "product::P0025",
+    "type": "product",
+    "productId": "P0025",
+    "skuRoot": "LUMA-0025",
+    "name": "Advanced Mixer",
+    "slug": "advanced-mixer-p0025",
+    "brand": "LumaHome",
+    "categories": [
+      "Beauty",
+      "Skincare",
+      "Serums"
+    ],
+    "price": {
+      "amount": 223.25,
+      "currency": "USD",
+      "discountPct": 20,
+      "effectiveAmount": 178.6
+    },
+    "inventory": {
+      "available": 141,
+      "reserved": 2,
+      "warehouse": "WH-04",
+      "lastUpdated": "2026-04-16T18:39:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0025-1",
+        "color": "Red",
+        "size": "XS",
+        "stock": 63,
+        "barcode": "942955033119"
+      },
+      {
+        "sku": "P0025-2",
+        "color": "White",
+        "size": "XS",
+        "stock": 78,
+        "barcode": "382099320605"
+      }
+    ],
+    "attributes": {
+      "material": "Cotton",
+      "bluetooth": "5.2",
+      "warrantyMonths": 6
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0025/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0025/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0025/image-3.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "sale",
+      "bestseller",
+      "fitness",
+      "smart",
+      "premium"
+    ],
+    "dimensions": {
+      "weightKg": 6.19,
+      "lengthCm": 68.2,
+      "widthCm": 13.2,
+      "heightCm": 20.5
+    },
+    "supplier": {
+      "supplierId": "S959",
+      "name": "Global Supply Co",
+      "country": "India"
+    },
+    "subscriptionEligible": null,
+    "ecoScore": 4.1,
+    "rating": 4.7,
+    "createdAt": "2026-03-11T05:31:25Z",
+    "updatedAt": "2026-04-14T21:06:25Z"
+  },
+  {
+    "id": "product::P0026",
+    "type": "product",
+    "productId": "P0026",
+    "skuRoot": "URBA-0026",
+    "name": "Compact Serum",
+    "slug": "compact-serum-p0026",
+    "brand": "UrbanNest",
+    "categories": [
+      "Toys",
+      "STEM",
+      "Robotics"
+    ],
+    "price": {
+      "amount": 75.4,
+      "currency": "USD",
+      "discountPct": 15,
+      "effectiveAmount": 64.09
+    },
+    "inventory": {
+      "available": 23,
+      "reserved": 19,
+      "warehouse": "WH-03",
+      "lastUpdated": "2026-04-06T15:28:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0026-1",
+        "color": "Green",
+        "size": null,
+        "stock": 23,
+        "barcode": "388094510002"
+      }
+    ],
+    "attributes": {
+      "material": "Mesh",
+      "warrantyMonths": 36
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0026/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0026/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0026/image-3.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "sale",
+      "new",
+      "eco",
+      "wireless",
+      "fitness"
+    ],
+    "dimensions": null,
+    "supplier": {
+      "supplierId": "S173",
+      "name": "Global Supply Co",
+      "country": "USA"
+    },
+    "subscriptionEligible": null,
+    "ecoScore": 4.6,
+    "rating": 4.4,
+    "createdAt": "2026-01-24T16:17:25Z",
+    "updatedAt": "2026-04-15T18:33:25Z"
+  },
+  {
+    "id": "product::P0027",
+    "type": "product",
+    "productId": "P0027",
+    "skuRoot": "URBA-0027",
+    "name": "Deluxe Sneakers",
+    "slug": "deluxe-sneakers-p0027",
+    "brand": "UrbanNest",
+    "categories": [
+      "Sports",
+      "Fitness",
+      "Accessories"
+    ],
+    "price": {
+      "amount": 503.11,
+      "currency": "USD",
+      "discountPct": 0,
+      "effectiveAmount": 503.11
+    },
+    "inventory": {
+      "available": 112,
+      "reserved": 21,
+      "warehouse": "WH-04",
+      "lastUpdated": "2026-04-14T21:07:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0027-1",
+        "color": "Blue",
+        "size": "L",
+        "stock": 112,
+        "barcode": "896549250611"
+      }
+    ],
+    "attributes": {
+      "bluetooth": "5.1",
+      "warrantyMonths": 24
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0027/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0027/image-2.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "smart",
+      "fitness"
+    ],
+    "dimensions": {
+      "weightKg": 6.22,
+      "lengthCm": 53.4,
+      "widthCm": 21.6,
+      "heightCm": 34.2
+    },
+    "supplier": {
+      "supplierId": "S786",
+      "name": "Prime Wholesale",
+      "country": "USA"
+    },
+    "subscriptionEligible": true,
+    "ecoScore": null,
+    "rating": 3.5,
+    "createdAt": "2026-01-27T19:33:25Z",
+    "updatedAt": "2026-04-18T21:00:25Z"
+  },
+  {
+    "id": "product::P0028",
+    "type": "product",
+    "productId": "P0028",
+    "skuRoot": "NOVA-0028",
+    "name": "Eco Jacket",
+    "slug": "eco-jacket-p0028",
+    "brand": "NovaTech",
+    "categories": [
+      "Electronics",
+      "Computers",
+      "Accessories"
+    ],
+    "price": {
+      "amount": 743.44,
+      "currency": "USD",
+      "discountPct": 15,
+      "effectiveAmount": 631.92
+    },
+    "inventory": {
+      "available": 223,
+      "reserved": 6,
+      "warehouse": "WH-04",
+      "lastUpdated": "2026-03-28T20:21:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0028-1",
+        "color": "Black",
+        "size": "XL",
+        "stock": 40,
+        "barcode": "343594162415"
+      },
+      {
+        "sku": "P0028-2",
+        "color": "Silver",
+        "size": "M",
+        "stock": 112,
+        "barcode": "427758460220"
+      },
+      {
+        "sku": "P0028-3",
+        "color": "Red",
+        "size": null,
+        "stock": 14,
+        "barcode": "589127129019"
+      },
+      {
+        "sku": "P0028-4",
+        "color": "Black",
+        "size": null,
+        "stock": 57,
+        "barcode": "423687111261"
+      }
+    ],
+    "attributes": {
+      "batteryLife": "35h"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0028/image-1.jpg",
+        "primary": true
+      }
+    ],
+    "tags": [
+      "wireless",
+      "eco",
+      "smart"
+    ],
+    "dimensions": null,
+    "supplier": null,
+    "subscriptionEligible": null,
+    "ecoScore": null,
+    "rating": 4.1,
+    "createdAt": "2026-03-29T06:47:25Z",
+    "updatedAt": "2026-04-22T20:45:25Z"
+  },
+  {
+    "id": "product::P0029",
+    "type": "product",
+    "productId": "P0029",
+    "skuRoot": "PEAK-0029",
+    "name": "Deluxe Mixer",
+    "slug": "deluxe-mixer-p0029",
+    "brand": "PeakForm",
+    "categories": [
+      "Beauty",
+      "Skincare",
+      "Serums"
+    ],
+    "price": {
+      "amount": 335.63,
+      "currency": "USD",
+      "discountPct": 15,
+      "effectiveAmount": 285.29
+    },
+    "inventory": {
+      "available": 252,
+      "reserved": 15,
+      "warehouse": "WH-03",
+      "lastUpdated": "2026-03-26T21:09:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0029-1",
+        "color": "Black",
+        "size": null,
+        "stock": 24,
+        "barcode": "381772795722"
+      },
+      {
+        "sku": "P0029-2",
+        "color": "Silver",
+        "size": null,
+        "stock": 54,
+        "barcode": "917517474195"
+      },
+      {
+        "sku": "P0029-3",
+        "color": "Black",
+        "size": "S",
+        "stock": 129,
+        "barcode": "964543617671"
+      },
+      {
+        "sku": "P0029-4",
+        "color": "Pink",
+        "size": "S",
+        "stock": 45,
+        "barcode": "771361755234"
+      }
+    ],
+    "attributes": {
+      "material": "Steel",
+      "bluetooth": "5.1"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0029/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0029/image-2.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "premium",
+      "bestseller",
+      "new",
+      "smart"
+    ],
+    "dimensions": null,
+    "supplier": null,
+    "subscriptionEligible": false,
+    "ecoScore": null,
+    "rating": 3.6,
+    "createdAt": "2026-01-06T19:44:25Z",
+    "updatedAt": "2026-04-14T19:26:25Z"
+  },
+  {
+    "id": "product::P0030",
+    "type": "product",
+    "productId": "P0030",
+    "skuRoot": "URBA-0030",
+    "name": "Ultra Speaker",
+    "slug": "ultra-speaker-p0030",
+    "brand": "UrbanNest",
+    "categories": [
+      "Fashion",
+      "Men",
+      "Jackets"
+    ],
+    "price": {
+      "amount": 595.31,
+      "currency": "USD",
+      "discountPct": 5,
+      "effectiveAmount": 565.54
+    },
+    "inventory": {
+      "available": 56,
+      "reserved": 20,
+      "warehouse": "WH-03",
+      "lastUpdated": "2026-04-05T19:09:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0030-1",
+        "color": "Red",
+        "size": "L",
+        "stock": 56,
+        "barcode": "930157736637"
+      }
+    ],
+    "attributes": {
+      "material": "Mesh",
+      "batteryLife": "14h",
+      "bluetooth": "5.2",
+      "warrantyMonths": 6,
+      "energyRating": "C"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0030/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0030/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0030/image-3.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0030/image-4.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "fitness",
+      "eco",
+      "smart",
+      "premium",
+      "bestseller"
+    ],
+    "dimensions": null,
+    "supplier": {
+      "supplierId": "S851",
+      "name": "Global Supply Co",
+      "country": "India"
+    },
+    "subscriptionEligible": null,
+    "ecoScore": 4.7,
+    "rating": 3.5,
+    "createdAt": "2025-10-29T05:58:25Z",
+    "updatedAt": "2026-04-22T20:51:25Z"
+  },
+  {
+    "id": "product::P0031",
+    "type": "product",
+    "productId": "P0031",
+    "skuRoot": "NOVA-0031",
+    "name": "Advanced Serum",
+    "slug": "advanced-serum-p0031",
+    "brand": "NovaTech",
+    "categories": [
+      "Fashion",
+      "Women",
+      "Shoes"
+    ],
+    "price": {
+      "amount": 522.51,
+      "currency": "USD",
+      "discountPct": 10,
+      "effectiveAmount": 470.26
+    },
+    "inventory": {
+      "available": 210,
+      "reserved": 16,
+      "warehouse": "WH-01",
+      "lastUpdated": "2026-04-19T19:22:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0031-1",
+        "color": "Pink",
+        "size": null,
+        "stock": 133,
+        "barcode": "145308111859"
+      },
+      {
+        "sku": "P0031-2",
+        "color": "Green",
+        "size": "XS",
+        "stock": 77,
+        "barcode": "171526628361"
+      }
+    ],
+    "attributes": {
+      "material": "Cotton",
+      "noiseCancellation": false
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0031/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0031/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0031/image-3.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "smart",
+      "fitness",
+      "new",
+      "portable"
+    ],
+    "dimensions": {
+      "weightKg": 1.69,
+      "lengthCm": 65.1,
+      "widthCm": 56.6,
+      "heightCm": 20.0
+    },
+    "supplier": {
+      "supplierId": "S119",
+      "name": "Prime Wholesale",
+      "country": "USA"
+    },
+    "subscriptionEligible": null,
+    "ecoScore": null,
+    "rating": 4.9,
+    "createdAt": "2026-01-31T12:55:25Z",
+    "updatedAt": "2026-04-23T20:57:25Z"
+  },
+  {
+    "id": "product::P0032",
+    "type": "product",
+    "productId": "P0032",
+    "skuRoot": "PEAK-0032",
+    "name": "Ultra Jacket",
+    "slug": "ultra-jacket-p0032",
+    "brand": "PeakForm",
+    "categories": [
+      "Home",
+      "Kitchen",
+      "Appliances"
+    ],
+    "price": {
+      "amount": 346.53,
+      "currency": "USD",
+      "discountPct": 20,
+      "effectiveAmount": 277.22
+    },
+    "inventory": {
+      "available": 157,
+      "reserved": 15,
+      "warehouse": "WH-01",
+      "lastUpdated": "2026-04-05T16:32:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0032-1",
+        "color": "White",
+        "size": null,
+        "stock": 11,
+        "barcode": "295788618610"
+      },
+      {
+        "sku": "P0032-2",
+        "color": "Green",
+        "size": "M",
+        "stock": 83,
+        "barcode": "834067266628"
+      },
+      {
+        "sku": "P0032-3",
+        "color": "Pink",
+        "size": "XL",
+        "stock": 63,
+        "barcode": "347268331651"
+      }
+    ],
+    "attributes": {
+      "batteryLife": "39h",
+      "warrantyMonths": 36
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0032/image-1.jpg",
+        "primary": true
+      }
+    ],
+    "tags": [
+      "smart",
+      "eco",
+      "new",
+      "bestseller",
+      "premium"
+    ],
+    "dimensions": {
+      "weightKg": 1.12,
+      "lengthCm": 20.8,
+      "widthCm": 33.7,
+      "heightCm": 8.3
+    },
+    "supplier": null,
+    "subscriptionEligible": null,
+    "ecoScore": 8.1,
+    "rating": 4.7,
+    "createdAt": "2026-01-12T20:28:25Z",
+    "updatedAt": "2026-04-17T21:19:25Z"
+  },
+  {
+    "id": "product::P0033",
+    "type": "product",
+    "productId": "P0033",
+    "skuRoot": "TERR-0033",
+    "name": "Wireless Tracker",
+    "slug": "wireless-tracker-p0033",
+    "brand": "TerraStyle",
+    "categories": [
+      "Fashion",
+      "Men",
+      "Jackets"
+    ],
+    "price": {
+      "amount": 862.2,
+      "currency": "USD",
+      "discountPct": 5,
+      "effectiveAmount": 819.09
+    },
+    "inventory": {
+      "available": 16,
+      "reserved": 16,
+      "warehouse": "WH-01",
+      "lastUpdated": "2026-03-28T19:28:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0033-1",
+        "color": "Red",
+        "size": "S",
+        "stock": 15,
+        "barcode": "808868468870"
+      },
+      {
+        "sku": "P0033-2",
+        "color": "Blue",
+        "size": null,
+        "stock": 1,
+        "barcode": "470422227957"
+      }
+    ],
+    "attributes": {
+      "material": "Mesh",
+      "bluetooth": "5.3",
+      "warrantyMonths": 24,
+      "energyRating": "C"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0033/image-1.jpg",
+        "primary": true
+      }
+    ],
+    "tags": [
+      "premium",
+      "smart"
+    ],
+    "dimensions": null,
+    "supplier": {
+      "supplierId": "S258",
+      "name": "North Peak Imports",
+      "country": "India"
+    },
+    "subscriptionEligible": null,
+    "ecoScore": 3.1,
+    "rating": 4.3,
+    "createdAt": "2026-04-09T07:07:25Z",
+    "updatedAt": "2026-04-17T18:31:25Z"
+  },
+  {
+    "id": "product::P0034",
+    "type": "product",
+    "productId": "P0034",
+    "skuRoot": "VOLT-0034",
+    "name": "Premium Mixer",
+    "slug": "premium-mixer-p0034",
+    "brand": "VoltEdge",
+    "categories": [
+      "Home",
+      "Furniture",
+      "Office Chairs"
+    ],
+    "price": {
+      "amount": 687.17,
+      "currency": "USD",
+      "discountPct": 0,
+      "effectiveAmount": 687.17
+    },
+    "inventory": {
+      "available": 260,
+      "reserved": 12,
+      "warehouse": "WH-01",
+      "lastUpdated": "2026-04-09T17:22:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0034-1",
+        "color": "Silver",
+        "size": "XL",
+        "stock": 13,
+        "barcode": "606351510405"
+      },
+      {
+        "sku": "P0034-2",
+        "color": "Green",
+        "size": null,
+        "stock": 123,
+        "barcode": "560131326933"
+      },
+      {
+        "sku": "P0034-3",
+        "color": "Red",
+        "size": "L",
+        "stock": 124,
+        "barcode": "651261933020"
+      }
+    ],
+    "attributes": {
+      "material": "Cotton"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0034/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0034/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0034/image-3.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "gift",
+      "portable",
+      "wireless",
+      "new"
+    ],
+    "dimensions": {
+      "weightKg": 0.44,
+      "lengthCm": 37.9,
+      "widthCm": 46.4,
+      "heightCm": 16.9
+    },
+    "supplier": {
+      "supplierId": "S389",
+      "name": "Vertex Traders",
+      "country": "USA"
+    },
+    "subscriptionEligible": null,
+    "ecoScore": null,
+    "rating": 4.7,
+    "createdAt": "2025-11-17T13:47:25Z",
+    "updatedAt": "2026-04-18T18:59:25Z"
+  },
+  {
+    "id": "product::P0035",
+    "type": "product",
+    "productId": "P0035",
+    "skuRoot": "PEAK-0035",
+    "name": "Compact Jacket",
+    "slug": "compact-jacket-p0035",
+    "brand": "PeakForm",
+    "categories": [
+      "Electronics",
+      "Computers",
+      "Accessories"
+    ],
+    "price": {
+      "amount": 229.15,
+      "currency": "USD",
+      "discountPct": 0,
+      "effectiveAmount": 229.15
+    },
+    "inventory": {
+      "available": 263,
+      "reserved": 4,
+      "warehouse": "WH-01",
+      "lastUpdated": "2026-04-12T13:31:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0035-1",
+        "color": "Gray",
+        "size": "L",
+        "stock": 141,
+        "barcode": "141764742016"
+      },
+      {
+        "sku": "P0035-2",
+        "color": "Blue",
+        "size": "M",
+        "stock": 122,
+        "barcode": "100266338024"
+      }
+    ],
+    "attributes": {
+      "material": "Cotton",
+      "batteryLife": "16h",
+      "bluetooth": "5.2",
+      "energyRating": "A"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0035/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0035/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0035/image-3.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "sale",
+      "fitness",
+      "portable"
+    ],
+    "dimensions": {
+      "weightKg": 1.86,
+      "lengthCm": 14.2,
+      "widthCm": 52.0,
+      "heightCm": 8.2
+    },
+    "supplier": null,
+    "subscriptionEligible": true,
+    "ecoScore": 3.0,
+    "rating": 4.0,
+    "createdAt": "2026-03-31T07:51:25Z",
+    "updatedAt": "2026-04-20T21:15:25Z"
+  },
+  {
+    "id": "product::P0036",
+    "type": "product",
+    "productId": "P0036",
+    "skuRoot": "PEAK-0036",
+    "name": "Smart Jacket",
+    "slug": "smart-jacket-p0036",
+    "brand": "PeakForm",
+    "categories": [
+      "Toys",
+      "STEM",
+      "Robotics"
+    ],
+    "price": {
+      "amount": 396.55,
+      "currency": "USD",
+      "discountPct": 10,
+      "effectiveAmount": 356.9
+    },
+    "inventory": {
+      "available": 2,
+      "reserved": 13,
+      "warehouse": "WH-02",
+      "lastUpdated": "2026-04-13T18:52:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0036-1",
+        "color": "Red",
+        "size": "XL",
+        "stock": 2,
+        "barcode": "895736481110"
+      }
+    ],
+    "attributes": {
+      "material": "Steel",
+      "batteryLife": "37h",
+      "bluetooth": "5.0",
+      "warrantyMonths": 36,
+      "noiseCancellation": false
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0036/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0036/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0036/image-3.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0036/image-4.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "eco",
+      "sale",
+      "gift"
+    ],
+    "dimensions": {
+      "weightKg": 7.86,
+      "lengthCm": 37.8,
+      "widthCm": 35.5,
+      "heightCm": 33.2
+    },
+    "supplier": null,
+    "subscriptionEligible": null,
+    "ecoScore": null,
+    "rating": 3.8,
+    "createdAt": "2026-01-10T08:58:25Z",
+    "updatedAt": "2026-04-15T20:46:25Z"
+  },
+  {
+    "id": "product::P0037",
+    "type": "product",
+    "productId": "P0037",
+    "skuRoot": "ACOU-0037",
+    "name": "Wireless Laptop Stand",
+    "slug": "wireless-laptop-stand-p0037",
+    "brand": "AcoustiMax",
+    "categories": [
+      "Fashion",
+      "Women",
+      "Shoes"
+    ],
+    "price": {
+      "amount": 724.58,
+      "currency": "USD",
+      "discountPct": 15,
+      "effectiveAmount": 615.89
+    },
+    "inventory": {
+      "available": 38,
+      "reserved": 12,
+      "warehouse": "WH-02",
+      "lastUpdated": "2026-04-04T20:06:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0037-1",
+        "color": "Black",
+        "size": "S",
+        "stock": 38,
+        "barcode": "345697109559"
+      }
+    ],
+    "attributes": {
+      "material": "Aluminum",
+      "batteryLife": "22h",
+      "energyRating": "A+",
+      "noiseCancellation": true
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0037/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0037/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0037/image-3.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0037/image-4.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "premium",
+      "wireless",
+      "portable"
+    ],
+    "dimensions": {
+      "weightKg": 6.78,
+      "lengthCm": 77.6,
+      "widthCm": 44.7,
+      "heightCm": 6.5
+    },
+    "supplier": null,
+    "subscriptionEligible": null,
+    "ecoScore": null,
+    "rating": 3.8,
+    "createdAt": "2026-04-04T20:47:25Z",
+    "updatedAt": "2026-04-23T19:04:25Z"
+  },
+  {
+    "id": "product::P0038",
+    "type": "product",
+    "productId": "P0038",
+    "skuRoot": "URBA-0038",
+    "name": "Advanced Mixer",
+    "slug": "advanced-mixer-p0038",
+    "brand": "UrbanNest",
+    "categories": [
+      "Sports",
+      "Fitness",
+      "Accessories"
+    ],
+    "price": {
+      "amount": 829.4,
+      "currency": "USD",
+      "discountPct": 15,
+      "effectiveAmount": 704.99
+    },
+    "inventory": {
+      "available": 152,
+      "reserved": 16,
+      "warehouse": "WH-02",
+      "lastUpdated": "2026-04-10T16:24:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0038-1",
+        "color": "Pink",
+        "size": null,
+        "stock": 8,
+        "barcode": "687531080703"
+      },
+      {
+        "sku": "P0038-2",
+        "color": "Silver",
+        "size": null,
+        "stock": 83,
+        "barcode": "500789361732"
+      },
+      {
+        "sku": "P0038-3",
+        "color": "Pink",
+        "size": "M",
+        "stock": 61,
+        "barcode": "241063729972"
+      }
+    ],
+    "attributes": {
+      "material": "Mesh",
+      "batteryLife": "19h",
+      "warrantyMonths": 36
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0038/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0038/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0038/image-3.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0038/image-4.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "sale",
+      "portable",
+      "gift",
+      "fitness"
+    ],
+    "dimensions": {
+      "weightKg": 5.78,
+      "lengthCm": 29.2,
+      "widthCm": 35.4,
+      "heightCm": 15.0
+    },
+    "supplier": {
+      "supplierId": "S381",
+      "name": "North Peak Imports",
+      "country": "Canada"
+    },
+    "subscriptionEligible": null,
+    "ecoScore": 6.6,
+    "rating": 4.5,
+    "createdAt": "2026-02-25T05:53:25Z",
+    "updatedAt": "2026-04-13T20:26:25Z"
+  },
+  {
+    "id": "product::P0039",
+    "type": "product",
+    "productId": "P0039",
+    "skuRoot": "VOLT-0039",
+    "name": "Advanced Tracker",
+    "slug": "advanced-tracker-p0039",
+    "brand": "VoltEdge",
+    "categories": [
+      "Electronics",
+      "Computers",
+      "Accessories"
+    ],
+    "price": {
+      "amount": 644.04,
+      "currency": "USD",
+      "discountPct": 0,
+      "effectiveAmount": 644.04
+    },
+    "inventory": {
+      "available": 294,
+      "reserved": 8,
+      "warehouse": "WH-02",
+      "lastUpdated": "2026-04-03T20:39:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0039-1",
+        "color": "White",
+        "size": "S",
+        "stock": 82,
+        "barcode": "691689609769"
+      },
+      {
+        "sku": "P0039-2",
+        "color": "Gray",
+        "size": "M",
+        "stock": 71,
+        "barcode": "172945157946"
+      },
+      {
+        "sku": "P0039-3",
+        "color": "Gray",
+        "size": "L",
+        "stock": 141,
+        "barcode": "163288717110"
+      }
+    ],
+    "attributes": {},
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0039/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0039/image-2.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "portable",
+      "wireless",
+      "gift",
+      "fitness"
+    ],
+    "dimensions": {
+      "weightKg": 0.22,
+      "lengthCm": 52.7,
+      "widthCm": 33.5,
+      "heightCm": 7.1
+    },
+    "supplier": {
+      "supplierId": "S320",
+      "name": "Vertex Traders",
+      "country": "Canada"
+    },
+    "subscriptionEligible": null,
+    "ecoScore": null,
+    "rating": 3.7,
+    "createdAt": "2025-12-23T14:48:25Z",
+    "updatedAt": "2026-04-20T20:40:25Z"
+  },
+  {
+    "id": "product::P0040",
+    "type": "product",
+    "productId": "P0040",
+    "skuRoot": "TERR-0040",
+    "name": "Smart Jacket",
+    "slug": "smart-jacket-p0040",
+    "brand": "TerraStyle",
+    "categories": [
+      "Home",
+      "Kitchen",
+      "Appliances"
+    ],
+    "price": {
+      "amount": 462.08,
+      "currency": "USD",
+      "discountPct": 10,
+      "effectiveAmount": 415.87
+    },
+    "inventory": {
+      "available": 117,
+      "reserved": 18,
+      "warehouse": "WH-04",
+      "lastUpdated": "2026-04-16T18:09:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0040-1",
+        "color": "Red",
+        "size": "S",
+        "stock": 72,
+        "barcode": "866578635447"
+      },
+      {
+        "sku": "P0040-2",
+        "color": "Green",
+        "size": "XS",
+        "stock": 25,
+        "barcode": "540593296254"
+      },
+      {
+        "sku": "P0040-3",
+        "color": "Pink",
+        "size": "S",
+        "stock": 20,
+        "barcode": "619607985543"
+      }
+    ],
+    "attributes": {
+      "material": "Plastic",
+      "batteryLife": "26h",
+      "bluetooth": "5.0"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0040/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0040/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0040/image-3.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "portable",
+      "wireless",
+      "fitness",
+      "bestseller",
+      "eco"
+    ],
+    "dimensions": {
+      "weightKg": 5.75,
+      "lengthCm": 54.2,
+      "widthCm": 32.4,
+      "heightCm": 21.3
+    },
+    "supplier": null,
+    "subscriptionEligible": null,
+    "ecoScore": null,
+    "rating": 3.7,
+    "createdAt": "2025-11-19T19:55:25Z",
+    "updatedAt": "2026-04-18T20:11:25Z"
+  },
+  {
+    "id": "product::P0041",
+    "type": "product",
+    "productId": "P0041",
+    "skuRoot": "ACOU-0041",
+    "name": "Compact Headphones",
+    "slug": "compact-headphones-p0041",
+    "brand": "AcoustiMax",
+    "categories": [
+      "Toys",
+      "STEM",
+      "Robotics"
+    ],
+    "price": {
+      "amount": 64.8,
+      "currency": "USD",
+      "discountPct": 0,
+      "effectiveAmount": 64.8
+    },
+    "inventory": {
+      "available": 243,
+      "reserved": 1,
+      "warehouse": "WH-03",
+      "lastUpdated": "2026-03-31T20:20:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0041-1",
+        "color": "Red",
+        "size": "XS",
+        "stock": 62,
+        "barcode": "766348367038"
+      },
+      {
+        "sku": "P0041-2",
+        "color": "Black",
+        "size": null,
+        "stock": 129,
+        "barcode": "928553112529"
+      },
+      {
+        "sku": "P0041-3",
+        "color": "Pink",
+        "size": null,
+        "stock": 52,
+        "barcode": "454166134335"
+      }
+    ],
+    "attributes": {
+      "warrantyMonths": 12,
+      "energyRating": "A+"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0041/image-1.jpg",
+        "primary": true
+      }
+    ],
+    "tags": [
+      "wireless",
+      "bestseller",
+      "gift",
+      "premium"
+    ],
+    "dimensions": {
+      "weightKg": 7.92,
+      "lengthCm": 14.7,
+      "widthCm": 19.2,
+      "heightCm": 25.3
+    },
+    "supplier": null,
+    "subscriptionEligible": null,
+    "ecoScore": null,
+    "rating": 4.9,
+    "createdAt": "2026-02-22T08:20:25Z",
+    "updatedAt": "2026-04-22T20:32:25Z"
+  },
+  {
+    "id": "product::P0042",
+    "type": "product",
+    "productId": "P0042",
+    "skuRoot": "ACOU-0042",
+    "name": "Advanced Chair",
+    "slug": "advanced-chair-p0042",
+    "brand": "AcoustiMax",
+    "categories": [
+      "Home",
+      "Furniture",
+      "Office Chairs"
+    ],
+    "price": {
+      "amount": 270.17,
+      "currency": "USD",
+      "discountPct": 5,
+      "effectiveAmount": 256.66
+    },
+    "inventory": {
+      "available": 108,
+      "reserved": 10,
+      "warehouse": "WH-03",
+      "lastUpdated": "2026-04-22T18:27:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0042-1",
+        "color": "Silver",
+        "size": null,
+        "stock": 108,
+        "barcode": "577385859658"
+      }
+    ],
+    "attributes": {
+      "material": "Leather",
+      "energyRating": "B"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0042/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0042/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0042/image-3.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "new",
+      "fitness",
+      "eco",
+      "wireless"
+    ],
+    "dimensions": {
+      "weightKg": 3.22,
+      "lengthCm": 11.3,
+      "widthCm": 35.8,
+      "heightCm": 9.2
+    },
+    "supplier": {
+      "supplierId": "S333",
+      "name": "North Peak Imports",
+      "country": "USA"
+    },
+    "subscriptionEligible": false,
+    "ecoScore": 8.0,
+    "rating": 4.7,
+    "createdAt": "2026-01-17T13:43:25Z",
+    "updatedAt": "2026-04-14T18:35:25Z"
+  },
+  {
+    "id": "product::P0043",
+    "type": "product",
+    "productId": "P0043",
+    "skuRoot": "TERR-0043",
+    "name": "Compact Sneakers",
+    "slug": "compact-sneakers-p0043",
+    "brand": "TerraStyle",
+    "categories": [
+      "Electronics",
+      "Computers",
+      "Accessories"
+    ],
+    "price": {
+      "amount": 758.76,
+      "currency": "USD",
+      "discountPct": 0,
+      "effectiveAmount": 758.76
+    },
+    "inventory": {
+      "available": 192,
+      "reserved": 1,
+      "warehouse": "WH-03",
+      "lastUpdated": "2026-04-12T19:42:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0043-1",
+        "color": "Red",
+        "size": "S",
+        "stock": 134,
+        "barcode": "353124576163"
+      },
+      {
+        "sku": "P0043-2",
+        "color": "Silver",
+        "size": "L",
+        "stock": 58,
+        "barcode": "722823880746"
+      }
+    ],
+    "attributes": {
+      "warrantyMonths": 12
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0043/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0043/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0043/image-3.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "fitness",
+      "new"
+    ],
+    "dimensions": {
+      "weightKg": 3.12,
+      "lengthCm": 43.8,
+      "widthCm": 38.0,
+      "heightCm": 13.3
+    },
+    "supplier": null,
+    "subscriptionEligible": false,
+    "ecoScore": 4.8,
+    "rating": 4.4,
+    "createdAt": "2025-11-29T12:24:25Z",
+    "updatedAt": "2026-04-18T21:05:25Z"
+  },
+  {
+    "id": "product::P0044",
+    "type": "product",
+    "productId": "P0044",
+    "skuRoot": "TERR-0044",
+    "name": "Advanced Chair",
+    "slug": "advanced-chair-p0044",
+    "brand": "TerraStyle",
+    "categories": [
+      "Home",
+      "Furniture",
+      "Office Chairs"
+    ],
+    "price": {
+      "amount": 583.36,
+      "currency": "USD",
+      "discountPct": 15,
+      "effectiveAmount": 495.86
+    },
+    "inventory": {
+      "available": 148,
+      "reserved": 24,
+      "warehouse": "WH-02",
+      "lastUpdated": "2026-04-10T14:56:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0044-1",
+        "color": "Black",
+        "size": null,
+        "stock": 148,
+        "barcode": "798707477829"
+      }
+    ],
+    "attributes": {
+      "material": "Steel",
+      "bluetooth": "5.1",
+      "warrantyMonths": 24,
+      "energyRating": "B"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0044/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0044/image-2.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "new",
+      "wireless",
+      "premium"
+    ],
+    "dimensions": {
+      "weightKg": 7.64,
+      "lengthCm": 12.4,
+      "widthCm": 32.6,
+      "heightCm": 12.4
+    },
+    "supplier": {
+      "supplierId": "S164",
+      "name": "Global Supply Co",
+      "country": "India"
+    },
+    "subscriptionEligible": false,
+    "ecoScore": null,
+    "rating": 4.6,
+    "createdAt": "2026-01-01T17:12:25Z",
+    "updatedAt": "2026-04-14T21:00:25Z"
+  },
+  {
+    "id": "product::P0045",
+    "type": "product",
+    "productId": "P0045",
+    "skuRoot": "URBA-0045",
+    "name": "Wireless Jacket",
+    "slug": "wireless-jacket-p0045",
+    "brand": "UrbanNest",
+    "categories": [
+      "Fashion",
+      "Women",
+      "Shoes"
+    ],
+    "price": {
+      "amount": 650.44,
+      "currency": "USD",
+      "discountPct": 10,
+      "effectiveAmount": 585.4
+    },
+    "inventory": {
+      "available": 35,
+      "reserved": 25,
+      "warehouse": "WH-02",
+      "lastUpdated": "2026-04-01T15:13:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0045-1",
+        "color": "Gray",
+        "size": null,
+        "stock": 35,
+        "barcode": "571874196348"
+      }
+    ],
+    "attributes": {
+      "material": "Wood",
+      "bluetooth": "5.0"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0045/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0045/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0045/image-3.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0045/image-4.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "sale",
+      "gift"
+    ],
+    "dimensions": null,
+    "supplier": null,
+    "subscriptionEligible": true,
+    "ecoScore": null,
+    "rating": 4.0,
+    "createdAt": "2026-04-11T18:01:25Z",
+    "updatedAt": "2026-04-13T20:08:25Z"
+  },
+  {
+    "id": "product::P0046",
+    "type": "product",
+    "productId": "P0046",
+    "skuRoot": "TERR-0046",
+    "name": "Premium Speaker",
+    "slug": "premium-speaker-p0046",
+    "brand": "TerraStyle",
+    "categories": [
+      "Outdoors",
+      "Camping",
+      "Lighting"
+    ],
+    "price": {
+      "amount": 685.13,
+      "currency": "USD",
+      "discountPct": 15,
+      "effectiveAmount": 582.36
+    },
+    "inventory": {
+      "available": 205,
+      "reserved": 25,
+      "warehouse": "WH-02",
+      "lastUpdated": "2026-04-08T15:38:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0046-1",
+        "color": "Green",
+        "size": null,
+        "stock": 46,
+        "barcode": "403385625931"
+      },
+      {
+        "sku": "P0046-2",
+        "color": "Green",
+        "size": "XS",
+        "stock": 41,
+        "barcode": "911172587281"
+      },
+      {
+        "sku": "P0046-3",
+        "color": "White",
+        "size": null,
+        "stock": 118,
+        "barcode": "327278240075"
+      }
+    ],
+    "attributes": {
+      "material": "Plastic",
+      "batteryLife": "27h",
+      "warrantyMonths": 12
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0046/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0046/image-2.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "smart",
+      "eco"
+    ],
+    "dimensions": {
+      "weightKg": 1.22,
+      "lengthCm": 31.6,
+      "widthCm": 20.8,
+      "heightCm": 36.0
+    },
+    "supplier": {
+      "supplierId": "S824",
+      "name": "Vertex Traders",
+      "country": "Canada"
+    },
+    "subscriptionEligible": false,
+    "ecoScore": null,
+    "rating": 4.4,
+    "createdAt": "2026-03-16T11:26:25Z",
+    "updatedAt": "2026-04-19T21:40:25Z"
+  },
+  {
+    "id": "product::P0047",
+    "type": "product",
+    "productId": "P0047",
+    "skuRoot": "VOLT-0047",
+    "name": "Compact Laptop Stand",
+    "slug": "compact-laptop-stand-p0047",
+    "brand": "VoltEdge",
+    "categories": [
+      "Home",
+      "Kitchen",
+      "Appliances"
+    ],
+    "price": {
+      "amount": 743.14,
+      "currency": "USD",
+      "discountPct": 15,
+      "effectiveAmount": 631.67
+    },
+    "inventory": {
+      "available": 394,
+      "reserved": 10,
+      "warehouse": "WH-02",
+      "lastUpdated": "2026-04-19T16:45:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0047-1",
+        "color": "Red",
+        "size": "XS",
+        "stock": 123,
+        "barcode": "628415043533"
+      },
+      {
+        "sku": "P0047-2",
+        "color": "Silver",
+        "size": "XS",
+        "stock": 94,
+        "barcode": "968668095756"
+      },
+      {
+        "sku": "P0047-3",
+        "color": "Black",
+        "size": null,
+        "stock": 131,
+        "barcode": "926393380350"
+      },
+      {
+        "sku": "P0047-4",
+        "color": "Red",
+        "size": "S",
+        "stock": 46,
+        "barcode": "650266651630"
+      }
+    ],
+    "attributes": {
+      "material": "Leather",
+      "bluetooth": "5.0",
+      "warrantyMonths": 24,
+      "noiseCancellation": false
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0047/image-1.jpg",
+        "primary": true
+      }
+    ],
+    "tags": [
+      "portable",
+      "bestseller",
+      "fitness",
+      "new"
+    ],
+    "dimensions": {
+      "weightKg": 3.65,
+      "lengthCm": 59.9,
+      "widthCm": 36.3,
+      "heightCm": 20.8
+    },
+    "supplier": null,
+    "subscriptionEligible": false,
+    "ecoScore": 1.5,
+    "rating": 3.6,
+    "createdAt": "2025-12-31T20:48:25Z",
+    "updatedAt": "2026-04-15T18:43:25Z"
+  },
+  {
+    "id": "product::P0048",
+    "type": "product",
+    "productId": "P0048",
+    "skuRoot": "NOVA-0048",
+    "name": "Premium Mixer",
+    "slug": "premium-mixer-p0048",
+    "brand": "NovaTech",
+    "categories": [
+      "Electronics",
+      "Computers",
+      "Accessories"
+    ],
+    "price": {
+      "amount": 170.14,
+      "currency": "USD",
+      "discountPct": 20,
+      "effectiveAmount": 136.11
+    },
+    "inventory": {
+      "available": 276,
+      "reserved": 23,
+      "warehouse": "WH-04",
+      "lastUpdated": "2026-04-19T20:26:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0048-1",
+        "color": "Silver",
+        "size": "S",
+        "stock": 33,
+        "barcode": "360581904679"
+      },
+      {
+        "sku": "P0048-2",
+        "color": "Green",
+        "size": "S",
+        "stock": 105,
+        "barcode": "289057388822"
+      },
+      {
+        "sku": "P0048-3",
+        "color": "Red",
+        "size": "XS",
+        "stock": 24,
+        "barcode": "156164397884"
+      },
+      {
+        "sku": "P0048-4",
+        "color": "Blue",
+        "size": "L",
+        "stock": 114,
+        "barcode": "775243055339"
+      }
+    ],
+    "attributes": {
+      "material": "Wood",
+      "energyRating": "A",
+      "noiseCancellation": false
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0048/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0048/image-2.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "premium",
+      "smart",
+      "gift",
+      "wireless",
+      "new"
+    ],
+    "dimensions": {
+      "weightKg": 3.67,
+      "lengthCm": 74.4,
+      "widthCm": 57.0,
+      "heightCm": 31.2
+    },
+    "supplier": {
+      "supplierId": "S708",
+      "name": "Global Supply Co",
+      "country": "Canada"
+    },
+    "subscriptionEligible": null,
+    "ecoScore": null,
+    "rating": 4.8,
+    "createdAt": "2026-02-11T15:20:25Z",
+    "updatedAt": "2026-04-19T20:29:25Z"
+  },
+  {
+    "id": "product::P0049",
+    "type": "product",
+    "productId": "P0049",
+    "skuRoot": "LUMA-0049",
+    "name": "Ultra Headphones",
+    "slug": "ultra-headphones-p0049",
+    "brand": "LumaHome",
+    "categories": [
+      "Fashion",
+      "Men",
+      "Jackets"
+    ],
+    "price": {
+      "amount": 863.85,
+      "currency": "USD",
+      "discountPct": 5,
+      "effectiveAmount": 820.66
+    },
+    "inventory": {
+      "available": 111,
+      "reserved": 14,
+      "warehouse": "WH-01",
+      "lastUpdated": "2026-04-02T17:53:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0049-1",
+        "color": "Green",
+        "size": "XL",
+        "stock": 76,
+        "barcode": "106374227151"
+      },
+      {
+        "sku": "P0049-2",
+        "color": "Black",
+        "size": "XS",
+        "stock": 8,
+        "barcode": "816550861972"
+      },
+      {
+        "sku": "P0049-3",
+        "color": "Silver",
+        "size": "M",
+        "stock": 27,
+        "barcode": "252812487777"
+      }
+    ],
+    "attributes": {
+      "material": "Aluminum",
+      "batteryLife": "30h",
+      "bluetooth": "5.1",
+      "warrantyMonths": 12
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0049/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0049/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0049/image-3.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0049/image-4.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "bestseller",
+      "wireless",
+      "eco",
+      "sale",
+      "premium"
+    ],
+    "dimensions": {
+      "weightKg": 6.53,
+      "lengthCm": 62.6,
+      "widthCm": 51.5,
+      "heightCm": 16.0
+    },
+    "supplier": {
+      "supplierId": "S964",
+      "name": "North Peak Imports",
+      "country": "USA"
+    },
+    "subscriptionEligible": null,
+    "ecoScore": null,
+    "rating": 3.7,
+    "createdAt": "2025-12-05T14:54:25Z",
+    "updatedAt": "2026-04-21T21:09:25Z"
+  },
+  {
+    "id": "product::P0050",
+    "type": "product",
+    "productId": "P0050",
+    "skuRoot": "PEAK-0050",
+    "name": "Deluxe Speaker",
+    "slug": "deluxe-speaker-p0050",
+    "brand": "PeakForm",
+    "categories": [
+      "Fashion",
+      "Men",
+      "Jackets"
+    ],
+    "price": {
+      "amount": 54.75,
+      "currency": "USD",
+      "discountPct": 15,
+      "effectiveAmount": 46.54
+    },
+    "inventory": {
+      "available": 314,
+      "reserved": 17,
+      "warehouse": "WH-01",
+      "lastUpdated": "2026-04-22T20:30:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0050-1",
+        "color": "Silver",
+        "size": null,
+        "stock": 125,
+        "barcode": "930295641978"
+      },
+      {
+        "sku": "P0050-2",
+        "color": "Gray",
+        "size": null,
+        "stock": 117,
+        "barcode": "667656077562"
+      },
+      {
+        "sku": "P0050-3",
+        "color": "Red",
+        "size": "XS",
+        "stock": 59,
+        "barcode": "320414870693"
+      },
+      {
+        "sku": "P0050-4",
+        "color": "Silver",
+        "size": "L",
+        "stock": 13,
+        "barcode": "503132402034"
+      }
+    ],
+    "attributes": {
+      "material": "Mesh",
+      "bluetooth": "5.1",
+      "noiseCancellation": false
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0050/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0050/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0050/image-3.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "new",
+      "wireless",
+      "premium",
+      "gift",
+      "smart"
+    ],
+    "dimensions": null,
+    "supplier": null,
+    "subscriptionEligible": null,
+    "ecoScore": null,
+    "rating": 3.4,
+    "createdAt": "2025-11-26T08:28:25Z",
+    "updatedAt": "2026-04-14T20:02:25Z"
+  },
+  {
+    "id": "product::P0051",
+    "type": "product",
+    "productId": "P0051",
+    "skuRoot": "PEAK-0051",
+    "name": "Deluxe Mixer",
+    "slug": "deluxe-mixer-p0051",
+    "brand": "PeakForm",
+    "categories": [
+      "Sports",
+      "Fitness",
+      "Accessories"
+    ],
+    "price": {
+      "amount": 815.42,
+      "currency": "USD",
+      "discountPct": 0,
+      "effectiveAmount": 815.42
+    },
+    "inventory": {
+      "available": 99,
+      "reserved": 22,
+      "warehouse": "WH-02",
+      "lastUpdated": "2026-04-02T16:24:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0051-1",
+        "color": "Pink",
+        "size": "M",
+        "stock": 50,
+        "barcode": "405075890059"
+      },
+      {
+        "sku": "P0051-2",
+        "color": "Silver",
+        "size": "L",
+        "stock": 17,
+        "barcode": "213130716191"
+      },
+      {
+        "sku": "P0051-3",
+        "color": "Pink",
+        "size": null,
+        "stock": 32,
+        "barcode": "404653924480"
+      }
+    ],
+    "attributes": {
+      "material": "Plastic",
+      "batteryLife": "27h"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0051/image-1.jpg",
+        "primary": true
+      }
+    ],
+    "tags": [
+      "bestseller",
+      "gift"
+    ],
+    "dimensions": {
+      "weightKg": 3.32,
+      "lengthCm": 23.5,
+      "widthCm": 28.7,
+      "heightCm": 7.4
+    },
+    "supplier": {
+      "supplierId": "S538",
+      "name": "Prime Wholesale",
+      "country": "USA"
+    },
+    "subscriptionEligible": null,
+    "ecoScore": 8.8,
+    "rating": 3.5,
+    "createdAt": "2025-11-09T20:06:25Z",
+    "updatedAt": "2026-04-17T21:42:25Z"
+  },
+  {
+    "id": "product::P0052",
+    "type": "product",
+    "productId": "P0052",
+    "skuRoot": "VOLT-0052",
+    "name": "Premium Speaker",
+    "slug": "premium-speaker-p0052",
+    "brand": "VoltEdge",
+    "categories": [
+      "Outdoors",
+      "Camping",
+      "Lighting"
+    ],
+    "price": {
+      "amount": 700.02,
+      "currency": "USD",
+      "discountPct": 10,
+      "effectiveAmount": 630.02
+    },
+    "inventory": {
+      "available": 29,
+      "reserved": 21,
+      "warehouse": "WH-02",
+      "lastUpdated": "2026-03-25T13:44:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0052-1",
+        "color": "Blue",
+        "size": null,
+        "stock": 29,
+        "barcode": "835693393937"
+      }
+    ],
+    "attributes": {
+      "batteryLife": "27h"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0052/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0052/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0052/image-3.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "sale",
+      "bestseller",
+      "new"
+    ],
+    "dimensions": {
+      "weightKg": 3.83,
+      "lengthCm": 30.4,
+      "widthCm": 37.0,
+      "heightCm": 28.2
+    },
+    "supplier": {
+      "supplierId": "S441",
+      "name": "Vertex Traders",
+      "country": "USA"
+    },
+    "subscriptionEligible": null,
+    "ecoScore": 2.1,
+    "rating": 3.7,
+    "createdAt": "2026-03-24T07:21:25Z",
+    "updatedAt": "2026-04-21T18:55:25Z"
+  },
+  {
+    "id": "product::P0053",
+    "type": "product",
+    "productId": "P0053",
+    "skuRoot": "PEAK-0053",
+    "name": "Advanced Headphones",
+    "slug": "advanced-headphones-p0053",
+    "brand": "PeakForm",
+    "categories": [
+      "Home",
+      "Kitchen",
+      "Appliances"
+    ],
+    "price": {
+      "amount": 803.47,
+      "currency": "USD",
+      "discountPct": 0,
+      "effectiveAmount": 803.47
+    },
+    "inventory": {
+      "available": 356,
+      "reserved": 13,
+      "warehouse": "WH-02",
+      "lastUpdated": "2026-04-05T16:38:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0053-1",
+        "color": "Green",
+        "size": "L",
+        "stock": 30,
+        "barcode": "997730126060"
+      },
+      {
+        "sku": "P0053-2",
+        "color": "Pink",
+        "size": null,
+        "stock": 121,
+        "barcode": "546380227321"
+      },
+      {
+        "sku": "P0053-3",
+        "color": "Black",
+        "size": "S",
+        "stock": 97,
+        "barcode": "201825030448"
+      },
+      {
+        "sku": "P0053-4",
+        "color": "Green",
+        "size": null,
+        "stock": 108,
+        "barcode": "450080029959"
+      }
+    ],
+    "attributes": {
+      "material": "Aluminum",
+      "batteryLife": "27h",
+      "warrantyMonths": 24,
+      "noiseCancellation": true
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0053/image-1.jpg",
+        "primary": true
+      }
+    ],
+    "tags": [
+      "fitness",
+      "premium"
+    ],
+    "dimensions": {
+      "weightKg": 1.49,
+      "lengthCm": 71.7,
+      "widthCm": 10.9,
+      "heightCm": 7.2
+    },
+    "supplier": null,
+    "subscriptionEligible": null,
+    "ecoScore": 2.0,
+    "rating": 3.2,
+    "createdAt": "2026-02-11T17:17:25Z",
+    "updatedAt": "2026-04-17T19:02:25Z"
+  },
+  {
+    "id": "product::P0054",
+    "type": "product",
+    "productId": "P0054",
+    "skuRoot": "NOVA-0054",
+    "name": "Pro Mixer",
+    "slug": "pro-mixer-p0054",
+    "brand": "NovaTech",
+    "categories": [
+      "Fashion",
+      "Women",
+      "Shoes"
+    ],
+    "price": {
+      "amount": 636.63,
+      "currency": "USD",
+      "discountPct": 5,
+      "effectiveAmount": 604.8
+    },
+    "inventory": {
+      "available": 358,
+      "reserved": 25,
+      "warehouse": "WH-01",
+      "lastUpdated": "2026-04-08T14:45:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0054-1",
+        "color": "Silver",
+        "size": "XL",
+        "stock": 107,
+        "barcode": "786600048032"
+      },
+      {
+        "sku": "P0054-2",
+        "color": "Black",
+        "size": "S",
+        "stock": 115,
+        "barcode": "128647898301"
+      },
+      {
+        "sku": "P0054-3",
+        "color": "Pink",
+        "size": null,
+        "stock": 68,
+        "barcode": "381670828020"
+      },
+      {
+        "sku": "P0054-4",
+        "color": "Black",
+        "size": null,
+        "stock": 68,
+        "barcode": "326262014634"
+      }
+    ],
+    "attributes": {
+      "material": "Aluminum",
+      "warrantyMonths": 12
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0054/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0054/image-2.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "sale",
+      "wireless",
+      "portable",
+      "smart",
+      "fitness"
+    ],
+    "dimensions": {
+      "weightKg": 7.11,
+      "lengthCm": 69.9,
+      "widthCm": 52.8,
+      "heightCm": 27.1
+    },
+    "supplier": {
+      "supplierId": "S929",
+      "name": "North Peak Imports",
+      "country": "India"
+    },
+    "subscriptionEligible": null,
+    "ecoScore": null,
+    "rating": 3.4,
+    "createdAt": "2025-11-11T11:57:25Z",
+    "updatedAt": "2026-04-17T19:27:25Z"
+  },
+  {
+    "id": "product::P0055",
+    "type": "product",
+    "productId": "P0055",
+    "skuRoot": "NOVA-0055",
+    "name": "Wireless Jacket",
+    "slug": "wireless-jacket-p0055",
+    "brand": "NovaTech",
+    "categories": [
+      "Beauty",
+      "Skincare",
+      "Serums"
+    ],
+    "price": {
+      "amount": 487.65,
+      "currency": "USD",
+      "discountPct": 5,
+      "effectiveAmount": 463.27
+    },
+    "inventory": {
+      "available": 311,
+      "reserved": 4,
+      "warehouse": "WH-01",
+      "lastUpdated": "2026-04-13T15:42:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0055-1",
+        "color": "Gray",
+        "size": "XL",
+        "stock": 119,
+        "barcode": "628343989066"
+      },
+      {
+        "sku": "P0055-2",
+        "color": "Pink",
+        "size": null,
+        "stock": 75,
+        "barcode": "410388900885"
+      },
+      {
+        "sku": "P0055-3",
+        "color": "Pink",
+        "size": "XS",
+        "stock": 117,
+        "barcode": "697999674049"
+      }
+    ],
+    "attributes": {
+      "material": "Wood"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0055/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0055/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0055/image-3.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "eco",
+      "premium",
+      "gift",
+      "bestseller"
+    ],
+    "dimensions": {
+      "weightKg": 3.83,
+      "lengthCm": 28.1,
+      "widthCm": 60.0,
+      "heightCm": 6.6
+    },
+    "supplier": null,
+    "subscriptionEligible": true,
+    "ecoScore": 1.6,
+    "rating": 4.3,
+    "createdAt": "2026-01-16T18:45:25Z",
+    "updatedAt": "2026-04-21T21:37:25Z"
+  },
+  {
+    "id": "product::P0056",
+    "type": "product",
+    "productId": "P0056",
+    "skuRoot": "PEAK-0056",
+    "name": "Ultra Speaker",
+    "slug": "ultra-speaker-p0056",
+    "brand": "PeakForm",
+    "categories": [
+      "Fashion",
+      "Men",
+      "Jackets"
+    ],
+    "price": {
+      "amount": 206.91,
+      "currency": "USD",
+      "discountPct": 5,
+      "effectiveAmount": 196.56
+    },
+    "inventory": {
+      "available": 128,
+      "reserved": 6,
+      "warehouse": "WH-03",
+      "lastUpdated": "2026-03-25T19:36:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0056-1",
+        "color": "Green",
+        "size": "XS",
+        "stock": 94,
+        "barcode": "213830695239"
+      },
+      {
+        "sku": "P0056-2",
+        "color": "Blue",
+        "size": "L",
+        "stock": 34,
+        "barcode": "283378235521"
+      }
+    ],
+    "attributes": {
+      "bluetooth": "5.3",
+      "energyRating": "C",
+      "noiseCancellation": false
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0056/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0056/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0056/image-3.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "portable",
+      "new",
+      "wireless"
+    ],
+    "dimensions": {
+      "weightKg": 7.92,
+      "lengthCm": 22.8,
+      "widthCm": 42.3,
+      "heightCm": 16.1
+    },
+    "supplier": null,
+    "subscriptionEligible": null,
+    "ecoScore": null,
+    "rating": 4.3,
+    "createdAt": "2026-02-28T12:34:25Z",
+    "updatedAt": "2026-04-19T20:00:25Z"
+  },
+  {
+    "id": "product::P0057",
+    "type": "product",
+    "productId": "P0057",
+    "skuRoot": "ACOU-0057",
+    "name": "Compact Speaker",
+    "slug": "compact-speaker-p0057",
+    "brand": "AcoustiMax",
+    "categories": [
+      "Beauty",
+      "Skincare",
+      "Serums"
+    ],
+    "price": {
+      "amount": 707.98,
+      "currency": "USD",
+      "discountPct": 10,
+      "effectiveAmount": 637.18
+    },
+    "inventory": {
+      "available": 106,
+      "reserved": 19,
+      "warehouse": "WH-02",
+      "lastUpdated": "2026-04-13T14:19:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0057-1",
+        "color": "Blue",
+        "size": "M",
+        "stock": 18,
+        "barcode": "810414512772"
+      },
+      {
+        "sku": "P0057-2",
+        "color": "Gray",
+        "size": null,
+        "stock": 60,
+        "barcode": "879620175762"
+      },
+      {
+        "sku": "P0057-3",
+        "color": "Blue",
+        "size": "S",
+        "stock": 28,
+        "barcode": "229121958728"
+      }
+    ],
+    "attributes": {
+      "material": "Leather",
+      "warrantyMonths": 6
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0057/image-1.jpg",
+        "primary": true
+      }
+    ],
+    "tags": [
+      "portable",
+      "wireless",
+      "fitness",
+      "gift",
+      "premium"
+    ],
+    "dimensions": null,
+    "supplier": {
+      "supplierId": "S714",
+      "name": "North Peak Imports",
+      "country": "USA"
+    },
+    "subscriptionEligible": false,
+    "ecoScore": 9.2,
+    "rating": 3.2,
+    "createdAt": "2026-04-03T12:38:25Z",
+    "updatedAt": "2026-04-15T18:51:25Z"
+  },
+  {
+    "id": "product::P0058",
+    "type": "product",
+    "productId": "P0058",
+    "skuRoot": "ACOU-0058",
+    "name": "Wireless Headphones",
+    "slug": "wireless-headphones-p0058",
+    "brand": "AcoustiMax",
+    "categories": [
+      "Sports",
+      "Fitness",
+      "Accessories"
+    ],
+    "price": {
+      "amount": 731.25,
+      "currency": "USD",
+      "discountPct": 20,
+      "effectiveAmount": 585.0
+    },
+    "inventory": {
+      "available": 206,
+      "reserved": 14,
+      "warehouse": "WH-01",
+      "lastUpdated": "2026-04-06T21:41:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0058-1",
+        "color": "Green",
+        "size": "XL",
+        "stock": 58,
+        "barcode": "775809019779"
+      },
+      {
+        "sku": "P0058-2",
+        "color": "Pink",
+        "size": "XL",
+        "stock": 148,
+        "barcode": "872833609138"
+      }
+    ],
+    "attributes": {},
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0058/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0058/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0058/image-3.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0058/image-4.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "gift",
+      "premium",
+      "bestseller",
+      "new",
+      "smart"
+    ],
+    "dimensions": {
+      "weightKg": 4.03,
+      "lengthCm": 10.5,
+      "widthCm": 24.4,
+      "heightCm": 20.0
+    },
+    "supplier": null,
+    "subscriptionEligible": false,
+    "ecoScore": null,
+    "rating": 3.8,
+    "createdAt": "2025-12-16T10:13:25Z",
+    "updatedAt": "2026-04-13T21:24:25Z"
+  },
+  {
+    "id": "product::P0059",
+    "type": "product",
+    "productId": "P0059",
+    "skuRoot": "LUMA-0059",
+    "name": "Deluxe Jacket",
+    "slug": "deluxe-jacket-p0059",
+    "brand": "LumaHome",
+    "categories": [
+      "Home",
+      "Kitchen",
+      "Appliances"
+    ],
+    "price": {
+      "amount": 667.95,
+      "currency": "USD",
+      "discountPct": 0,
+      "effectiveAmount": 667.95
+    },
+    "inventory": {
+      "available": 377,
+      "reserved": 18,
+      "warehouse": "WH-03",
+      "lastUpdated": "2026-04-17T14:44:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0059-1",
+        "color": "Gray",
+        "size": "S",
+        "stock": 148,
+        "barcode": "438120153941"
+      },
+      {
+        "sku": "P0059-2",
+        "color": "Blue",
+        "size": "M",
+        "stock": 96,
+        "barcode": "682467630521"
+      },
+      {
+        "sku": "P0059-3",
+        "color": "Pink",
+        "size": "XL",
+        "stock": 121,
+        "barcode": "571383424092"
+      },
+      {
+        "sku": "P0059-4",
+        "color": "Black",
+        "size": "XS",
+        "stock": 12,
+        "barcode": "855543933241"
+      }
+    ],
+    "attributes": {
+      "material": "Cotton",
+      "batteryLife": "34h",
+      "bluetooth": "5.0",
+      "warrantyMonths": 6
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0059/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0059/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0059/image-3.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "smart",
+      "fitness",
+      "wireless",
+      "new",
+      "gift"
+    ],
+    "dimensions": {
+      "weightKg": 3.08,
+      "lengthCm": 56.2,
+      "widthCm": 37.3,
+      "heightCm": 28.2
+    },
+    "supplier": {
+      "supplierId": "S103",
+      "name": "Global Supply Co",
+      "country": "India"
+    },
+    "subscriptionEligible": null,
+    "ecoScore": 2.9,
+    "rating": 4.1,
+    "createdAt": "2025-11-05T20:32:25Z",
+    "updatedAt": "2026-04-18T21:46:25Z"
+  },
+  {
+    "id": "product::P0060",
+    "type": "product",
+    "productId": "P0060",
+    "skuRoot": "URBA-0060",
+    "name": "Premium Headphones",
+    "slug": "premium-headphones-p0060",
+    "brand": "UrbanNest",
+    "categories": [
+      "Sports",
+      "Fitness",
+      "Accessories"
+    ],
+    "price": {
+      "amount": 152.11,
+      "currency": "USD",
+      "discountPct": 0,
+      "effectiveAmount": 152.11
+    },
+    "inventory": {
+      "available": 422,
+      "reserved": 3,
+      "warehouse": "WH-01",
+      "lastUpdated": "2026-04-16T17:12:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0060-1",
+        "color": "Black",
+        "size": null,
+        "stock": 65,
+        "barcode": "119580703126"
+      },
+      {
+        "sku": "P0060-2",
+        "color": "Gray",
+        "size": null,
+        "stock": 114,
+        "barcode": "928207038275"
+      },
+      {
+        "sku": "P0060-3",
+        "color": "Black",
+        "size": null,
+        "stock": 107,
+        "barcode": "995467277653"
+      },
+      {
+        "sku": "P0060-4",
+        "color": "Green",
+        "size": null,
+        "stock": 136,
+        "barcode": "315243403221"
+      }
+    ],
+    "attributes": {
+      "material": "Steel",
+      "batteryLife": "20h"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0060/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0060/image-2.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "fitness",
+      "wireless",
+      "premium",
+      "new",
+      "sale"
+    ],
+    "dimensions": {
+      "weightKg": 4.43,
+      "lengthCm": 19.9,
+      "widthCm": 55.0,
+      "heightCm": 22.6
+    },
+    "supplier": {
+      "supplierId": "S828",
+      "name": "North Peak Imports",
+      "country": "Canada"
+    },
+    "subscriptionEligible": null,
+    "ecoScore": null,
+    "rating": 3.4,
+    "createdAt": "2025-12-07T14:18:25Z",
+    "updatedAt": "2026-04-14T19:30:25Z"
+  },
+  {
+    "id": "product::P0061",
+    "type": "product",
+    "productId": "P0061",
+    "skuRoot": "LUMA-0061",
+    "name": "Eco Jacket",
+    "slug": "eco-jacket-p0061",
+    "brand": "LumaHome",
+    "categories": [
+      "Home",
+      "Kitchen",
+      "Appliances"
+    ],
+    "price": {
+      "amount": 331.43,
+      "currency": "USD",
+      "discountPct": 0,
+      "effectiveAmount": 331.43
+    },
+    "inventory": {
+      "available": 352,
+      "reserved": 24,
+      "warehouse": "WH-02",
+      "lastUpdated": "2026-04-16T16:28:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0061-1",
+        "color": "Green",
+        "size": "XL",
+        "stock": 86,
+        "barcode": "637395595877"
+      },
+      {
+        "sku": "P0061-2",
+        "color": "White",
+        "size": null,
+        "stock": 126,
+        "barcode": "622836213784"
+      },
+      {
+        "sku": "P0061-3",
+        "color": "Black",
+        "size": "M",
+        "stock": 140,
+        "barcode": "647000897767"
+      }
+    ],
+    "attributes": {
+      "material": "Wood",
+      "batteryLife": "19h",
+      "energyRating": "A",
+      "noiseCancellation": true
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0061/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0061/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0061/image-3.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0061/image-4.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "fitness",
+      "new",
+      "wireless"
+    ],
+    "dimensions": {
+      "weightKg": 2.23,
+      "lengthCm": 26.3,
+      "widthCm": 36.4,
+      "heightCm": 27.7
+    },
+    "supplier": null,
+    "subscriptionEligible": null,
+    "ecoScore": 7.9,
+    "rating": 4.1,
+    "createdAt": "2026-02-02T10:31:25Z",
+    "updatedAt": "2026-04-17T21:10:25Z"
+  },
+  {
+    "id": "product::P0062",
+    "type": "product",
+    "productId": "P0062",
+    "skuRoot": "LUMA-0062",
+    "name": "Eco Laptop Stand",
+    "slug": "eco-laptop-stand-p0062",
+    "brand": "LumaHome",
+    "categories": [
+      "Beauty",
+      "Skincare",
+      "Serums"
+    ],
+    "price": {
+      "amount": 286.6,
+      "currency": "USD",
+      "discountPct": 20,
+      "effectiveAmount": 229.28
+    },
+    "inventory": {
+      "available": 229,
+      "reserved": 11,
+      "warehouse": "WH-04",
+      "lastUpdated": "2026-04-07T14:57:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0062-1",
+        "color": "Silver",
+        "size": null,
+        "stock": 6,
+        "barcode": "894298386522"
+      },
+      {
+        "sku": "P0062-2",
+        "color": "White",
+        "size": null,
+        "stock": 148,
+        "barcode": "139783410438"
+      },
+      {
+        "sku": "P0062-3",
+        "color": "Blue",
+        "size": "XS",
+        "stock": 75,
+        "barcode": "474230732970"
+      }
+    ],
+    "attributes": {
+      "material": "Aluminum",
+      "bluetooth": "5.3",
+      "energyRating": "A"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0062/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0062/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0062/image-3.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0062/image-4.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "wireless",
+      "premium",
+      "smart",
+      "fitness"
+    ],
+    "dimensions": {
+      "weightKg": 1.62,
+      "lengthCm": 61.8,
+      "widthCm": 39.6,
+      "heightCm": 20.0
+    },
+    "supplier": {
+      "supplierId": "S485",
+      "name": "Prime Wholesale",
+      "country": "USA"
+    },
+    "subscriptionEligible": null,
+    "ecoScore": null,
+    "rating": 4.2,
+    "createdAt": "2026-04-06T14:29:25Z",
+    "updatedAt": "2026-04-16T19:09:25Z"
+  },
+  {
+    "id": "product::P0063",
+    "type": "product",
+    "productId": "P0063",
+    "skuRoot": "NOVA-0063",
+    "name": "Ultra Tracker",
+    "slug": "ultra-tracker-p0063",
+    "brand": "NovaTech",
+    "categories": [
+      "Outdoors",
+      "Camping",
+      "Lighting"
+    ],
+    "price": {
+      "amount": 712.02,
+      "currency": "USD",
+      "discountPct": 0,
+      "effectiveAmount": 712.02
+    },
+    "inventory": {
+      "available": 315,
+      "reserved": 6,
+      "warehouse": "WH-04",
+      "lastUpdated": "2026-04-11T18:13:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0063-1",
+        "color": "Pink",
+        "size": "XL",
+        "stock": 77,
+        "barcode": "210861607835"
+      },
+      {
+        "sku": "P0063-2",
+        "color": "Green",
+        "size": "XL",
+        "stock": 134,
+        "barcode": "451770252198"
+      },
+      {
+        "sku": "P0063-3",
+        "color": "White",
+        "size": null,
+        "stock": 104,
+        "barcode": "703335592605"
+      }
+    ],
+    "attributes": {
+      "material": "Leather",
+      "batteryLife": "36h",
+      "noiseCancellation": true
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0063/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0063/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0063/image-3.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0063/image-4.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "smart",
+      "sale"
+    ],
+    "dimensions": null,
+    "supplier": {
+      "supplierId": "S886",
+      "name": "Prime Wholesale",
+      "country": "Canada"
+    },
+    "subscriptionEligible": null,
+    "ecoScore": null,
+    "rating": 4.0,
+    "createdAt": "2025-12-09T14:50:25Z",
+    "updatedAt": "2026-04-16T19:29:25Z"
+  },
+  {
+    "id": "product::P0064",
+    "type": "product",
+    "productId": "P0064",
+    "skuRoot": "TERR-0064",
+    "name": "Wireless Serum",
+    "slug": "wireless-serum-p0064",
+    "brand": "TerraStyle",
+    "categories": [
+      "Electronics",
+      "Computers",
+      "Accessories"
+    ],
+    "price": {
+      "amount": 792.46,
+      "currency": "USD",
+      "discountPct": 20,
+      "effectiveAmount": 633.97
+    },
+    "inventory": {
+      "available": 133,
+      "reserved": 1,
+      "warehouse": "WH-04",
+      "lastUpdated": "2026-03-25T14:23:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0064-1",
+        "color": "Red",
+        "size": "L",
+        "stock": 60,
+        "barcode": "693799281009"
+      },
+      {
+        "sku": "P0064-2",
+        "color": "Pink",
+        "size": null,
+        "stock": 73,
+        "barcode": "871801088748"
+      }
+    ],
+    "attributes": {
+      "material": "Mesh",
+      "bluetooth": "5.2",
+      "warrantyMonths": 36,
+      "noiseCancellation": false
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0064/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0064/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0064/image-3.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "sale",
+      "new",
+      "bestseller",
+      "fitness",
+      "gift"
+    ],
+    "dimensions": null,
+    "supplier": {
+      "supplierId": "S666",
+      "name": "Global Supply Co",
+      "country": "Canada"
+    },
+    "subscriptionEligible": null,
+    "ecoScore": 2.8,
+    "rating": 3.2,
+    "createdAt": "2026-02-02T11:15:25Z",
+    "updatedAt": "2026-04-21T20:37:25Z"
+  },
+  {
+    "id": "product::P0065",
+    "type": "product",
+    "productId": "P0065",
+    "skuRoot": "LUMA-0065",
+    "name": "Portable Lantern",
+    "slug": "portable-lantern-p0065",
+    "brand": "LumaHome",
+    "categories": [
+      "Electronics",
+      "Computers",
+      "Accessories"
+    ],
+    "price": {
+      "amount": 404.78,
+      "currency": "USD",
+      "discountPct": 5,
+      "effectiveAmount": 384.54
+    },
+    "inventory": {
+      "available": 38,
+      "reserved": 1,
+      "warehouse": "WH-02",
+      "lastUpdated": "2026-03-25T21:03:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0065-1",
+        "color": "Green",
+        "size": "M",
+        "stock": 38,
+        "barcode": "806888394907"
+      }
+    ],
+    "attributes": {
+      "warrantyMonths": 24
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0065/image-1.jpg",
+        "primary": true
+      }
+    ],
+    "tags": [
+      "sale",
+      "portable",
+      "new"
+    ],
+    "dimensions": null,
+    "supplier": null,
+    "subscriptionEligible": false,
+    "ecoScore": 2.4,
+    "rating": 3.5,
+    "createdAt": "2026-04-04T18:40:25Z",
+    "updatedAt": "2026-04-18T21:24:25Z"
+  },
+  {
+    "id": "product::P0066",
+    "type": "product",
+    "productId": "P0066",
+    "skuRoot": "ACOU-0066",
+    "name": "Deluxe Laptop Stand",
+    "slug": "deluxe-laptop-stand-p0066",
+    "brand": "AcoustiMax",
+    "categories": [
+      "Electronics",
+      "Computers",
+      "Accessories"
+    ],
+    "price": {
+      "amount": 675.59,
+      "currency": "USD",
+      "discountPct": 5,
+      "effectiveAmount": 641.81
+    },
+    "inventory": {
+      "available": 175,
+      "reserved": 6,
+      "warehouse": "WH-02",
+      "lastUpdated": "2026-04-22T18:31:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0066-1",
+        "color": "Black",
+        "size": null,
+        "stock": 91,
+        "barcode": "788861375560"
+      },
+      {
+        "sku": "P0066-2",
+        "color": "Silver",
+        "size": null,
+        "stock": 84,
+        "barcode": "221174982863"
+      }
+    ],
+    "attributes": {
+      "material": "Leather",
+      "bluetooth": "5.2",
+      "noiseCancellation": true
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0066/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0066/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0066/image-3.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0066/image-4.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "fitness",
+      "sale",
+      "bestseller"
+    ],
+    "dimensions": {
+      "weightKg": 3.32,
+      "lengthCm": 75.3,
+      "widthCm": 44.2,
+      "heightCm": 8.7
+    },
+    "supplier": {
+      "supplierId": "S888",
+      "name": "Global Supply Co",
+      "country": "Canada"
+    },
+    "subscriptionEligible": null,
+    "ecoScore": 1.2,
+    "rating": 3.9,
+    "createdAt": "2026-02-26T17:53:25Z",
+    "updatedAt": "2026-04-16T18:50:25Z"
+  },
+  {
+    "id": "product::P0067",
+    "type": "product",
+    "productId": "P0067",
+    "skuRoot": "PEAK-0067",
+    "name": "Premium Mixer",
+    "slug": "premium-mixer-p0067",
+    "brand": "PeakForm",
+    "categories": [
+      "Outdoors",
+      "Camping",
+      "Lighting"
+    ],
+    "price": {
+      "amount": 463.95,
+      "currency": "USD",
+      "discountPct": 20,
+      "effectiveAmount": 371.16
+    },
+    "inventory": {
+      "available": 118,
+      "reserved": 16,
+      "warehouse": "WH-01",
+      "lastUpdated": "2026-04-16T18:39:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0067-1",
+        "color": "Pink",
+        "size": "XS",
+        "stock": 118,
+        "barcode": "482287226677"
+      }
+    ],
+    "attributes": {
+      "bluetooth": "5.1",
+      "warrantyMonths": 6
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0067/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0067/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0067/image-3.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0067/image-4.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "gift",
+      "wireless",
+      "portable",
+      "bestseller"
+    ],
+    "dimensions": null,
+    "supplier": {
+      "supplierId": "S786",
+      "name": "Global Supply Co",
+      "country": "India"
+    },
+    "subscriptionEligible": null,
+    "ecoScore": 6.1,
+    "rating": 3.4,
+    "createdAt": "2026-03-14T20:25:25Z",
+    "updatedAt": "2026-04-22T20:29:25Z"
+  },
+  {
+    "id": "product::P0068",
+    "type": "product",
+    "productId": "P0068",
+    "skuRoot": "PEAK-0068",
+    "name": "Eco Headphones",
+    "slug": "eco-headphones-p0068",
+    "brand": "PeakForm",
+    "categories": [
+      "Toys",
+      "STEM",
+      "Robotics"
+    ],
+    "price": {
+      "amount": 269.98,
+      "currency": "USD",
+      "discountPct": 10,
+      "effectiveAmount": 242.98
+    },
+    "inventory": {
+      "available": 379,
+      "reserved": 0,
+      "warehouse": "WH-02",
+      "lastUpdated": "2026-04-17T17:41:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0068-1",
+        "color": "White",
+        "size": "S",
+        "stock": 148,
+        "barcode": "508817427204"
+      },
+      {
+        "sku": "P0068-2",
+        "color": "Pink",
+        "size": "M",
+        "stock": 111,
+        "barcode": "978353574353"
+      },
+      {
+        "sku": "P0068-3",
+        "color": "Silver",
+        "size": "M",
+        "stock": 120,
+        "barcode": "545097140812"
+      }
+    ],
+    "attributes": {
+      "material": "Leather",
+      "noiseCancellation": true
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0068/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0068/image-2.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "new",
+      "eco",
+      "fitness",
+      "gift"
+    ],
+    "dimensions": {
+      "weightKg": 2.72,
+      "lengthCm": 39.6,
+      "widthCm": 43.1,
+      "heightCm": 23.8
+    },
+    "supplier": {
+      "supplierId": "S870",
+      "name": "North Peak Imports",
+      "country": "Canada"
+    },
+    "subscriptionEligible": null,
+    "ecoScore": null,
+    "rating": 3.6,
+    "createdAt": "2026-02-05T08:42:25Z",
+    "updatedAt": "2026-04-20T18:57:25Z"
+  },
+  {
+    "id": "product::P0069",
+    "type": "product",
+    "productId": "P0069",
+    "skuRoot": "URBA-0069",
+    "name": "Ultra Tracker",
+    "slug": "ultra-tracker-p0069",
+    "brand": "UrbanNest",
+    "categories": [
+      "Fashion",
+      "Women",
+      "Shoes"
+    ],
+    "price": {
+      "amount": 851.88,
+      "currency": "USD",
+      "discountPct": 10,
+      "effectiveAmount": 766.69
+    },
+    "inventory": {
+      "available": 194,
+      "reserved": 0,
+      "warehouse": "WH-04",
+      "lastUpdated": "2026-04-13T15:09:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0069-1",
+        "color": "White",
+        "size": "S",
+        "stock": 33,
+        "barcode": "142486245535"
+      },
+      {
+        "sku": "P0069-2",
+        "color": "White",
+        "size": "XS",
+        "stock": 146,
+        "barcode": "616647392850"
+      },
+      {
+        "sku": "P0069-3",
+        "color": "White",
+        "size": null,
+        "stock": 15,
+        "barcode": "362055559099"
+      }
+    ],
+    "attributes": {
+      "material": "Aluminum",
+      "warrantyMonths": 6
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0069/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0069/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0069/image-3.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "gift",
+      "new"
+    ],
+    "dimensions": null,
+    "supplier": {
+      "supplierId": "S667",
+      "name": "North Peak Imports",
+      "country": "India"
+    },
+    "subscriptionEligible": null,
+    "ecoScore": null,
+    "rating": 4.8,
+    "createdAt": "2025-12-12T09:19:25Z",
+    "updatedAt": "2026-04-13T18:55:25Z"
+  },
+  {
+    "id": "product::P0070",
+    "type": "product",
+    "productId": "P0070",
+    "skuRoot": "TERR-0070",
+    "name": "Wireless Mixer",
+    "slug": "wireless-mixer-p0070",
+    "brand": "TerraStyle",
+    "categories": [
+      "Electronics",
+      "Computers",
+      "Accessories"
+    ],
+    "price": {
+      "amount": 682.11,
+      "currency": "USD",
+      "discountPct": 20,
+      "effectiveAmount": 545.69
+    },
+    "inventory": {
+      "available": 318,
+      "reserved": 18,
+      "warehouse": "WH-04",
+      "lastUpdated": "2026-03-31T14:25:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0070-1",
+        "color": "Black",
+        "size": "XS",
+        "stock": 121,
+        "barcode": "208453799257"
+      },
+      {
+        "sku": "P0070-2",
+        "color": "Silver",
+        "size": "L",
+        "stock": 141,
+        "barcode": "697933099076"
+      },
+      {
+        "sku": "P0070-3",
+        "color": "Blue",
+        "size": "XL",
+        "stock": 56,
+        "barcode": "885953841295"
+      }
+    ],
+    "attributes": {
+      "material": "Plastic",
+      "batteryLife": "35h",
+      "bluetooth": "5.3"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0070/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0070/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0070/image-3.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0070/image-4.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "smart",
+      "new"
+    ],
+    "dimensions": {
+      "weightKg": 5.77,
+      "lengthCm": 66.5,
+      "widthCm": 58.2,
+      "heightCm": 28.7
+    },
+    "supplier": {
+      "supplierId": "S820",
+      "name": "Prime Wholesale",
+      "country": "India"
+    },
+    "subscriptionEligible": null,
+    "ecoScore": null,
+    "rating": 4.6,
+    "createdAt": "2025-12-24T07:53:25Z",
+    "updatedAt": "2026-04-20T21:32:25Z"
+  },
+  {
+    "id": "product::P0071",
+    "type": "product",
+    "productId": "P0071",
+    "skuRoot": "LUMA-0071",
+    "name": "Pro Sneakers",
+    "slug": "pro-sneakers-p0071",
+    "brand": "LumaHome",
+    "categories": [
+      "Home",
+      "Furniture",
+      "Office Chairs"
+    ],
+    "price": {
+      "amount": 245.43,
+      "currency": "USD",
+      "discountPct": 15,
+      "effectiveAmount": 208.62
+    },
+    "inventory": {
+      "available": 338,
+      "reserved": 25,
+      "warehouse": "WH-03",
+      "lastUpdated": "2026-03-25T14:48:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0071-1",
+        "color": "Silver",
+        "size": "XL",
+        "stock": 118,
+        "barcode": "998794581137"
+      },
+      {
+        "sku": "P0071-2",
+        "color": "Silver",
+        "size": null,
+        "stock": 146,
+        "barcode": "886908558333"
+      },
+      {
+        "sku": "P0071-3",
+        "color": "Red",
+        "size": "XL",
+        "stock": 74,
+        "barcode": "581136576433"
+      }
+    ],
+    "attributes": {
+      "material": "Plastic",
+      "batteryLife": "11h",
+      "bluetooth": "5.1"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0071/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0071/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0071/image-3.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0071/image-4.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "gift",
+      "premium",
+      "eco"
+    ],
+    "dimensions": null,
+    "supplier": {
+      "supplierId": "S280",
+      "name": "Global Supply Co",
+      "country": "USA"
+    },
+    "subscriptionEligible": null,
+    "ecoScore": null,
+    "rating": 4.4,
+    "createdAt": "2026-01-29T07:17:25Z",
+    "updatedAt": "2026-04-21T19:26:25Z"
+  },
+  {
+    "id": "product::P0072",
+    "type": "product",
+    "productId": "P0072",
+    "skuRoot": "ACOU-0072",
+    "name": "Wireless Jacket",
+    "slug": "wireless-jacket-p0072",
     "brand": "AcoustiMax",
     "categories": [
       "Electronics",
@@ -11,94 +5812,2218 @@
       "Headphones"
     ],
     "price": {
-      "amount": 129.99,
+      "amount": 178.45,
       "currency": "USD",
-      "discountPct": 10,
-      "effectiveAmount": 116.99
+      "discountPct": 15,
+      "effectiveAmount": 151.68
     },
     "inventory": {
-      "available": 250,
-      "reserved": 12,
+      "available": 170,
+      "reserved": 14,
       "warehouse": "WH-01",
-      "lastUpdated": "2026-04-23T10:20:00Z"
+      "lastUpdated": "2026-04-14T15:43:25Z"
     },
     "variants": [
       {
-        "sku": "ACOU-1001-BLK",
-        "color": "Black",
-        "stock": 100
+        "sku": "P0072-1",
+        "color": "Pink",
+        "size": "M",
+        "stock": 129,
+        "barcode": "568485550514"
       },
       {
-        "sku": "ACOU-1001-WHT",
-        "color": "White",
-        "stock": 150
-      }
-    ]
-  },
-  {
-    "id": "customer::C101",
-    "type": "customer",
-    "customerId": "C101",
-    "firstName": "John",
-    "lastName": "Smith",
-    "email": "john.smith@example.com",
-    "tier": "GOLD"
-  },
-  {
-    "id": "order::O5001",
-    "type": "order",
-    "orderId": "O5001",
-    "customerId": "C101",
-    "status": "SHIPPED",
-    "items": [
-      {
-        "productId": "P1001",
-        "sku": "ACOU-1001-BLK",
-        "qty": 2,
-        "unitPrice": 116.99
+        "sku": "P0072-2",
+        "color": "Gray",
+        "size": null,
+        "stock": 41,
+        "barcode": "988465136701"
       }
     ],
-    "pricing": {
-      "subtotal": 233.98,
-      "shipping": 9.99,
-      "tax": 30.42,
-      "total": 274.39
-    }
+    "attributes": {
+      "material": "Plastic",
+      "energyRating": "C"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0072/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0072/image-2.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "gift",
+      "sale",
+      "portable",
+      "fitness"
+    ],
+    "dimensions": {
+      "weightKg": 3.24,
+      "lengthCm": 67.7,
+      "widthCm": 31.7,
+      "heightCm": 16.1
+    },
+    "supplier": null,
+    "subscriptionEligible": null,
+    "ecoScore": 9.6,
+    "rating": 4.1,
+    "createdAt": "2026-02-03T12:44:25Z",
+    "updatedAt": "2026-04-19T21:21:25Z"
   },
   {
-    "id": "payment::PAY1001",
-    "type": "payment",
-    "paymentId": "PAY1001",
-    "orderId": "O5001",
-    "method": "CREDIT_CARD",
-    "provider": "Stripe",
-    "status": "CAPTURED",
-    "amount": 274.39
+    "id": "product::P0073",
+    "type": "product",
+    "productId": "P0073",
+    "skuRoot": "VOLT-0073",
+    "name": "Ultra Laptop Stand",
+    "slug": "ultra-laptop-stand-p0073",
+    "brand": "VoltEdge",
+    "categories": [
+      "Fashion",
+      "Women",
+      "Shoes"
+    ],
+    "price": {
+      "amount": 365.99,
+      "currency": "USD",
+      "discountPct": 0,
+      "effectiveAmount": 365.99
+    },
+    "inventory": {
+      "available": 79,
+      "reserved": 6,
+      "warehouse": "WH-04",
+      "lastUpdated": "2026-04-15T18:03:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0073-1",
+        "color": "Gray",
+        "size": "XL",
+        "stock": 60,
+        "barcode": "420125786201"
+      },
+      {
+        "sku": "P0073-2",
+        "color": "Green",
+        "size": "XS",
+        "stock": 19,
+        "barcode": "788810198382"
+      }
+    ],
+    "attributes": {
+      "material": "Mesh",
+      "bluetooth": "5.2",
+      "energyRating": "A",
+      "noiseCancellation": false
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0073/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0073/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0073/image-3.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "eco",
+      "wireless"
+    ],
+    "dimensions": null,
+    "supplier": {
+      "supplierId": "S173",
+      "name": "Vertex Traders",
+      "country": "USA"
+    },
+    "subscriptionEligible": null,
+    "ecoScore": null,
+    "rating": 4.5,
+    "createdAt": "2026-04-03T14:41:25Z",
+    "updatedAt": "2026-04-20T20:41:25Z"
   },
   {
-    "id": "fulfillment::S7001",
-    "type": "fulfillment",
-    "shipmentId": "S7001",
-    "orderId": "O5001",
-    "carrier": "UPS",
-    "trackingNumber": "1Z999AA10123456784",
-    "status": "IN_TRANSIT"
+    "id": "product::P0074",
+    "type": "product",
+    "productId": "P0074",
+    "skuRoot": "PEAK-0074",
+    "name": "Wireless Chair",
+    "slug": "wireless-chair-p0074",
+    "brand": "PeakForm",
+    "categories": [
+      "Toys",
+      "STEM",
+      "Robotics"
+    ],
+    "price": {
+      "amount": 539.17,
+      "currency": "USD",
+      "discountPct": 10,
+      "effectiveAmount": 485.25
+    },
+    "inventory": {
+      "available": 93,
+      "reserved": 21,
+      "warehouse": "WH-02",
+      "lastUpdated": "2026-04-02T16:01:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0074-1",
+        "color": "White",
+        "size": "L",
+        "stock": 33,
+        "barcode": "491934061457"
+      },
+      {
+        "sku": "P0074-2",
+        "color": "Red",
+        "size": "XL",
+        "stock": 60,
+        "barcode": "100462900833"
+      }
+    ],
+    "attributes": {
+      "material": "Cotton"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0074/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0074/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0074/image-3.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "bestseller",
+      "premium",
+      "fitness"
+    ],
+    "dimensions": {
+      "weightKg": 3.93,
+      "lengthCm": 27.6,
+      "widthCm": 41.4,
+      "heightCm": 7.4
+    },
+    "supplier": {
+      "supplierId": "S328",
+      "name": "Prime Wholesale",
+      "country": "Canada"
+    },
+    "subscriptionEligible": null,
+    "ecoScore": null,
+    "rating": 3.4,
+    "createdAt": "2026-03-21T17:12:25Z",
+    "updatedAt": "2026-04-18T20:23:25Z"
   },
   {
-    "id": "return::R9001",
-    "type": "return",
-    "returnId": "R9001",
-    "orderId": "O5001",
-    "reason": "Damaged Item",
-    "status": "APPROVED",
-    "refundAmount": 116.99
+    "id": "product::P0075",
+    "type": "product",
+    "productId": "P0075",
+    "skuRoot": "NOVA-0075",
+    "name": "Wireless Tracker",
+    "slug": "wireless-tracker-p0075",
+    "brand": "NovaTech",
+    "categories": [
+      "Toys",
+      "STEM",
+      "Robotics"
+    ],
+    "price": {
+      "amount": 102.02,
+      "currency": "USD",
+      "discountPct": 5,
+      "effectiveAmount": 96.92
+    },
+    "inventory": {
+      "available": 14,
+      "reserved": 4,
+      "warehouse": "WH-01",
+      "lastUpdated": "2026-04-02T19:56:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0075-1",
+        "color": "Gray",
+        "size": null,
+        "stock": 14,
+        "barcode": "597213876394"
+      }
+    ],
+    "attributes": {
+      "material": "Plastic"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0075/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0075/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0075/image-3.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0075/image-4.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "new",
+      "sale",
+      "fitness",
+      "wireless"
+    ],
+    "dimensions": null,
+    "supplier": {
+      "supplierId": "S950",
+      "name": "Vertex Traders",
+      "country": "India"
+    },
+    "subscriptionEligible": null,
+    "ecoScore": 5.5,
+    "rating": 3.4,
+    "createdAt": "2025-11-02T11:30:25Z",
+    "updatedAt": "2026-04-21T20:20:25Z"
   },
   {
-    "id": "inventory_event::INV8001",
-    "type": "inventory_event",
-    "eventId": "INV8001",
-    "productId": "P1001",
-    "change": -2,
-    "reason": "ORDER_PLACED"
+    "id": "product::P0076",
+    "type": "product",
+    "productId": "P0076",
+    "skuRoot": "LUMA-0076",
+    "name": "Wireless Laptop Stand",
+    "slug": "wireless-laptop-stand-p0076",
+    "brand": "LumaHome",
+    "categories": [
+      "Electronics",
+      "Computers",
+      "Accessories"
+    ],
+    "price": {
+      "amount": 512.18,
+      "currency": "USD",
+      "discountPct": 0,
+      "effectiveAmount": 512.18
+    },
+    "inventory": {
+      "available": 73,
+      "reserved": 25,
+      "warehouse": "WH-04",
+      "lastUpdated": "2026-03-24T21:37:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0076-1",
+        "color": "Black",
+        "size": "L",
+        "stock": 73,
+        "barcode": "294251566339"
+      }
+    ],
+    "attributes": {
+      "material": "Cotton",
+      "noiseCancellation": true
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0076/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0076/image-2.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "premium",
+      "wireless",
+      "smart"
+    ],
+    "dimensions": null,
+    "supplier": null,
+    "subscriptionEligible": false,
+    "ecoScore": 6.2,
+    "rating": 3.8,
+    "createdAt": "2026-03-08T09:20:25Z",
+    "updatedAt": "2026-04-18T20:26:25Z"
+  },
+  {
+    "id": "product::P0077",
+    "type": "product",
+    "productId": "P0077",
+    "skuRoot": "TERR-0077",
+    "name": "Deluxe Chair",
+    "slug": "deluxe-chair-p0077",
+    "brand": "TerraStyle",
+    "categories": [
+      "Home",
+      "Kitchen",
+      "Appliances"
+    ],
+    "price": {
+      "amount": 217.77,
+      "currency": "USD",
+      "discountPct": 5,
+      "effectiveAmount": 206.88
+    },
+    "inventory": {
+      "available": 250,
+      "reserved": 23,
+      "warehouse": "WH-04",
+      "lastUpdated": "2026-04-12T17:40:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0077-1",
+        "color": "Gray",
+        "size": null,
+        "stock": 35,
+        "barcode": "122905464532"
+      },
+      {
+        "sku": "P0077-2",
+        "color": "Pink",
+        "size": "M",
+        "stock": 66,
+        "barcode": "305535523244"
+      },
+      {
+        "sku": "P0077-3",
+        "color": "White",
+        "size": "S",
+        "stock": 55,
+        "barcode": "910085533265"
+      },
+      {
+        "sku": "P0077-4",
+        "color": "Blue",
+        "size": "S",
+        "stock": 94,
+        "barcode": "432061939123"
+      }
+    ],
+    "attributes": {
+      "bluetooth": "5.1"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0077/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0077/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0077/image-3.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "portable",
+      "gift",
+      "fitness"
+    ],
+    "dimensions": null,
+    "supplier": null,
+    "subscriptionEligible": false,
+    "ecoScore": null,
+    "rating": 3.7,
+    "createdAt": "2025-11-10T18:47:25Z",
+    "updatedAt": "2026-04-15T20:38:25Z"
+  },
+  {
+    "id": "product::P0078",
+    "type": "product",
+    "productId": "P0078",
+    "skuRoot": "TERR-0078",
+    "name": "Pro Headphones",
+    "slug": "pro-headphones-p0078",
+    "brand": "TerraStyle",
+    "categories": [
+      "Outdoors",
+      "Camping",
+      "Lighting"
+    ],
+    "price": {
+      "amount": 210.62,
+      "currency": "USD",
+      "discountPct": 15,
+      "effectiveAmount": 179.03
+    },
+    "inventory": {
+      "available": 94,
+      "reserved": 24,
+      "warehouse": "WH-03",
+      "lastUpdated": "2026-04-17T15:44:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0078-1",
+        "color": "Pink",
+        "size": null,
+        "stock": 14,
+        "barcode": "841597906706"
+      },
+      {
+        "sku": "P0078-2",
+        "color": "Silver",
+        "size": "L",
+        "stock": 80,
+        "barcode": "309260126389"
+      }
+    ],
+    "attributes": {
+      "material": "Cotton",
+      "batteryLife": "17h",
+      "warrantyMonths": 6
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0078/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0078/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0078/image-3.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "gift",
+      "sale",
+      "smart",
+      "fitness"
+    ],
+    "dimensions": null,
+    "supplier": {
+      "supplierId": "S250",
+      "name": "North Peak Imports",
+      "country": "USA"
+    },
+    "subscriptionEligible": false,
+    "ecoScore": 7.3,
+    "rating": 4.2,
+    "createdAt": "2026-01-07T07:35:25Z",
+    "updatedAt": "2026-04-19T21:17:25Z"
+  },
+  {
+    "id": "product::P0079",
+    "type": "product",
+    "productId": "P0079",
+    "skuRoot": "URBA-0079",
+    "name": "Wireless Headphones",
+    "slug": "wireless-headphones-p0079",
+    "brand": "UrbanNest",
+    "categories": [
+      "Electronics",
+      "Audio",
+      "Headphones"
+    ],
+    "price": {
+      "amount": 372.99,
+      "currency": "USD",
+      "discountPct": 10,
+      "effectiveAmount": 335.69
+    },
+    "inventory": {
+      "available": 321,
+      "reserved": 4,
+      "warehouse": "WH-02",
+      "lastUpdated": "2026-03-24T16:39:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0079-1",
+        "color": "Pink",
+        "size": "S",
+        "stock": 57,
+        "barcode": "833816822219"
+      },
+      {
+        "sku": "P0079-2",
+        "color": "Black",
+        "size": null,
+        "stock": 125,
+        "barcode": "281254907694"
+      },
+      {
+        "sku": "P0079-3",
+        "color": "Pink",
+        "size": "L",
+        "stock": 90,
+        "barcode": "378278891308"
+      },
+      {
+        "sku": "P0079-4",
+        "color": "Pink",
+        "size": null,
+        "stock": 49,
+        "barcode": "584422692653"
+      }
+    ],
+    "attributes": {
+      "material": "Aluminum",
+      "bluetooth": "5.1"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0079/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0079/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0079/image-3.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "smart",
+      "portable",
+      "bestseller",
+      "sale"
+    ],
+    "dimensions": {
+      "weightKg": 6.69,
+      "lengthCm": 56.5,
+      "widthCm": 51.5,
+      "heightCm": 22.3
+    },
+    "supplier": null,
+    "subscriptionEligible": null,
+    "ecoScore": null,
+    "rating": 4.9,
+    "createdAt": "2025-12-02T21:44:25Z",
+    "updatedAt": "2026-04-19T19:01:25Z"
+  },
+  {
+    "id": "product::P0080",
+    "type": "product",
+    "productId": "P0080",
+    "skuRoot": "URBA-0080",
+    "name": "Compact Speaker",
+    "slug": "compact-speaker-p0080",
+    "brand": "UrbanNest",
+    "categories": [
+      "Electronics",
+      "Audio",
+      "Headphones"
+    ],
+    "price": {
+      "amount": 487.97,
+      "currency": "USD",
+      "discountPct": 0,
+      "effectiveAmount": 487.97
+    },
+    "inventory": {
+      "available": 53,
+      "reserved": 14,
+      "warehouse": "WH-04",
+      "lastUpdated": "2026-03-29T19:51:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0080-1",
+        "color": "Red",
+        "size": null,
+        "stock": 9,
+        "barcode": "983303484320"
+      },
+      {
+        "sku": "P0080-2",
+        "color": "Green",
+        "size": "L",
+        "stock": 44,
+        "barcode": "622124214146"
+      }
+    ],
+    "attributes": {
+      "material": "Plastic",
+      "noiseCancellation": false
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0080/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0080/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0080/image-3.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0080/image-4.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "fitness",
+      "new",
+      "smart",
+      "gift"
+    ],
+    "dimensions": null,
+    "supplier": {
+      "supplierId": "S420",
+      "name": "Global Supply Co",
+      "country": "USA"
+    },
+    "subscriptionEligible": null,
+    "ecoScore": 1.3,
+    "rating": 4.0,
+    "createdAt": "2026-03-02T20:47:25Z",
+    "updatedAt": "2026-04-21T21:22:25Z"
+  },
+  {
+    "id": "product::P0081",
+    "type": "product",
+    "productId": "P0081",
+    "skuRoot": "URBA-0081",
+    "name": "Wireless Speaker",
+    "slug": "wireless-speaker-p0081",
+    "brand": "UrbanNest",
+    "categories": [
+      "Fashion",
+      "Women",
+      "Shoes"
+    ],
+    "price": {
+      "amount": 29.46,
+      "currency": "USD",
+      "discountPct": 15,
+      "effectiveAmount": 25.04
+    },
+    "inventory": {
+      "available": 242,
+      "reserved": 14,
+      "warehouse": "WH-04",
+      "lastUpdated": "2026-04-15T21:27:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0081-1",
+        "color": "Silver",
+        "size": "XS",
+        "stock": 108,
+        "barcode": "228557627793"
+      },
+      {
+        "sku": "P0081-2",
+        "color": "Blue",
+        "size": "XS",
+        "stock": 86,
+        "barcode": "975118534116"
+      },
+      {
+        "sku": "P0081-3",
+        "color": "Green",
+        "size": "M",
+        "stock": 48,
+        "barcode": "203748280700"
+      }
+    ],
+    "attributes": {
+      "material": "Cotton",
+      "energyRating": "A"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0081/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0081/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0081/image-3.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "smart",
+      "portable",
+      "gift",
+      "fitness",
+      "sale"
+    ],
+    "dimensions": {
+      "weightKg": 5.24,
+      "lengthCm": 45.3,
+      "widthCm": 41.2,
+      "heightCm": 33.6
+    },
+    "supplier": {
+      "supplierId": "S352",
+      "name": "Prime Wholesale",
+      "country": "Canada"
+    },
+    "subscriptionEligible": null,
+    "ecoScore": null,
+    "rating": 4.6,
+    "createdAt": "2025-11-14T17:09:25Z",
+    "updatedAt": "2026-04-16T18:51:25Z"
+  },
+  {
+    "id": "product::P0082",
+    "type": "product",
+    "productId": "P0082",
+    "skuRoot": "NOVA-0082",
+    "name": "Deluxe Chair",
+    "slug": "deluxe-chair-p0082",
+    "brand": "NovaTech",
+    "categories": [
+      "Outdoors",
+      "Camping",
+      "Lighting"
+    ],
+    "price": {
+      "amount": 714.42,
+      "currency": "USD",
+      "discountPct": 5,
+      "effectiveAmount": 678.7
+    },
+    "inventory": {
+      "available": 277,
+      "reserved": 9,
+      "warehouse": "WH-01",
+      "lastUpdated": "2026-03-28T17:59:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0082-1",
+        "color": "Gray",
+        "size": "S",
+        "stock": 150,
+        "barcode": "777176798038"
+      },
+      {
+        "sku": "P0082-2",
+        "color": "Black",
+        "size": "M",
+        "stock": 92,
+        "barcode": "755700305973"
+      },
+      {
+        "sku": "P0082-3",
+        "color": "Black",
+        "size": "XS",
+        "stock": 35,
+        "barcode": "218359800539"
+      }
+    ],
+    "attributes": {},
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0082/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0082/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0082/image-3.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "sale",
+      "smart",
+      "premium"
+    ],
+    "dimensions": {
+      "weightKg": 1.86,
+      "lengthCm": 49.1,
+      "widthCm": 24.6,
+      "heightCm": 31.3
+    },
+    "supplier": null,
+    "subscriptionEligible": true,
+    "ecoScore": null,
+    "rating": 3.5,
+    "createdAt": "2026-01-11T07:23:25Z",
+    "updatedAt": "2026-04-15T21:31:25Z"
+  },
+  {
+    "id": "product::P0083",
+    "type": "product",
+    "productId": "P0083",
+    "skuRoot": "VOLT-0083",
+    "name": "Wireless Tracker",
+    "slug": "wireless-tracker-p0083",
+    "brand": "VoltEdge",
+    "categories": [
+      "Beauty",
+      "Skincare",
+      "Serums"
+    ],
+    "price": {
+      "amount": 838.92,
+      "currency": "USD",
+      "discountPct": 15,
+      "effectiveAmount": 713.08
+    },
+    "inventory": {
+      "available": 43,
+      "reserved": 15,
+      "warehouse": "WH-04",
+      "lastUpdated": "2026-03-29T18:57:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0083-1",
+        "color": "Silver",
+        "size": "M",
+        "stock": 43,
+        "barcode": "873792939562"
+      }
+    ],
+    "attributes": {
+      "material": "Leather",
+      "batteryLife": "15h",
+      "bluetooth": "5.0"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0083/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0083/image-2.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "sale",
+      "new",
+      "wireless",
+      "bestseller",
+      "portable"
+    ],
+    "dimensions": null,
+    "supplier": {
+      "supplierId": "S319",
+      "name": "Prime Wholesale",
+      "country": "Canada"
+    },
+    "subscriptionEligible": true,
+    "ecoScore": null,
+    "rating": 3.9,
+    "createdAt": "2025-11-13T06:26:25Z",
+    "updatedAt": "2026-04-13T21:25:25Z"
+  },
+  {
+    "id": "product::P0084",
+    "type": "product",
+    "productId": "P0084",
+    "skuRoot": "ACOU-0084",
+    "name": "Premium Mixer",
+    "slug": "premium-mixer-p0084",
+    "brand": "AcoustiMax",
+    "categories": [
+      "Toys",
+      "STEM",
+      "Robotics"
+    ],
+    "price": {
+      "amount": 751.46,
+      "currency": "USD",
+      "discountPct": 10,
+      "effectiveAmount": 676.31
+    },
+    "inventory": {
+      "available": 212,
+      "reserved": 3,
+      "warehouse": "WH-02",
+      "lastUpdated": "2026-04-16T21:35:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0084-1",
+        "color": "White",
+        "size": "S",
+        "stock": 110,
+        "barcode": "618918312891"
+      },
+      {
+        "sku": "P0084-2",
+        "color": "Silver",
+        "size": "M",
+        "stock": 102,
+        "barcode": "648201546112"
+      }
+    ],
+    "attributes": {
+      "material": "Steel",
+      "energyRating": "A+"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0084/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0084/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0084/image-3.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0084/image-4.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "new",
+      "bestseller"
+    ],
+    "dimensions": null,
+    "supplier": {
+      "supplierId": "S210",
+      "name": "Prime Wholesale",
+      "country": "Canada"
+    },
+    "subscriptionEligible": null,
+    "ecoScore": null,
+    "rating": 4.9,
+    "createdAt": "2026-02-07T17:02:25Z",
+    "updatedAt": "2026-04-21T19:03:25Z"
+  },
+  {
+    "id": "product::P0085",
+    "type": "product",
+    "productId": "P0085",
+    "skuRoot": "NOVA-0085",
+    "name": "Advanced Speaker",
+    "slug": "advanced-speaker-p0085",
+    "brand": "NovaTech",
+    "categories": [
+      "Fashion",
+      "Women",
+      "Shoes"
+    ],
+    "price": {
+      "amount": 643.27,
+      "currency": "USD",
+      "discountPct": 0,
+      "effectiveAmount": 643.27
+    },
+    "inventory": {
+      "available": 279,
+      "reserved": 15,
+      "warehouse": "WH-01",
+      "lastUpdated": "2026-03-30T15:56:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0085-1",
+        "color": "White",
+        "size": "S",
+        "stock": 94,
+        "barcode": "619556266291"
+      },
+      {
+        "sku": "P0085-2",
+        "color": "Pink",
+        "size": null,
+        "stock": 149,
+        "barcode": "223236147879"
+      },
+      {
+        "sku": "P0085-3",
+        "color": "Blue",
+        "size": null,
+        "stock": 36,
+        "barcode": "653043847669"
+      }
+    ],
+    "attributes": {
+      "material": "Mesh",
+      "warrantyMonths": 6,
+      "energyRating": "B",
+      "noiseCancellation": true
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0085/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0085/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0085/image-3.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "new",
+      "portable"
+    ],
+    "dimensions": {
+      "weightKg": 1.58,
+      "lengthCm": 33.8,
+      "widthCm": 32.9,
+      "heightCm": 32.0
+    },
+    "supplier": {
+      "supplierId": "S330",
+      "name": "North Peak Imports",
+      "country": "Canada"
+    },
+    "subscriptionEligible": null,
+    "ecoScore": null,
+    "rating": 4.5,
+    "createdAt": "2026-01-25T13:27:25Z",
+    "updatedAt": "2026-04-14T21:15:25Z"
+  },
+  {
+    "id": "product::P0086",
+    "type": "product",
+    "productId": "P0086",
+    "skuRoot": "VOLT-0086",
+    "name": "Wireless Serum",
+    "slug": "wireless-serum-p0086",
+    "brand": "VoltEdge",
+    "categories": [
+      "Electronics",
+      "Audio",
+      "Headphones"
+    ],
+    "price": {
+      "amount": 669.95,
+      "currency": "USD",
+      "discountPct": 0,
+      "effectiveAmount": 669.95
+    },
+    "inventory": {
+      "available": 477,
+      "reserved": 10,
+      "warehouse": "WH-04",
+      "lastUpdated": "2026-04-05T20:43:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0086-1",
+        "color": "Green",
+        "size": "M",
+        "stock": 137,
+        "barcode": "928937031045"
+      },
+      {
+        "sku": "P0086-2",
+        "color": "Blue",
+        "size": null,
+        "stock": 86,
+        "barcode": "278649999717"
+      },
+      {
+        "sku": "P0086-3",
+        "color": "Green",
+        "size": null,
+        "stock": 137,
+        "barcode": "288748968809"
+      },
+      {
+        "sku": "P0086-4",
+        "color": "Blue",
+        "size": "M",
+        "stock": 117,
+        "barcode": "353690580594"
+      }
+    ],
+    "attributes": {
+      "bluetooth": "5.3",
+      "noiseCancellation": true
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0086/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0086/image-2.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "bestseller",
+      "sale",
+      "portable",
+      "fitness",
+      "gift"
+    ],
+    "dimensions": {
+      "weightKg": 0.83,
+      "lengthCm": 72.0,
+      "widthCm": 38.1,
+      "heightCm": 32.0
+    },
+    "supplier": null,
+    "subscriptionEligible": null,
+    "ecoScore": 6.1,
+    "rating": 4.8,
+    "createdAt": "2025-11-18T16:26:25Z",
+    "updatedAt": "2026-04-18T19:50:25Z"
+  },
+  {
+    "id": "product::P0087",
+    "type": "product",
+    "productId": "P0087",
+    "skuRoot": "LUMA-0087",
+    "name": "Advanced Serum",
+    "slug": "advanced-serum-p0087",
+    "brand": "LumaHome",
+    "categories": [
+      "Home",
+      "Kitchen",
+      "Appliances"
+    ],
+    "price": {
+      "amount": 32.38,
+      "currency": "USD",
+      "discountPct": 10,
+      "effectiveAmount": 29.14
+    },
+    "inventory": {
+      "available": 107,
+      "reserved": 17,
+      "warehouse": "WH-02",
+      "lastUpdated": "2026-04-14T15:10:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0087-1",
+        "color": "Pink",
+        "size": "S",
+        "stock": 107,
+        "barcode": "842486145498"
+      }
+    ],
+    "attributes": {
+      "bluetooth": "5.1"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0087/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0087/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0087/image-3.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0087/image-4.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "bestseller",
+      "smart"
+    ],
+    "dimensions": {
+      "weightKg": 2.68,
+      "lengthCm": 59.3,
+      "widthCm": 18.1,
+      "heightCm": 10.6
+    },
+    "supplier": {
+      "supplierId": "S783",
+      "name": "North Peak Imports",
+      "country": "Canada"
+    },
+    "subscriptionEligible": null,
+    "ecoScore": null,
+    "rating": 4.8,
+    "createdAt": "2025-12-29T10:04:25Z",
+    "updatedAt": "2026-04-17T21:29:25Z"
+  },
+  {
+    "id": "product::P0088",
+    "type": "product",
+    "productId": "P0088",
+    "skuRoot": "LUMA-0088",
+    "name": "Eco Tracker",
+    "slug": "eco-tracker-p0088",
+    "brand": "LumaHome",
+    "categories": [
+      "Toys",
+      "STEM",
+      "Robotics"
+    ],
+    "price": {
+      "amount": 126.11,
+      "currency": "USD",
+      "discountPct": 20,
+      "effectiveAmount": 100.89
+    },
+    "inventory": {
+      "available": 203,
+      "reserved": 15,
+      "warehouse": "WH-01",
+      "lastUpdated": "2026-04-08T14:48:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0088-1",
+        "color": "Pink",
+        "size": "L",
+        "stock": 29,
+        "barcode": "647679737679"
+      },
+      {
+        "sku": "P0088-2",
+        "color": "Silver",
+        "size": "XL",
+        "stock": 81,
+        "barcode": "809856749196"
+      },
+      {
+        "sku": "P0088-3",
+        "color": "Red",
+        "size": null,
+        "stock": 93,
+        "barcode": "517170714909"
+      }
+    ],
+    "attributes": {
+      "material": "Leather"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0088/image-1.jpg",
+        "primary": true
+      }
+    ],
+    "tags": [
+      "eco",
+      "premium",
+      "new"
+    ],
+    "dimensions": {
+      "weightKg": 3.36,
+      "lengthCm": 21.9,
+      "widthCm": 43.0,
+      "heightCm": 25.3
+    },
+    "supplier": null,
+    "subscriptionEligible": null,
+    "ecoScore": 9.5,
+    "rating": 3.3,
+    "createdAt": "2026-01-08T18:48:25Z",
+    "updatedAt": "2026-04-13T19:24:25Z"
+  },
+  {
+    "id": "product::P0089",
+    "type": "product",
+    "productId": "P0089",
+    "skuRoot": "PEAK-0089",
+    "name": "Portable Speaker",
+    "slug": "portable-speaker-p0089",
+    "brand": "PeakForm",
+    "categories": [
+      "Beauty",
+      "Skincare",
+      "Serums"
+    ],
+    "price": {
+      "amount": 334.45,
+      "currency": "USD",
+      "discountPct": 20,
+      "effectiveAmount": 267.56
+    },
+    "inventory": {
+      "available": 88,
+      "reserved": 11,
+      "warehouse": "WH-04",
+      "lastUpdated": "2026-04-08T15:25:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0089-1",
+        "color": "White",
+        "size": null,
+        "stock": 88,
+        "barcode": "166040217186"
+      }
+    ],
+    "attributes": {
+      "warrantyMonths": 6
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0089/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0089/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0089/image-3.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0089/image-4.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "premium",
+      "eco"
+    ],
+    "dimensions": null,
+    "supplier": {
+      "supplierId": "S450",
+      "name": "Prime Wholesale",
+      "country": "USA"
+    },
+    "subscriptionEligible": null,
+    "ecoScore": null,
+    "rating": 3.9,
+    "createdAt": "2025-12-09T07:26:25Z",
+    "updatedAt": "2026-04-23T18:45:25Z"
+  },
+  {
+    "id": "product::P0090",
+    "type": "product",
+    "productId": "P0090",
+    "skuRoot": "NOVA-0090",
+    "name": "Compact Lantern",
+    "slug": "compact-lantern-p0090",
+    "brand": "NovaTech",
+    "categories": [
+      "Electronics",
+      "Audio",
+      "Headphones"
+    ],
+    "price": {
+      "amount": 702.61,
+      "currency": "USD",
+      "discountPct": 20,
+      "effectiveAmount": 562.09
+    },
+    "inventory": {
+      "available": 10,
+      "reserved": 18,
+      "warehouse": "WH-03",
+      "lastUpdated": "2026-04-20T19:11:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0090-1",
+        "color": "Silver",
+        "size": "L",
+        "stock": 10,
+        "barcode": "970482706904"
+      }
+    ],
+    "attributes": {
+      "material": "Steel",
+      "bluetooth": "5.0"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0090/image-1.jpg",
+        "primary": true
+      }
+    ],
+    "tags": [
+      "smart",
+      "premium",
+      "bestseller",
+      "wireless",
+      "fitness"
+    ],
+    "dimensions": {
+      "weightKg": 7.98,
+      "lengthCm": 76.1,
+      "widthCm": 20.5,
+      "heightCm": 25.8
+    },
+    "supplier": {
+      "supplierId": "S767",
+      "name": "Vertex Traders",
+      "country": "USA"
+    },
+    "subscriptionEligible": null,
+    "ecoScore": null,
+    "rating": 4.4,
+    "createdAt": "2025-12-03T11:01:25Z",
+    "updatedAt": "2026-04-15T18:46:25Z"
+  },
+  {
+    "id": "product::P0091",
+    "type": "product",
+    "productId": "P0091",
+    "skuRoot": "NOVA-0091",
+    "name": "Pro Laptop Stand",
+    "slug": "pro-laptop-stand-p0091",
+    "brand": "NovaTech",
+    "categories": [
+      "Electronics",
+      "Computers",
+      "Accessories"
+    ],
+    "price": {
+      "amount": 179.97,
+      "currency": "USD",
+      "discountPct": 20,
+      "effectiveAmount": 143.98
+    },
+    "inventory": {
+      "available": 58,
+      "reserved": 21,
+      "warehouse": "WH-02",
+      "lastUpdated": "2026-04-20T18:51:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0091-1",
+        "color": "Gray",
+        "size": "XL",
+        "stock": 58,
+        "barcode": "141745408016"
+      }
+    ],
+    "attributes": {
+      "material": "Steel",
+      "bluetooth": "5.2",
+      "energyRating": "A"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0091/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0091/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0091/image-3.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "wireless",
+      "new",
+      "gift"
+    ],
+    "dimensions": null,
+    "supplier": null,
+    "subscriptionEligible": null,
+    "ecoScore": 2.2,
+    "rating": 4.4,
+    "createdAt": "2026-01-04T08:04:25Z",
+    "updatedAt": "2026-04-21T20:15:25Z"
+  },
+  {
+    "id": "product::P0092",
+    "type": "product",
+    "productId": "P0092",
+    "skuRoot": "ACOU-0092",
+    "name": "Wireless Headphones",
+    "slug": "wireless-headphones-p0092",
+    "brand": "AcoustiMax",
+    "categories": [
+      "Outdoors",
+      "Camping",
+      "Lighting"
+    ],
+    "price": {
+      "amount": 616.21,
+      "currency": "USD",
+      "discountPct": 15,
+      "effectiveAmount": 523.78
+    },
+    "inventory": {
+      "available": 103,
+      "reserved": 6,
+      "warehouse": "WH-03",
+      "lastUpdated": "2026-04-03T21:45:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0092-1",
+        "color": "Gray",
+        "size": null,
+        "stock": 103,
+        "barcode": "248135084057"
+      }
+    ],
+    "attributes": {
+      "material": "Mesh",
+      "batteryLife": "34h"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0092/image-1.jpg",
+        "primary": true
+      }
+    ],
+    "tags": [
+      "fitness",
+      "wireless",
+      "eco"
+    ],
+    "dimensions": {
+      "weightKg": 1.93,
+      "lengthCm": 62.3,
+      "widthCm": 16.2,
+      "heightCm": 9.8
+    },
+    "supplier": null,
+    "subscriptionEligible": null,
+    "ecoScore": 8.8,
+    "rating": 3.7,
+    "createdAt": "2026-03-24T08:36:25Z",
+    "updatedAt": "2026-04-21T20:44:25Z"
+  },
+  {
+    "id": "product::P0093",
+    "type": "product",
+    "productId": "P0093",
+    "skuRoot": "TERR-0093",
+    "name": "Wireless Headphones",
+    "slug": "wireless-headphones-p0093",
+    "brand": "TerraStyle",
+    "categories": [
+      "Electronics",
+      "Audio",
+      "Headphones"
+    ],
+    "price": {
+      "amount": 718.89,
+      "currency": "USD",
+      "discountPct": 20,
+      "effectiveAmount": 575.11
+    },
+    "inventory": {
+      "available": 125,
+      "reserved": 8,
+      "warehouse": "WH-01",
+      "lastUpdated": "2026-04-07T17:50:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0093-1",
+        "color": "Gray",
+        "size": null,
+        "stock": 125,
+        "barcode": "679798913892"
+      }
+    ],
+    "attributes": {
+      "material": "Wood",
+      "batteryLife": "16h"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0093/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0093/image-2.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "fitness",
+      "gift",
+      "new"
+    ],
+    "dimensions": null,
+    "supplier": null,
+    "subscriptionEligible": true,
+    "ecoScore": null,
+    "rating": 4.8,
+    "createdAt": "2026-01-12T11:50:25Z",
+    "updatedAt": "2026-04-21T20:45:25Z"
+  },
+  {
+    "id": "product::P0094",
+    "type": "product",
+    "productId": "P0094",
+    "skuRoot": "NOVA-0094",
+    "name": "Compact Serum",
+    "slug": "compact-serum-p0094",
+    "brand": "NovaTech",
+    "categories": [
+      "Fashion",
+      "Men",
+      "Jackets"
+    ],
+    "price": {
+      "amount": 411.03,
+      "currency": "USD",
+      "discountPct": 20,
+      "effectiveAmount": 328.82
+    },
+    "inventory": {
+      "available": 197,
+      "reserved": 9,
+      "warehouse": "WH-03",
+      "lastUpdated": "2026-04-07T14:53:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0094-1",
+        "color": "Silver",
+        "size": null,
+        "stock": 145,
+        "barcode": "651833830281"
+      },
+      {
+        "sku": "P0094-2",
+        "color": "Blue",
+        "size": null,
+        "stock": 52,
+        "barcode": "433382234550"
+      }
+    ],
+    "attributes": {
+      "material": "Mesh"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0094/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0094/image-2.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "premium",
+      "wireless",
+      "smart",
+      "new",
+      "portable"
+    ],
+    "dimensions": null,
+    "supplier": {
+      "supplierId": "S392",
+      "name": "Global Supply Co",
+      "country": "Canada"
+    },
+    "subscriptionEligible": null,
+    "ecoScore": 7.2,
+    "rating": 4.5,
+    "createdAt": "2025-12-24T17:24:25Z",
+    "updatedAt": "2026-04-21T20:26:25Z"
+  },
+  {
+    "id": "product::P0095",
+    "type": "product",
+    "productId": "P0095",
+    "skuRoot": "ACOU-0095",
+    "name": "Smart Laptop Stand",
+    "slug": "smart-laptop-stand-p0095",
+    "brand": "AcoustiMax",
+    "categories": [
+      "Home",
+      "Kitchen",
+      "Appliances"
+    ],
+    "price": {
+      "amount": 723.28,
+      "currency": "USD",
+      "discountPct": 10,
+      "effectiveAmount": 650.95
+    },
+    "inventory": {
+      "available": 212,
+      "reserved": 5,
+      "warehouse": "WH-02",
+      "lastUpdated": "2026-04-01T16:24:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0095-1",
+        "color": "White",
+        "size": null,
+        "stock": 144,
+        "barcode": "953516882955"
+      },
+      {
+        "sku": "P0095-2",
+        "color": "Pink",
+        "size": "M",
+        "stock": 62,
+        "barcode": "481025083813"
+      },
+      {
+        "sku": "P0095-3",
+        "color": "Pink",
+        "size": "S",
+        "stock": 6,
+        "barcode": "379185427262"
+      }
+    ],
+    "attributes": {
+      "material": "Wood",
+      "bluetooth": "5.2"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0095/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0095/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0095/image-3.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "new",
+      "bestseller",
+      "wireless"
+    ],
+    "dimensions": {
+      "weightKg": 4.21,
+      "lengthCm": 69.8,
+      "widthCm": 57.7,
+      "heightCm": 6.6
+    },
+    "supplier": null,
+    "subscriptionEligible": false,
+    "ecoScore": 5.4,
+    "rating": 3.6,
+    "createdAt": "2026-04-13T07:41:25Z",
+    "updatedAt": "2026-04-22T18:31:25Z"
+  },
+  {
+    "id": "product::P0096",
+    "type": "product",
+    "productId": "P0096",
+    "skuRoot": "VOLT-0096",
+    "name": "Deluxe Jacket",
+    "slug": "deluxe-jacket-p0096",
+    "brand": "VoltEdge",
+    "categories": [
+      "Fashion",
+      "Men",
+      "Jackets"
+    ],
+    "price": {
+      "amount": 552.4,
+      "currency": "USD",
+      "discountPct": 5,
+      "effectiveAmount": 524.78
+    },
+    "inventory": {
+      "available": 234,
+      "reserved": 8,
+      "warehouse": "WH-04",
+      "lastUpdated": "2026-04-23T14:41:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0096-1",
+        "color": "Gray",
+        "size": "XS",
+        "stock": 67,
+        "barcode": "842862133041"
+      },
+      {
+        "sku": "P0096-2",
+        "color": "Black",
+        "size": null,
+        "stock": 25,
+        "barcode": "929408075709"
+      },
+      {
+        "sku": "P0096-3",
+        "color": "White",
+        "size": "L",
+        "stock": 64,
+        "barcode": "622581411779"
+      },
+      {
+        "sku": "P0096-4",
+        "color": "Black",
+        "size": "S",
+        "stock": 78,
+        "barcode": "571747071073"
+      }
+    ],
+    "attributes": {
+      "bluetooth": "5.1"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0096/image-1.jpg",
+        "primary": true
+      }
+    ],
+    "tags": [
+      "wireless",
+      "sale",
+      "fitness",
+      "bestseller"
+    ],
+    "dimensions": {
+      "weightKg": 7.84,
+      "lengthCm": 74.2,
+      "widthCm": 37.2,
+      "heightCm": 10.4
+    },
+    "supplier": {
+      "supplierId": "S477",
+      "name": "Global Supply Co",
+      "country": "Canada"
+    },
+    "subscriptionEligible": true,
+    "ecoScore": null,
+    "rating": 4.6,
+    "createdAt": "2025-10-29T12:51:25Z",
+    "updatedAt": "2026-04-14T19:00:25Z"
+  },
+  {
+    "id": "product::P0097",
+    "type": "product",
+    "productId": "P0097",
+    "skuRoot": "URBA-0097",
+    "name": "Advanced Jacket",
+    "slug": "advanced-jacket-p0097",
+    "brand": "UrbanNest",
+    "categories": [
+      "Fashion",
+      "Men",
+      "Jackets"
+    ],
+    "price": {
+      "amount": 544.39,
+      "currency": "USD",
+      "discountPct": 20,
+      "effectiveAmount": 435.51
+    },
+    "inventory": {
+      "available": 164,
+      "reserved": 4,
+      "warehouse": "WH-02",
+      "lastUpdated": "2026-03-29T15:50:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0097-1",
+        "color": "Black",
+        "size": "L",
+        "stock": 56,
+        "barcode": "125335396596"
+      },
+      {
+        "sku": "P0097-2",
+        "color": "Black",
+        "size": "M",
+        "stock": 108,
+        "barcode": "379777134983"
+      }
+    ],
+    "attributes": {
+      "material": "Cotton"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0097/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0097/image-2.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "premium",
+      "bestseller",
+      "smart"
+    ],
+    "dimensions": {
+      "weightKg": 6.23,
+      "lengthCm": 51.9,
+      "widthCm": 12.3,
+      "heightCm": 36.3
+    },
+    "supplier": null,
+    "subscriptionEligible": null,
+    "ecoScore": null,
+    "rating": 4.5,
+    "createdAt": "2026-03-25T06:15:25Z",
+    "updatedAt": "2026-04-20T18:42:25Z"
+  },
+  {
+    "id": "product::P0098",
+    "type": "product",
+    "productId": "P0098",
+    "skuRoot": "VOLT-0098",
+    "name": "Premium Headphones",
+    "slug": "premium-headphones-p0098",
+    "brand": "VoltEdge",
+    "categories": [
+      "Sports",
+      "Fitness",
+      "Accessories"
+    ],
+    "price": {
+      "amount": 492.47,
+      "currency": "USD",
+      "discountPct": 0,
+      "effectiveAmount": 492.47
+    },
+    "inventory": {
+      "available": 149,
+      "reserved": 15,
+      "warehouse": "WH-02",
+      "lastUpdated": "2026-04-01T15:43:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0098-1",
+        "color": "Blue",
+        "size": "S",
+        "stock": 41,
+        "barcode": "795241370461"
+      },
+      {
+        "sku": "P0098-2",
+        "color": "Pink",
+        "size": "XS",
+        "stock": 108,
+        "barcode": "790145187064"
+      }
+    ],
+    "attributes": {
+      "material": "Wood",
+      "warrantyMonths": 12
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0098/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0098/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0098/image-3.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "gift",
+      "sale",
+      "smart"
+    ],
+    "dimensions": {
+      "weightKg": 7.45,
+      "lengthCm": 39.4,
+      "widthCm": 10.7,
+      "heightCm": 31.6
+    },
+    "supplier": null,
+    "subscriptionEligible": null,
+    "ecoScore": null,
+    "rating": 4.8,
+    "createdAt": "2026-04-08T08:12:25Z",
+    "updatedAt": "2026-04-22T18:34:25Z"
+  },
+  {
+    "id": "product::P0099",
+    "type": "product",
+    "productId": "P0099",
+    "skuRoot": "VOLT-0099",
+    "name": "Smart Speaker",
+    "slug": "smart-speaker-p0099",
+    "brand": "VoltEdge",
+    "categories": [
+      "Beauty",
+      "Skincare",
+      "Serums"
+    ],
+    "price": {
+      "amount": 736.26,
+      "currency": "USD",
+      "discountPct": 15,
+      "effectiveAmount": 625.82
+    },
+    "inventory": {
+      "available": 246,
+      "reserved": 0,
+      "warehouse": "WH-01",
+      "lastUpdated": "2026-04-03T15:58:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0099-1",
+        "color": "Red",
+        "size": "S",
+        "stock": 81,
+        "barcode": "343627718377"
+      },
+      {
+        "sku": "P0099-2",
+        "color": "Silver",
+        "size": null,
+        "stock": 75,
+        "barcode": "255008982147"
+      },
+      {
+        "sku": "P0099-3",
+        "color": "White",
+        "size": "M",
+        "stock": 86,
+        "barcode": "465410780656"
+      },
+      {
+        "sku": "P0099-4",
+        "color": "Gray",
+        "size": "S",
+        "stock": 4,
+        "barcode": "165985191788"
+      }
+    ],
+    "attributes": {
+      "material": "Aluminum"
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0099/image-1.jpg",
+        "primary": true
+      },
+      {
+        "url": "https://cdn.example.com/products/P0099/image-2.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0099/image-3.jpg",
+        "primary": false
+      },
+      {
+        "url": "https://cdn.example.com/products/P0099/image-4.jpg",
+        "primary": false
+      }
+    ],
+    "tags": [
+      "smart",
+      "premium",
+      "bestseller",
+      "new"
+    ],
+    "dimensions": null,
+    "supplier": null,
+    "subscriptionEligible": null,
+    "ecoScore": null,
+    "rating": 3.6,
+    "createdAt": "2025-11-03T10:47:25Z",
+    "updatedAt": "2026-04-18T20:07:25Z"
+  },
+  {
+    "id": "product::P0100",
+    "type": "product",
+    "productId": "P0100",
+    "skuRoot": "PEAK-0100",
+    "name": "Pro Mixer",
+    "slug": "pro-mixer-p0100",
+    "brand": "PeakForm",
+    "categories": [
+      "Toys",
+      "STEM",
+      "Robotics"
+    ],
+    "price": {
+      "amount": 336.53,
+      "currency": "USD",
+      "discountPct": 15,
+      "effectiveAmount": 286.05
+    },
+    "inventory": {
+      "available": 215,
+      "reserved": 16,
+      "warehouse": "WH-04",
+      "lastUpdated": "2026-04-23T20:28:25Z"
+    },
+    "variants": [
+      {
+        "sku": "P0100-1",
+        "color": "White",
+        "size": null,
+        "stock": 124,
+        "barcode": "493511635097"
+      },
+      {
+        "sku": "P0100-2",
+        "color": "Red",
+        "size": null,
+        "stock": 91,
+        "barcode": "213952179789"
+      }
+    ],
+    "attributes": {
+      "material": "Cotton",
+      "bluetooth": "5.3",
+      "noiseCancellation": false
+    },
+    "images": [
+      {
+        "url": "https://cdn.example.com/products/P0100/image-1.jpg",
+        "primary": true
+      }
+    ],
+    "tags": [
+      "fitness",
+      "bestseller",
+      "smart"
+    ],
+    "dimensions": null,
+    "supplier": {
+      "supplierId": "S643",
+      "name": "Vertex Traders",
+      "country": "Canada"
+    },
+    "subscriptionEligible": true,
+    "ecoScore": 3.4,
+    "rating": 4.6,
+    "createdAt": "2026-01-02T14:42:25Z",
+    "updatedAt": "2026-04-19T19:26:25Z"
   }
 ]
