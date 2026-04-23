@@ -1,0 +1,104 @@
+[
+  {
+    "id": "product::P1001",
+    "type": "product",
+    "productId": "P1001",
+    "name": "Wireless Headphones Pro",
+    "brand": "AcoustiMax",
+    "categories": [
+      "Electronics",
+      "Audio",
+      "Headphones"
+    ],
+    "price": {
+      "amount": 129.99,
+      "currency": "USD",
+      "discountPct": 10,
+      "effectiveAmount": 116.99
+    },
+    "inventory": {
+      "available": 250,
+      "reserved": 12,
+      "warehouse": "WH-01",
+      "lastUpdated": "2026-04-23T10:20:00Z"
+    },
+    "variants": [
+      {
+        "sku": "ACOU-1001-BLK",
+        "color": "Black",
+        "stock": 100
+      },
+      {
+        "sku": "ACOU-1001-WHT",
+        "color": "White",
+        "stock": 150
+      }
+    ]
+  },
+  {
+    "id": "customer::C101",
+    "type": "customer",
+    "customerId": "C101",
+    "firstName": "John",
+    "lastName": "Smith",
+    "email": "john.smith@example.com",
+    "tier": "GOLD"
+  },
+  {
+    "id": "order::O5001",
+    "type": "order",
+    "orderId": "O5001",
+    "customerId": "C101",
+    "status": "SHIPPED",
+    "items": [
+      {
+        "productId": "P1001",
+        "sku": "ACOU-1001-BLK",
+        "qty": 2,
+        "unitPrice": 116.99
+      }
+    ],
+    "pricing": {
+      "subtotal": 233.98,
+      "shipping": 9.99,
+      "tax": 30.42,
+      "total": 274.39
+    }
+  },
+  {
+    "id": "payment::PAY1001",
+    "type": "payment",
+    "paymentId": "PAY1001",
+    "orderId": "O5001",
+    "method": "CREDIT_CARD",
+    "provider": "Stripe",
+    "status": "CAPTURED",
+    "amount": 274.39
+  },
+  {
+    "id": "fulfillment::S7001",
+    "type": "fulfillment",
+    "shipmentId": "S7001",
+    "orderId": "O5001",
+    "carrier": "UPS",
+    "trackingNumber": "1Z999AA10123456784",
+    "status": "IN_TRANSIT"
+  },
+  {
+    "id": "return::R9001",
+    "type": "return",
+    "returnId": "R9001",
+    "orderId": "O5001",
+    "reason": "Damaged Item",
+    "status": "APPROVED",
+    "refundAmount": 116.99
+  },
+  {
+    "id": "inventory_event::INV8001",
+    "type": "inventory_event",
+    "eventId": "INV8001",
+    "productId": "P1001",
+    "change": -2,
+    "reason": "ORDER_PLACED"
+  }
+]
